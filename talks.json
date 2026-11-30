@@ -1,0 +1,130 @@
+[
+  {
+    "title": "UNIONS: Weak Lensing in the Northern Sky",
+    "venue": "Colloque national Dark Energy, Paris",
+    "kind": "invited",
+    "note": "Joint talk with Calum Murray",
+    "topic": "lensing",
+    "date": "2026-11-03",
+    "href": "https://unions-wl.github.io/talk-ade-2026/",
+    "image": "images/ade_2026_globe.jpg",
+    "imageMode": "globe",
+    "imageAlt": "UNIONS weak-lensing convergence map projected on the Gaia all-sky globe"
+  },
+  {
+    "title": "Scaling Scientific Labor with Agentic Engineering",
+    "venue": "FORTH Workshop on Physics-Informed ML, Heraklion",
+    "kind": "keynote & tutorial",
+    "topic": "agentic",
+    "date": "2026-09-18",
+    "href": "./2609_FORTH_Crete/index.html",
+    "image": "images/forth_choice_wave.svg",
+    "imageMode": "multiply",
+    "imageAlt": "One current rising into a wave while curling into a sheltered eddy: verifiable computational work versus work limited by data, instruments, or people"
+  },
+  {
+    "title": "UNIONS-3500 Weak Lensing: B-Mode Validation for Cosmic Shear",
+    "venue": "Euclid Weak Lensing SWG",
+    "kind": "telecon",
+    "topic": "lensing",
+    "date": "2026-04-27",
+    "href": "./26_EuclidWL_Telecon/26_EuclidWL_Telecon.html",
+    "image": "images/pure_eb_data_vector.png",
+    "imageMode": "multiply",
+    "imageAlt": "Pure E/B-mode decomposition of the UNIONS-3500 cosmic shear correlation functions"
+  },
+  {
+    "title": "Astronomy at the Bottom of the World",
+    "venue": "Astronomy on Tap, Paris",
+    "kind": "public talk",
+    "topic": "cmb",
+    "date": "2026-04-16",
+    "href": "./26_AoT_BottomOfTheWorld/index.html",
+    "image": "images/project_cmbeer.png",
+    "imageMode": "multiply",
+    "imageAlt": "Astronomy on Tap illustration of observing the cosmic microwave background from the South Pole"
+  },
+  {
+    "title": "H₀ from Gravitational-Wave × Galaxy Cross-Correlations",
+    "venue": "CosmoStat Journal Club",
+    "kind": "journal club",
+    "topic": "cross",
+    "date": "2026-04-16",
+    "href": "./26_JC_H0_sirens/index.html",
+    "image": "images/ferri_gwgal_shells_cartoon.png",
+    "imageMode": "multiply",
+    "imageAlt": "Gravitational-wave localization shells cross-correlated with galaxy redshift catalogs"
+  },
+  {
+    "title": "UNIONS-3500: First Cosmological Constraints from 2D Cosmic Shear",
+    "venue": "Rencontres de Moriond 2026",
+    "kind": "contributed",
+    "topic": "lensing",
+    "date": "2026-03-27",
+    "href": "./26_Moriond_UNIONS/26_Moriond_UNIONS.html",
+    "image": "images/contour_survey_comparison.png",
+    "imageMode": "multiply",
+    "imageAlt": "Cosmological constraints in the Ωm–S8 plane comparing UNIONS-3500 with other surveys"
+  },
+  {
+    "title": "EDF-S Lensing",
+    "venue": "SPT Face-to-Face Meeting",
+    "topic": "cmb",
+    "date": "2025-07-03",
+    "href": "./25_SPT_f2f/index.html",
+    "image": "images/survey_footprints_edfs.png",
+    "imageMode": "multiply",
+    "imageAlt": "Euclid Deep Field South and SPT-3G overlapping survey footprints"
+  },
+  {
+    "title": "Cosmology with SPT-3G",
+    "venue": "56th ESLAB Symposium, Leiden",
+    "kind": "keynote",
+    "topic": "cmb",
+    "date": "2025-03-25",
+    "dateLabel": "Mar–Apr",
+    "href": "./25_ESLAB_Leiden/index.html",
+    "image": "images/Lunar-Eclipse-South-Pole.png",
+    "imageMode": "photo",
+    "imageAlt": "Total lunar eclipse over the South Pole Telescope",
+    "editions": [
+      {
+        "date": "2025-04-15",
+        "venue": "NRC Herzberg Colloquium, Victoria",
+        "kind": "invited",
+        "href": "./25_NRC-HAA-DAO-Colloquium/index.html"
+      },
+      {
+        "date": "2025-03-25",
+        "venue": "56th ESLAB Symposium, Leiden",
+        "kind": "keynote",
+        "href": "./25_ESLAB_Leiden/index.html"
+      },
+      {
+        "date": "2025-03-11",
+        "venue": "Séminaire postdoc du DAp, CEA Paris-Saclay",
+        "href": "./25_DApPostdocSeminar/index.html"
+      }
+    ]
+  },
+  {
+    "title": "South Pole Telescope Foreground Mitigation Challenges",
+    "venue": "Deep CosmoStat Days, CEA Paris-Saclay",
+    "topic": "cmb",
+    "date": "2025-01-17",
+    "href": "./25_CosmoStatDeepDays/index.html",
+    "image": "images/250114_edfs_patch_t_150GHz.png",
+    "imageMode": "multiply",
+    "imageAlt": "SPT-3G 150 GHz temperature map patch showing CMB fluctuations and point sources"
+  },
+  {
+    "title": "Shear with Radio Galaxy Polarization & Kinematics",
+    "venue": "TOSCA Meeting, Nice",
+    "topic": "cross",
+    "date": "2024-11-08",
+    "href": "./24_TOSCA_Nice/index.html",
+    "image": "images/hopp&witmann_fig2.png",
+    "imageMode": "multiply",
+    "imageAlt": "Galaxy polarization and velocity-field alignment schematic for kinematic weak lensing"
+  }
+]

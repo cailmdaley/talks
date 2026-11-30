@@ -6,8 +6,7 @@
 // for small screens, which a phone can hold in memory where the inlined deck crashes it.
 //
 //   node house/build.mjs <deck-dir>... [--out _site] [--web]   build named decks
-//   node house/build.mjs --all [--out _site] [--web]           build every deck with a deck.json
-//   node house/build.mjs --listing <file.yml>          write Quarto listing items for house decks
+//   node house/build.mjs --all [--out _site] [--web]           build every deck with a deck.json and the index
 // --local keeps live pages served from this machine (localhost iframes); house/local.mjs uses it.
 // --live-media leaves the drawing media as live SVG filters instead of painting them (to compare).
 
@@ -18,6 +17,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { parseHTML } from 'linkedom';
 import { imageSize } from 'image-size';
+import { buildIndex } from './index.mjs';
 
 const HOUSE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.dirname(HOUSE);
@@ -1115,34 +1115,15 @@ export function houseDecks() {
     .map(d => path.join(REPO, d));
 }
 
-function listing(file) {
-  const items = houseDecks().map(dir => {
-    const m = JSON.parse(read(path.join(dir, 'deck.json')));
-    if (m.draft) return null;
-    const name = path.basename(dir);
-    return [
-      `- title: ${JSON.stringify(m.title)}`,
-      `  path: ${name}/index.html`,
-      `  date: ${JSON.stringify(m.date)}`,
-      `  description: ${JSON.stringify(m.description || m.venue || '')}`,
-    ].join('\n');
-  }).filter(Boolean);
-  fs.writeFileSync(file, items.length ? items.join('\n') + '\n' : '[]\n');
-  console.log(`wrote ${file} (${items.length} decks)`);
-}
-
 async function main(argv) {
   const args = [...argv];
   let out = path.join(REPO, '_site');
   const oi = args.indexOf('--out');
   if (oi >= 0) { out = path.resolve(args[oi + 1]); args.splice(oi, 2); }
-  const li = args.indexOf('--listing');
-  if (li >= 0) { listing(path.resolve(args[li + 1])); return 0; }
   const all = args.includes('--all');
   const web = args.includes('--web');
   const dirs = all ? houseDecks() : args.filter(a => !a.startsWith('--'));
-  if (all && !dirs.length) { console.log('no house decks to build'); return 0; }
-  if (!dirs.length) { console.error('usage: node house/build.mjs <deck-dir>... | --all [--out DIR] [--web] | --listing FILE'); return 2; }
+  if (!all && !dirs.length) { console.error('usage: node house/build.mjs <deck-dir>... | --all [--out DIR] [--web]'); return 2; }
   let failed = 0;
   for (const d of dirs) {
     try {
@@ -1153,6 +1134,10 @@ async function main(argv) {
       failed++;
       console.error(`${path.basename(path.resolve(d))}: build failed\n${e instanceof BuildError ? e.message : e.stack}`);
     }
+  }
+  if (all && !failed) {
+    const idx = await buildIndex(out);
+    console.log(`index: ${idx.count} talks → ${path.relative(process.cwd(), idx.file)}`);
   }
   return failed ? 1 : 0;
 }

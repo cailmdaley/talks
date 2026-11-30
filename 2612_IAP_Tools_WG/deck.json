@@ -1,14 +1,17 @@
 {
   "title": "Scaling Scientific Labor with Agentic Engineering and Lightcone Research",
   "author": "Cail Daley",
-  "venue": "GDR CoPhy Tools WG, IAP Paris",
+  "venue": "GDR CoPhy Tools Workshop, Paris",
+  "kind": "invited lecture & tutorial",
+  "topic": "agentic",
   "date": "2026-12-02",
   "description": "Agentic engineering principles for cosmology, Lightcone Research, and two hands-on tutorials: Union2.1 supernovae and UNIONS Paper II B-modes.",
+  "preview": "images/ice_lightcone_studio_unions.png",
+  "previewMode": "screen",
   "footer": "Cail Daley\u2003\u2003GDR CoPhy Tools WG · IAP\u2003\u20032 Dec 2026",
   "theme": "aquarelle",
   "css": "deck.css",
-  "draft": true,
-  "noindex": true,
+  "draft": false,
   "local": [
     { "url": "http://localhost:5318/", "start": "lightcone-demo studio" }
   ],

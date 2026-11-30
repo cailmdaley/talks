@@ -56,9 +56,10 @@ goes in, and Cail does the final pass before showing it.
 ### Deployment (GitHub Pages via Actions)
 Deployment is automatic: **pushing to `main` triggers `.github/workflows/publish.yml`**, which runs
 the house tests and `house/check.mjs --all` (any failing house deck blocks the deploy), unpacks the
-**frozen Quarto site** (release `frozen-quarto-site`: the Quarto decks and index as last rendered,
-14 Oct 2026), builds the house decks on top with `house/build.mjs --all --out _site --web`, and
-publishes `_site` as a Pages artifact. Pages source is `build_type: workflow`, not deploy-from-branch.
+**frozen Quarto decks** (release `frozen-quarto-site`), builds the house decks and the public
+talks index (`_site/index.html`, via `house/index.mjs` from `talks.json` and non-draft house decks)
+with `house/build.mjs --all --out _site --web`, and publishes `_site` as a Pages artifact. Pages
+source is `build_type: workflow`, not deploy-from-branch.
 
 - **Quarto decks are frozen.** CI no longer renders them; editing a `.qmd` changes nothing online.
   To republish one, render it locally and replace its directory in the release tarball.

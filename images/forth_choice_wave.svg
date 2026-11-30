@@ -1,0 +1,26 @@
+<svg viewBox="20 40 1560 640" xmlns="http://www.w3.org/2000/svg" font-family="EB Garamond, Georgia, serif" role="img" aria-label="One current rises into a wave while curling into a sheltered eddy; contrasting work limited by data, instruments or people with work that benefits from more computation">
+  <defs>
+    <linearGradient id="choice-water" x1="0" x2="1">
+      <stop offset="0" stop-color="#3D5BA0"/>
+      <stop offset="1" stop-color="#3F8278"/>
+    </linearGradient>
+  </defs>
+  <path d="M65 355 C210 340 300 395 470 390 C720 390 895 350 1030 220 C1125 125 1215 65 1320 105 C1390 133 1400 215 1345 235 C1320 245 1290 230 1295 202 C1340 253 1430 315 1535 330 L1535 480 C1190 515 785 500 450 490 C240 480 135 460 65 440 Z" fill="url(#choice-water)" opacity=".14"/>
+  <g fill="none" stroke="url(#choice-water)" stroke-linecap="round">
+    <path d="M65 355 C210 340 300 395 470 390 C720 390 895 350 1030 220 C1125 125 1215 65 1320 105 C1390 133 1400 215 1345 235 C1320 245 1290 230 1295 202" stroke-width="7"/>
+    <path d="M65 397 C205 380 280 428 470 430 C720 430 960 385 1120 245 C1215 165 1260 158 1295 175" stroke-width="4.5" opacity=".7"/>
+    <path d="M65 440 C230 455 320 480 510 470 C800 460 1030 450 1210 330 C1350 240 1420 335 1535 365" stroke-width="3.5" opacity=".45"/>
+    <path d="M650 394 C535 368 540 255 410 225 C290 198 215 270 250 335 C285 395 455 405 480 320 C505 240 370 224 324 268 C275 315 354 364 411 334 C446 315 412 276 380 292" stroke-width="4.5"/>
+    <path d="M580 416 C508 410 485 397 475 380" stroke-width="3.5" opacity=".55"/>
+  </g>
+  <g stroke="#7A6F5C" stroke-width="2.5" fill="none">
+    <path d="M365 405 V530"/>
+    <path d="M1215 300 V530"/>
+  </g>
+  <g fill="#2E2A26" font-size="42" text-anchor="middle">
+    <text x="365" y="588">Work limited by data,</text>
+    <text x="365" y="638">instruments, or people</text>
+    <text x="1215" y="588">Verifiable work that benefits</text>
+    <text x="1215" y="638">from more computation</text>
+  </g>
+</svg>

@@ -318,5 +318,43 @@ ok(pageCheck.status === 0, `live page fixture passes (${pageCheck.stdout.trim().
 const only = spawnSync(process.execPath, [CHECK, path.join(HERE, '..', 'demo'), '--only', 'nope'], { encoding: 'utf8' });
 ok(only.status === 2 && only.stderr.includes('no slide named nope'), '--only with an unknown slide fails');
 
+// index: merges talks.json and non-draft house decks, refuses public + noindex
+{
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const { collectTalks, buildIndex } = await import('../index.mjs');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'house-index-'));
+  try {
+    fs.writeFileSync(path.join(tmp, 'talks.json'), JSON.stringify([
+      { title: 'External Talk', venue: 'Paris', date: '2026-11-03', href: 'https://example.org/talk/' },
+    ]));
+    fs.mkdirSync(path.join(tmp, '2612_Public'));
+    fs.writeFileSync(path.join(tmp, '2612_Public', 'deck.json'), JSON.stringify({
+      title: 'Public House Talk', venue: 'IAP', date: '2026-12-02', description: 'Desc.', draft: false,
+    }));
+    fs.mkdirSync(path.join(tmp, '2610_Draft'));
+    fs.writeFileSync(path.join(tmp, '2610_Draft', 'deck.json'), JSON.stringify({
+      title: 'Hidden Draft', venue: 'Internal', date: '2026-10-15', draft: true, noindex: true,
+    }));
+    const list = collectTalks(tmp);
+    ok(list.length === 2 && list[0].title === 'Public House Talk' && list[1].title === 'External Talk',
+      'index: lists non-draft house decks and talks.json sorted newest first, skipping drafts');
+    const out = path.join(tmp, '_site');
+    const r = await buildIndex(out, tmp);
+    const html = fs.readFileSync(r.file, 'utf8');
+    ok(html.includes('./2612_Public/report.html') && html.includes('example.org') && !html.includes('Hidden Draft'),
+      'index: renders report link for house decks, host for external talks, and omits drafts');
+    fs.mkdirSync(path.join(tmp, '2611_Leak'));
+    fs.writeFileSync(path.join(tmp, '2611_Leak', 'deck.json'), JSON.stringify({
+      title: 'Oops', venue: 'Internal', date: '2026-11-01', draft: false, noindex: true,
+    }));
+    let threw = false;
+    try { collectTalks(tmp); } catch (e) { threw = /noindex/.test(e.message); }
+    ok(threw, 'index: refuses a non-draft deck that also sets noindex: true');
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
 console.log(failed ? `\n${failed} failed` : '\nall passed');
 process.exit(failed ? 1 : 0);
