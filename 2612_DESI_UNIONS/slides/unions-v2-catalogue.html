@@ -1,0 +1,33 @@
+<section data-layout="figure-text" data-split="50">
+  <h2>UNIONS v2: 191 million galaxies on 5,200 deg²</h2>
+  <figure>
+    <img src="images/desi_unions_v2_nz.png" alt="The four tomographic n(z) of UNIONS v2.0.0, with mean redshifts 0.29, 0.46, 0.61 and 0.92, each with the 68 % band of its 2,000 realisations">
+    <span class="source">Tomographic $n(z)$ with the 68 % band of 2,000 realisations</span>
+  </figure>
+  <div class="text">
+    <table>
+      <tr><th>bin</th><th class="r">$\bar z$</th><th class="r">$n_{\rm eff}$</th><th class="r">$\sigma_e$</th></tr>
+      <tr><td>1</td><td class="r">0.29</td><td class="r">0.82</td><td class="r">0.265</td></tr>
+      <tr><td>2</td><td class="r">0.46</td><td class="r">0.87</td><td class="r">0.262</td></tr>
+      <tr><td>3</td><td class="r">0.61</td><td class="r">0.94</td><td class="r">0.273</td></tr>
+      <tr><td>4</td><td class="r">0.92</td><td class="r">1.45</td><td class="r">0.277</td></tr>
+      <tr class="hl"><td>all</td><td></td><td class="r">6.91</td><td class="r">0.289</td></tr>
+    </table>
+    <ul>
+      <li>bins on 4,582 deg², 54 % of the weight</li>
+      <li>photo-$z$ scatter 0.057 (NMAD)</li>
+    </ul>
+  </div>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Catalogue</strong> — the calibrated cosmic-shear sample of the UNIONS ShapePipe v2.0.0 release: 191,016,178 galaxies on 5,223 deg² (DR6, run 1), metacal-calibrated shapes, $n_{\rm eff}=6.91$ arcmin⁻² (Heymans et al. 2012 definition) and $\sigma_e=0.289$ per component. From the release's catalogs/survey.json.</li>
+      <li><strong>Tomographic bins</strong> — four bins in BPZ photo-$z$ (edges 0.10, 0.38, 0.55, 0.75, 1.20), chosen for equal shear weight, on the 4,582 deg² where PhotoPipe has complete photometry. $n_{\rm eff}$ (arcmin⁻², on that area) and $\sigma_e$ per bin from catalogs/survey_tomo.json; mean redshifts from nz/realisations.npz (fiducial). The four bins hold 84.8 million galaxies and 54 % of the shear weight of the whole sample (provenance/nz_summary.json): galaxies with incomplete photometry, a photo-$z$ outside 0.1–1.2 or failing the gold cut are left out. The table's "all" row is the whole sample on 5,223 deg².</li>
+      <li><strong>$n(z)$</strong> — SOM calibration against DEEP2 and DEEP3 spectra in the EGS (9,917 calibrators), with 2,000 realisations that resample the calibrators, their density bias, zero points and spectroscopic failures. The standard deviation of each bin's mean redshift over the realisations is 0.010, 0.006, 0.011 and 0.012. The release calls this a floor: one calibration field, so no variance between fields. The ICE forecast on the next slide uses these as its priors on the source redshift shifts.</li>
+      <li><strong>Photo-$z$ scatter</strong> — $\sigma_{\rm NMAD}$ of $(z_B - z_{\rm spec})/(1+z_{\rm spec})$ for the 9,917 calibrators is 0.057, with 11 % beyond 0.15 and a median offset of +0.012; per BPZ bin 0.052, 0.053, 0.051, 0.054 (outliers 9, 3, 12, 8 %). Measured here from provenance/nz_calibrators.npz. The calibrators are brighter than the shear sample on average, so the sources' own scatter is likely larger.</li>
+      <li><strong>Blinding</strong> — catalogues, masks and $n(z)$ are not blinded; every cosmological statistic measured from the shapes is.</li>
+    </ul>
+    <details><summary>Sources</summary>
+      <p>Release vos:cfis/weak_lensing/ShapePipe/v2.x/v2.0.0/ (its README), files named above; figure 2612_DESI_UNIONS/make_unions_v2_nz.py, which also writes unions_v2_nz.json.</p>
+    </details>
+  </aside>
+</section>

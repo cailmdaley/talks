@@ -1,0 +1,14 @@
+<section data-layout="figure">
+  <h2>DESI DR1 overlaps 1,500 deg² of the UNIONS footprint</h2>
+  <figure>
+    <img src="images/desi_unions_overlap.png" alt="Mollweide map in equatorial coordinates: the UNIONS v2 tomographic footprint north of declination 30 in blue, DESI DR1 coverage in beige, and their overlap in green, patchy across the UNIONS north">
+    <span class="source">UNIONS v2 bins (blue), DESI DR1 BGS and LRG coverage (beige), overlap (green); equatorial</span>
+  </figure>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Map</strong> — Mollweide projection in equatorial coordinates centred on RA 150°, at HEALPix nside 128. Blue: the UNIONS v2 tomographic footprint (4,582 deg²). Beige: DESI DR1 coverage, where the smaller of the BGS_BRIGHT and LRG random densities (random file 0 of the public LSS catalogues, v1.5) exceeds 5 % of its full value. Green: where the two overlap.</li>
+      <li><strong>Area</strong> — the overlap touches 1,534 deg² of the UNIONS footprint at nside 1024; DR1's randoms fill those pixels at a median of half their full density, so in DESI's own area convention the overlap is 800 deg². DR1 is patchy in the UNIONS north, where it has fewer passes (1.9 LRG tiles per random against 2.4 south of $\delta=30°$).</li>
+    </ul>
+    <details><summary>Sources</summary><p>Map drawn by desi_map.py in the forecast code (felt fiber unions-3x2pt-forecast); window and areas from desi_lens.py.</p></details>
+  </aside>
+</section>

@@ -1,0 +1,46 @@
+<section data-layout="figure-text" data-split="60">
+  <h2>With DESI DR1 lenses UNIONS 3×2pt reaches 2.1 % on $S_8$</h2>
+  <figure>
+    <img src="images/desi_unions_forecast_0.png" alt="S8 against Omega_m relative to the input cosmology: v2 cosmic shear alone, and the 3x2pt with SPHEREx LSx lenses, which is narrower in S8 and much narrower in Omega_m">
+    <img class="fragment" data-fragment-index="1" src="images/desi_unions_forecast_1.png" alt="The 3x2pt with DESI DR1 lenses drawn over them: as narrow as LSx in S8, wider in Omega_m">
+    <img class="fragment" data-fragment-index="2" src="images/desi_unions_forecast_2.png" alt="The 3x2pt with DESI lenses over the whole UNIONS footprint: the narrowest contour in both parameters">
+  </figure>
+  <div class="text">
+    <ul>
+      <li>DR1 overlaps 1,500 deg² of UNIONS</li>
+      <li>BGS and LRG: six bins to $z=1.1$</li>
+      <li>DESI on all of UNIONS: 1.9 %</li>
+    </ul>
+  </div>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Contours</strong> — 68 % and 95 % of chains run on the model prediction itself, with no noise added, so each posterior sits on the input cosmology ($S_8=0.839$, $\Omega_\mathrm{m}=0.319$, the origin of both axes) and its width is the expected error. No data vector is measured or looked at. The sources and every source-side setting are those of the previous slide: four v2 bins on 4,582 deg², densities scaled to the whole sample's shear weight, the release's $n(z)$ realizations as the prior on each bin's mean redshift, shear at $300 \lt \ell \lt 1600$. Only the lenses change.</li>
+      <li><strong>Widths</strong> ($\sigma(S_8)$, $\sigma(\Omega_\mathrm{m})$, $\sigma(\sigma_8)$) — shear alone 0.0215, 0.067, 0.099; 3×2pt with SPHEREx LSx 0.0171, 0.034, 0.055; with DESI DR1 0.0177, 0.050, 0.074 (2.1 % on $S_8$); with DESI on the whole UNIONS footprint 0.0160, 0.029, 0.046 (1.9 %). Figure of merit $1/\sqrt{\det C}$ of ($\Omega_\mathrm{m}$, $S_8$): 830, 1,880, 1,220 and 2,260. 16,000 effective samples each; second sampler seeds give 0.0174 and 0.050 (DR1), 0.0162 and 0.029 (all of UNIONS).</li>
+      <li><strong>Reading it</strong> — DR1 on about a third of LSx's area nearly matches it on $S_8$: $S_8$ is limited by baryon feedback and source redshifts, while the lenses' main job is to break the $\Omega_\mathrm{m}$–$S_8$ degeneracy, and that needs area, so DR1 is 50 % wider than LSx on $\Omega_\mathrm{m}$. Part of DESI's showing on $S_8$ is its spectroscopic redshifts (lens shifts held to 0.001 against LSx's 0.008). With the 0.024 prior on each source bin's redshift shift instead of the realizations, DR1 and LSx are equal on $S_8$: 0.0199 and 0.0200, with 0.053 and 0.035 on $\Omega_\mathrm{m}$.</li>
+      <li><strong>DESI on all of UNIONS</strong> — what a DESI footprint covering the UNIONS north would give: the same six bins with the densities DR1 has in the overlap, on the whole UNIONS footprint. Whether the final DESI footprint covers all of it was not checked here. DR1's fibre completeness is below the final survey's, so the densities are conservative; full coverage is the optimistic part. With the 0.024 source prior: 0.0184 and 0.030.</li>
+    </ul>
+    <details><summary>The DR1 overlap and its window</summary>
+      <p>DR1's random catalogues (which reproduce DESI's DR1 areas, 7,473 deg² for BGS and 5,740 deg² for LRG) reach 1,534 deg² of the UNIONS footprint, but at a median fraction of 0.5 of the full random density there (0.66 for LRG south of $\delta=30°$): DR1's area is an effective area, smaller than the sky its tiles span. The forecast's lens window is the UNIONS footprint times the smaller of the BGS and LRG fractions (774 deg² summed, 890 deg² as the effective area for cosmic variance), with each tracer's density taken over its own random area. Spreading the same galaxies evenly over all 1,534 deg² instead gives 0.0172 and 0.046, so the DR1 answer is 0.017–0.018 on $S_8$ and 0.046–0.050 on $\Omega_\mathrm{m}$. The single window undercounts BGS, whose coverage exceeds LRG's (1,150 deg² of random area against 860).</p>
+    </details>
+    <details><summary>Lens sample and its sources</summary>
+      <p>The bins of Heydenreich et al. 2025 (DESI DR1 galaxy–galaxy lensing, <a href="https://arxiv.org/abs/2506.21677">arXiv:2506.21677</a>, Sect. 2.1): BGS_BRIGHT at $0.1$–$0.2$, $0.2$–$0.3$, $0.3$–$0.4$ with $M_r \lt -19.5$, $-20.5$, $-21.0$, and LRG at $0.4$–$0.6$, $0.6$–$0.8$, $0.8$–$1.1$, cut from the public DR1 LSS clustering catalogues (v1.5, NGC and SGC; <a href="https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/LSS/iron/LSScats/v1.5/">data.desi.lbl.gov</a>). The catalogues carry no absolute magnitude, so the cut is $r - 5\log_{10}(D_L\,h/\mathrm{Mpc}) - 25$ with no k- or evolution correction, its threshold in each bin set so that the whole-DR1 count equals their Table 6 (841,359, 666,330, 451,978); the thresholds land at $-19.69$, $-20.68$, $-21.15$. The LRG counts reproduce their Table 7 exactly (506,911, 771,894, 859,822).</p>
+      <p>In the overlap: 132,089, 99,055, 67,933 BGS and 72,237, 113,128, 125,755 LRG, mean redshifts 0.16, 0.26, 0.35, 0.51, 0.71, 0.91, densities 0.032, 0.024, 0.016, 0.023, 0.037, 0.041 arcmin⁻² per unit of random area. $n(z)$: the catalogues' redshifts in the overlap, weighted by their WEIGHT column.</p>
+      <p>Linear bias from Prada et al. 2023 (<a href="https://arxiv.org/abs/2306.06315">arXiv:2306.06315</a>): BGS 1.14, 1.29, 1.41, the Uchuu fit to the One-Percent Survey clustering at the three thresholds (Table 4; the data alone give 0.98, 1.20, 1.33); LRG 1.89 at $z=0.65$ (Table 5, all LRGs) carried to each bin with $b\,D(z)$ fixed: 1.76, 1.94, 2.13. Magnification slope $s=0.4\,\alpha$, with $\alpha$ from Heydenreich et al. Table 3: 0.38, 0.65, 0.88, 1.02, 1.00, 1.03.</p>
+    </details>
+    <details><summary>Assumed, one line each</summary>
+      <ul>
+        <li><strong>Overlap and window</strong>: as above; the two treatments bracket the DR1 width.</li>
+        <li><strong>Bias</strong> from One-Percent clustering and Uchuu, not measured on these bins; flat prior 0.5–3 in the chain.</li>
+        <li><strong>Priors</strong>: lens redshift shifts $N(0, 0.001)$ (spectroscopic), magnification slopes $N(s, 0.2)$ as for LSx; every other nuisance and prior as on the previous slide.</li>
+        <li><strong>Scale cuts</strong> as for LSx: lenses at $\ell \gt 20$ and $k \lt 0.2\,h$/Mpc for clustering (autos only) and $0.15$ for galaxy–galaxy lensing; a lens–source pair is kept when the source bin's mean redshift is at least 0.17 beyond the lens bin's, the rule that reproduces the LSx pair list: 10 of 24 pairs, none for the last LRG bin.</li>
+        <li><strong>Not in the model</strong>: RSD, nonlinear bias, lens density systematics. ELGs are left out: at $z \gt 1.1$ they lie behind nearly all UNIONS sources.</li>
+      </ul>
+    </details>
+    <details><summary>Covariance and checks</summary>
+      <p>The same coupled Gaussian plus super-sample covariance as the LSx forecast, recomputed for the DESI bins and windows. The noiseless vector has $\chi^2=10^{-6}$ at the input; the JAX likelihood agrees with a direct Cholesky at a shifted point to $10^{-7}$. A reviewer who did not write the code re-derived every width from the chains, checked convergence (two halves of each chain agree to 0.0002) and that the chains ran with the DESI priors. Fisher widths, all with the 0.024 source prior, are 12–25 % narrower than the matching chains: DR1 0.0168 and 0.0425 against 0.0199 and 0.053, all of UNIONS 0.0158 and 0.0267 against 0.0184 and 0.030, LSx 0.0174 and 0.0312 against 0.0200 and 0.035.</p>
+    </details>
+    <details><summary>Sources</summary>
+      <p>Figure 2612_DESI_UNIONS/make_unions_desi_forecast.py, numbers in unions_desi_forecast.json (desi100_* DR1, desiB100_* DR1 spread over the whole overlap, desiU100_* all of UNIONS, v092f100_* LSx and shear; *_dzrel_* drawn, *_hi_* with the 0.024 prior). Chains of 30 November on fir, JAX CLOE likelihood with nested sampling, 8 to 14 minutes on 64 threads each. Lens sample built by desi_lens.py; code and recipe in the felt fiber unions-3x2pt-forecast, code/README.</p>
+    </details>
+  </aside>
+</section>
