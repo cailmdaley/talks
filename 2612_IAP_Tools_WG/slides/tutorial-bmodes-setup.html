@@ -1,15 +1,19 @@
 <section data-layout="points">
   <h2>Tutorial B: clone a published paper &amp; open Lightcone Lab</h2>
   <p class="small">Explore online with zero install: <a href="https://cailmdaley.github.io/unions-bmodes-mystra/">cailmdaley.github.io/unions-bmodes-mystra</a> — or, <strong>if we're ambitious</strong>, run it locally:</p>
-  <div class="prompt-box">
-    <p>Clone <span class="url">https://github.com/cailmdaley/unions-bmodes-mystra</span> into a sibling folder (full clone, no <code>--depth 1</code>), set it up following its README, and open it in <strong>Lightcone Lab</strong> (<span class="url">https://docs.lightconeresearch.org/lightcone-lab/getting-started</span>) in JupyterLab.</p>
+  <div class="cols">
+    <div>
+      <div class="prompt-box">
+        <p>Clone <span class="url">https://github.com/cailmdaley/unions-bmodes-mystra</span> into a sibling folder (full clone, no --depth 1), set it up following its README, and open it in <strong>Lightcone Lab</strong> (<span class="url">https://docs.lightconeresearch.org/lightcone-lab/getting-started</span>) in JupyterLab.</p>
+      </div>
+    </div>
   </div>
-  <p class="source">Full clone for commit provenance · public PyPI: <code>uv tool install jupyterlab --with "jupyterlab-lightcone[full]"</code>.</p>
+  <p class="source">Full clone for commit provenance · public PyPI: uv tool install jupyterlab --with "jupyterlab-lightcone[full]".</p>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Why this works for everyone</strong> Lightcone Lab (<code>jupyterlab-lightcone[full]</code>) is public on PyPI and opens any ASTRA project in JupyterLab with Project Home, ASTRA Inventory, pipeline freshness, provenance, report preview, and agent sessions — no private repo required.</li>
+      <li><strong>Why this works for everyone</strong> Lightcone Lab (jupyterlab-lightcone[full]) is public on PyPI and opens any ASTRA project in JupyterLab with Project Home, ASTRA Inventory, pipeline freshness, provenance, report preview, and agent sessions — no private repo required.</li>
       <li><strong>Adaptive time</strong> pure CLI + agent + public JupyterLab scales smoothly to whatever minutes remain (5–15 min).</li>
-      <li><strong>Sub-analyses version note</strong> Paper II uses nested ASTRA sub-analyses; its <code>README.md</code> pins the <code>lightcone-cli</code> commit (<code>b8aee5b9d</code>) that supports them until 0.6 ships on PyPI.</li>
+      <li><strong>Sub-analyses version note</strong> Paper II uses nested ASTRA sub-analyses; its README.md pins the lightcone-cli commit (b8aee5b9d) that supports them until 0.6 ships on PyPI.</li>
     </ul>
     <details><summary>Sources</summary>
       <p><a href="https://github.com/cailmdaley/unions-bmodes-mystra">cailmdaley/unions-bmodes-mystra</a>; <a href="https://docs.lightconeresearch.org/lightcone-lab/getting-started">Lightcone Lab Quick Start</a>.</p>

@@ -4,25 +4,25 @@
     <div>
       <span class="kicker">Try with your agent in paper-ii/</span>
       <div class="prompt-box">
-        <p><strong>Flip PSF leakage:</strong> “Turn off PSF leakage correction (<code>leakage_correction=uncorrected</code>), rematerialize the harmonic $C_\ell$ figure, and compare full-range vs fiducial PTEs.”</p>
-        <p><strong>Switch catalog:</strong> “Switch <code>fiducial_catalog</code> to <code>initial</code> and remake the pure E/B figure.”</p>
+        <p><strong>Flip PSF leakage:</strong> “Turn off PSF leakage correction, rematerialize the $C_\ell$ figure, and compare full-range vs fiducial PTEs.”</p>
+        <p><strong>Switch catalog:</strong> “Switch to the initial catalog and remake the pure E/B figure.”</p>
       </div>
     </div>
     <div>
       <span class="kicker">What changes (observed live)</span>
       <ul>
-        <li><strong>Uncorrected $C_\ell^{BB}$:</strong> full-range PTE drops <strong>0.136 → 0.077</strong> ($\ell &lt; 300$), while the fiducial cut ($300 &lt; \ell &lt; 1600$) holds steady (<strong>0.299 → 0.292</strong>)</li>
-        <li><strong>Initial catalog $\xi_-^B$:</strong> fiducial PTE drops <strong>0.019 → 0.001</strong> (fails null test)</li>
-        <li><strong>Out-of-scope ask</strong> (e.g. Blind B): agent reads <code>CLAUDE.md</code> and declines cleanly</li>
+        <li><strong>Uncorrected $C_\ell^{BB}$:</strong> full-range PTE <strong>0.136 → 0.077</strong> ($\ell &lt; 300$); fiducial cut holds steady (<strong>0.299 → 0.292</strong>)</li>
+        <li><strong>Initial catalog $\xi_-^B$:</strong> fiducial PTE <strong>0.019 → 0.001</strong> (fails null test)</li>
+        <li><strong>Out-of-scope ask</strong> (Blind B): agent declines cleanly</li>
       </ul>
     </div>
   </div>
-  <p class="source">Clean up when done: <code>lc compute down local</code> · locally runnable: <code>fiducial_catalog</code> × <code>leakage_correction</code>.</p>
+  <p class="source">Clean up: lc compute down local · runnable locally: fiducial_catalog × leakage_correction.</p>
   <aside class="notes">
     <ul class="skim">
       <li><strong>Why this lands</strong> turning off PSF leakage correction visibly degrades low-$\ell$ $C_\ell^{BB}$ while leaving the fiducial cut intact — directly demonstrating why Paper II adopted its scale cut. Switching to the initial catalog breaks the $\xi_-^B$ null test (PTE 0.019 → 0.001).</li>
-      <li><strong>By hand (without an agent)</strong> <code>python3 tools/new_universe.py uncorrected leakage_correction=uncorrected</code>, commit, then <code>lc materialize local uncorrected/significance.cl_data_vector_figure</code> (~20 s).</li>
-      <li><strong>Boundaries</strong> asking for Blind B or adaptive quadrature tests whether the agent respects <code>CLAUDE.md</code> constraints rather than fabricating a workaround.</li>
+      <li><strong>By hand (without an agent)</strong> python3 tools/new_universe.py uncorrected leakage_correction=uncorrected, commit, then lc materialize local uncorrected/significance.cl_data_vector_figure (~20 s).</li>
+      <li><strong>Boundaries</strong> asking for Blind B or adaptive quadrature tests whether the agent respects CLAUDE.md constraints rather than fabricating a workaround.</li>
     </ul>
   </aside>
 </section>

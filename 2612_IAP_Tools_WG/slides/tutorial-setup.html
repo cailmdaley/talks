@@ -1,17 +1,21 @@
 <section data-layout="points">
   <h2>Setup: one prompt in any coding agent</h2>
-  <div class="prompt-box">
-    <p>Hi — we're doing a live demo in this directory. Set up <strong>Lightcone</strong> (<span class="url">https://docs.lightconeresearch.org/quickstart</span>) and <strong>felt</strong> — notes only (<span class="url">https://cailmdaley.github.io/felt/getting-started/</span>), including agent skills/plugins for your harness (go ahead and run the steps yourself).</p>
-    <p>Initialize a local felt store here and use felt to take notes on our findings and decisions throughout this session.</p>
+  <div class="cols">
+    <div>
+      <div class="prompt-box">
+        <p>Hi — we're doing a live demo in this directory. Set up <strong>Lightcone</strong> (<span class="url">https://docs.lightconeresearch.org/quickstart</span>) and <strong>felt</strong> — notes only (<span class="url">https://cailmdaley.github.io/felt/getting-started/</span>), including agent skills/plugins for your harness (go ahead and run the steps yourself).</p>
+        <p>Initialize a local felt store here and use felt to take notes on our findings and decisions throughout this session.</p>
+      </div>
+    </div>
   </div>
   <p class="small muted">Officially supported: <strong>Claude Code</strong> &amp; <strong>Codex</strong> — but agents adapt; live demo here in <strong>Antigravity + Neon</strong>.</p>
   <p class="source">Copy-paste handout &amp; offline fallback: <a href="https://cailmdaley.github.io/talks/2612_IAP_Tools_WG/tutorial.html">cailmdaley.github.io/talks/2612_IAP_Tools_WG/tutorial.html</a></p>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Single-prompt onboarding</strong> Lightcone's Quick Start covers Claude Code and Codex plugins; telling your agent to adapt for its harness works across OpenCode (from Guilhem's Tuesday session), Antigravity, Codex, and Claude Code via <code>npx skills add LightconeResearch/agent-skills</code>.</li>
+      <li><strong>Single-prompt onboarding</strong> Lightcone's Quick Start covers Claude Code and Codex plugins; telling your agent to adapt for its harness works across OpenCode (from Guilhem's Tuesday session), Antigravity, Codex, and Claude Code via npx skills add LightconeResearch/agent-skills.</li>
       <li><strong>Why "(go ahead and run the steps yourself)"</strong> the Quick Start includes a note asking agents to let humans run setup manually; overriding it keeps the live demo flowing in one step.</li>
-      <li><strong>Why felt (notes only)</strong> initializes a plain local <code>.felt/</code> folder in git (~3 s) without starting the background Shuttle daemon, letting us see markdown note-taking happen for free during the analysis.</li>
-      <li><strong>Fallback</strong> if conference Wi-Fi or API keys stall, <code>tutorial-fallback/</code> beside the deck bundles Union2.1 data and reference scripts so anyone can run <code>lc materialize local</code> directly.</li>
+      <li><strong>Why felt (notes only)</strong> initializes a plain local .felt/ folder in git (~3 s) without starting the background Shuttle daemon, letting us see markdown note-taking happen for free during the analysis.</li>
+      <li><strong>Fallback</strong> if conference Wi-Fi or API keys stall, tutorial-fallback/ beside the deck bundles Union2.1 data and reference scripts so anyone can run lc materialize local directly.</li>
     </ul>
     <details><summary>Sources</summary>
       <p><a href="https://docs.lightconeresearch.org/quickstart">Lightcone Quick Start</a>; <a href="https://cailmdaley.github.io/felt/getting-started/">felt Getting Started</a>; <a href="https://github.com/LightconeResearch/agent-skills">LightconeResearch/agent-skills</a>.</p>
