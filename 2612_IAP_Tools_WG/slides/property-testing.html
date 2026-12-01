@@ -1,0 +1,18 @@
+<section data-layout="points">
+  <h2>Property tests: state the invariant, let the machine hunt</h2>
+  <ul>
+    <li>Write what must always hold; a generator searches the inputs for a counterexample</li>
+    <li class="fragment">But a test built from your own model can only agree with it</li>
+    <li class="fragment">UNIONS: property tests passed a “no-op” change that was false for every released catalogue</li>
+    <li class="fragment">The fix was a regression test against a real released product</li>
+  </ul>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Draft</strong> new slide from Cail's brain dump; examples from Cail's own Loom notes.</li>
+      <li><strong>What it is</strong> instead of hand-picked examples, state invariants and let a generator (Hypothesis, fast-check, proptest) search for inputs that break them. In Cail's software work "generators are the spec"; one placement suite over a 420-row grid of states found three more bugs of a known family on arrival.</li>
+      <li><strong>The cosmology lesson</strong> sp_validation removed a PSF-size substitution as a "no-op" because two columns were identical per object. True for every catalogue the current stack produces, false for every released v1 catalogue: they agreed on only 1–4% of rows. The adapter's property tests compared v1 against a hand-mapped v2 twin, so both sides shared the premise. Two independent checks caught it within an hour by comparing against a released product.</li>
+      <li><strong>Name for it</strong> cosmology already has one: injection-recovery. Name the part of the check you didn't build.</li>
+      <li><strong>Mutation check</strong> break the property on purpose and confirm the test fails: in one blinding suite, two of four new tests still passed with the property broken.</li>
+    </ul>
+  </aside>
+</section>

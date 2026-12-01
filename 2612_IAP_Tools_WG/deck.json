@@ -8,56 +8,60 @@
   "description": "Agentic engineering principles for cosmology, Lightcone Research, and two hands-on tutorials: Union2.1 supernovae and UNIONS Paper II B-modes.",
   "preview": "images/ice_lightcone_studio_unions.png",
   "previewMode": "screen",
-  "footer": "Cail Daley\u2003\u2003GDR CoPhy Tools WG · IAP\u2003\u20032 Dec 2026",
+  "footer": "Cail Daley  GDR CoPhy Tools WG · IAP  2 Dec 2026",
   "theme": "aquarelle",
   "css": "deck.css",
   "draft": false,
   "local": [
-    { "url": "http://localhost:5318/", "start": "lightcone-demo studio" }
+    {
+      "url": "http://localhost:5318/",
+      "start": "lightcone-demo studio"
+    }
   ],
   "sections": [
     {
-      "title": "Agentic engineering",
-      "outline": "Capabilities and falling token costs, new engineering constraints for astronomy, context and prompt caching, agent teams, searchable wikis, and simulation-based verification with its failure modes.",
+      "title": "Part 1 · Scaling scientific labor with agentic engineering",
+      "outline": "Capabilities and falling costs, which scientific labor scales, and the agentic engineering practices emerging in response: multi-agent work, context and wikis, project management, new development practices, and verification with simulations.",
       "slides": [
         "title",
         "overview",
         "metr",
         "costs",
+        "scaling-bridge",
         "agentic",
-        "context",
-        "prompt-caching",
+        "choice",
+        "practices",
+        "delegation",
         "agent-teams",
+        "generated-workflow",
+        "peer-messaging",
+        "context",
         "wiki",
+        "dreaming",
+        "multiplayer",
+        "talk-to-model",
+        "review-reports",
+        "project-manager",
+        "read-code",
+        "property-testing",
+        "software-development",
+        "roles",
         "agents",
-        "verification-limits"
+        "agentic-unit-tests"
       ]
     },
     {
-      "title": "Lightcone Research",
-      "outline": "Why high agent throughput needs structured provenance, the ASTRA specification and Lightcone stack, a live Lightcone Studio demonstration on UNIONS Paper II, and which scientific labor scales.",
+      "title": "Part 2 · Lightcone Research and a hands-on tutorial",
+      "outline": "Why high agent throughput needs structured provenance, the ASTRA specification and Lightcone stack, a live Lightcone Studio demonstration on UNIONS Paper II, and which scientific labor scales. Then a tutorial in two parts. A: Build a Lightcone analysis from scratch on 580 Union2.1 Type Ia supernovae: setup across Claude Code, OpenCode and Codex, fit flat ΛCDM, verify Suzuki et al. (2012) against the cached PDF, and record systematic covariance as an ASTRA decision. B: Explore, click, and extend a published A&A cosmology analysis (UNIONS-3500 Paper II B-modes) in Lightcone Studio: clone the laptop branch, toggle decisions live, prompt a new universe, and edit a figure recipe.",
       "slides": [
         "chaos",
         "lightcone-research",
         "lightcone",
-        "choice"
-      ]
-    },
-    {
-      "title": "Tutorial A: Union2.1",
-      "outline": "Build a Lightcone analysis from scratch on 580 Union2.1 Type Ia supernovae: setup across Claude Code, OpenCode and Codex, fit flat ΛCDM, verify Suzuki et al. (2012) against the cached PDF, and record systematic covariance as an ASTRA decision.",
-      "slides": [
         "tutorial-overview",
         "tutorial-setup",
         "tutorial-step1",
         "tutorial-step2",
-        "tutorial-step3"
-      ]
-    },
-    {
-      "title": "Tutorial B: Paper II B-modes",
-      "outline": "Explore, click, and extend a published A&A cosmology analysis (UNIONS-3500 Paper II B-modes) in Lightcone Studio: clone the laptop branch, toggle decisions live, prompt a new universe, and edit a figure recipe.",
-      "slides": [
+        "tutorial-step3",
         "tutorial-bmodes-setup",
         "tutorial-bmodes-explore",
         "closing"
@@ -67,10 +71,9 @@
       "title": "Backup",
       "outline": "Cost versus intelligence benchmarks, harnesses as working environments, generated multi-agent workflows, HTML review reports, and optional Lightcone Lab setup in JupyterLab.",
       "slides": [
+        "prompt-caching",
         "cost-performance",
         "harnesses",
-        "generated-workflow",
-        "review-reports",
         "tutorial-viewer"
       ]
     }

@@ -1,0 +1,34 @@
+<section data-layout="figure">
+  <h2>Delegate to sub-agents for scoped work</h2>
+  <figure>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="You talk to an agent; on the next step the agent hands scoped work to a sub-agent.">
+      <path d="M245 300 H525" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+      <circle cx="165" cy="300" r="80" class="fill-rose wash" opacity="0.55"></circle>
+      <circle cx="165" cy="300" r="80" class="fill-none stroke-accent" stroke-width="3.5"></circle>
+      <text x="165" y="313" text-anchor="middle" font-size="38" class="fill-accent">You</text>
+
+      <circle cx="620" cy="300" r="90" class="fill-sky wash" opacity="0.55"></circle>
+      <circle cx="620" cy="300" r="90" class="fill-none stroke-teal" stroke-width="3.5"></circle>
+      <text x="620" y="313" text-anchor="middle" font-size="38" class="fill-teal">Agent</text>
+
+      <g class="fragment">
+        <path d="M710 300 Q900 300 1070 135" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+        <circle cx="1150" cy="130" r="80" class="fill-sky wash" opacity="0.4"></circle>
+        <circle cx="1150" cy="130" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
+        <text x="1150" y="143" text-anchor="middle" font-size="36" class="fill-cobalt">Sub-agent</text>
+      </g>
+
+      <text x="800" y="590" text-anchor="middle" font-size="38"><tspan class="fill-ink">Useful pattern: </tspan><tspan class="fill-teal">strong model for discussion and planning</tspan></text>
+      <text x="800" y="640" text-anchor="middle" font-size="38" class="fill-cobalt">sub-agent for scoped exploration and implementation</text>
+    </svg>
+  </figure>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Build</strong> start with you → main agent → tools. Advance adds a bounded worker with its own context: literature search, code investigation, review, implementation.</li>
+      <li><strong>Who holds what</strong> the main session carries the relationship with you and integrates the result. Delegation is not necessarily parallel, and a returned summary is not proof of correctness.</li>
+      <li><strong>Forks vs fresh context</strong> separate context does not always mean a fork: Claude Code supports both full-history forks and fresh-context agents; Codex can inherit all, some or none of the conversation.</li>
+      <li><strong>Two uses</strong> an independent side investigation, or a conversational lead delegating implementation and exploration. Model-cost allocation comes on the teams slide.</li>
+      <li><strong>Source</strong> ported from the Crete keynote (Sep 2026), content unchanged.</li>
+    </ul>
+  </aside>
+</section>

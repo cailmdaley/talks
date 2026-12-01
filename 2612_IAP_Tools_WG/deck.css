@@ -81,14 +81,14 @@
 /* Cost comparison cards */
 .slide .cost-grid {
   display: grid; grid-template-columns: 1fr auto 1fr; gap: 36px; align-items: center;
-  margin-top: 24px;
+  margin-top: 8px;
 }
 .slide .cost-card {
-  background: var(--panel); border-radius: 10px; padding: 26px 36px; text-align: center;
+  background: var(--panel); border-radius: 10px; padding: 12px 36px; text-align: center;
   border-top: 6px solid var(--accent);
 }
 .slide .cost-card.teal-top { border-top-color: var(--teal); }
-.slide .cost-card .big { display: block; font-size: var(--t-display); font-weight: 600; line-height: 1.05; margin: 12px 0; }
+.slide .cost-card .big { display: block; font-size: var(--t-display); font-weight: 600; line-height: 1.0; margin: 2px 0; }
 .slide .cost-arrow { font-size: var(--t-head); color: var(--muted); }
 
 /* Logo rows for harnesses backup slide */
@@ -100,3 +100,37 @@
 .slide .mini-table th, .slide .mini-table td { padding: 10px 14px; border-bottom: 1px solid var(--rule); text-align: left; }
 .slide .mini-table th { color: var(--muted); font-weight: 600; }
 .slide .mini-table tr.hl td { font-weight: 700; color: var(--teal); }
+
+/* Sources & notes: each note's label on its own line, the text below it */
+.slide.detail.notes ul.skim > li > strong:first-child { display: block; }
+
+/* scaling bridge: the agentic wording gives way to the computational one in place */
+.slide .cols.bridge-stack { display: grid; grid-template-columns: 1fr; margin-top: 40px; }
+.slide .bridge-stack > ul { grid-area: 1 / 1; }
+.slide .bridge-stack strong.teal { color: var(--teal); }
+.slide .bridge-coda { text-align: center; margin-top: 40px; }
+
+/* sub-bullets keep the size of the list they sit in */
+.slide ul ul, .slide ol ul { font-size: inherit; }
+/* overview: core questions as a compact list */
+.slide .core-qs { margin-top: 18px; }
+.slide .core-qs .kicker { margin-bottom: 0; }
+.slide .core-qs ul { margin-top: 0; }
+.slide .core-qs li { margin: 0; line-height: 1.25; }
+.slide ol > li { margin-bottom: 4px; }
+.slide .cols.core-qs { display: block; }
+
+.slide[data-layout="figure-text"] > .body > .text.tight { gap: 22px; } .slide .text.tight p { margin: 0; line-height: 1.15; }
+
+/* slide 3: the METR plot squishes down on the first click to make room for the agent-hours band */
+.metr-chart .sq-move, .metr-chart .sq-scale, .metr-chart .sq-fade { transform-box: view-box; transition: transform 1.2s ease-in-out, opacity 0.5s ease; }
+.metr-chart .sq-scale { transform-origin: 0px 625px; }
+.reveal .slide:has(.metr-squish.visible) .metr-chart .sq-move { transform: translateY(var(--dy)); }
+.reveal .slide:has(.metr-squish.visible) .metr-chart .sq-scale { transform: scaleY(0.6238); }
+.reveal .slide:has(.metr-squish.visible) .metr-chart .sq-fade { opacity: 0; }
+.reveal .metr-chart .metr-squish.visible { transition-delay: 0.9s; }
+
+.slide ul.practices > li { margin-bottom: 6px; }
+.slide[data-layout="title"]:has(figure.art) h1.three-lines { max-width: 1180px; white-space: pre; }  /* title on exactly 3 lines, at the newlines in the source */
+/* slide 3: Mythos point and label share one darker ochre, dark enough for text */
+.slide svg .fill-mythos { fill: #85600F; } .slide svg .stroke-mythos { stroke: #85600F; }

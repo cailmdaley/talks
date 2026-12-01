@@ -1,0 +1,51 @@
+<section data-layout="figure-text" data-split="60">
+  <h2>Agents “dream” between sessions to consolidate their notes</h2>
+  <figure>
+    <svg viewBox="0 0 900 640" role="img" aria-label="A day's session logs flow overnight into a reflection step, which corrects notes and writes new rules and wiki pages for the next morning.">
+      <defs>
+        <marker id="dream-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" class="fill-none stroke-muted" stroke-width="1.6"></path></marker>
+      </defs>
+      <text x="130" y="70" text-anchor="middle" font-size="36" class="fill-accent">Day</text>
+      <g class="fill-panel stroke-rule" stroke-width="2">
+        <rect x="40" y="110" width="180" height="70" rx="6"></rect>
+        <rect x="40" y="200" width="180" height="70" rx="6"></rect>
+        <rect x="40" y="290" width="180" height="70" rx="6"></rect>
+        <rect x="40" y="380" width="180" height="70" rx="6"></rect>
+      </g>
+      <g font-size="30" text-anchor="middle" class="fill-ink">
+        <text x="130" y="155">session</text><text x="130" y="245">session</text><text x="130" y="335">session</text><text x="130" y="425">session</text>
+      </g>
+      <path d="M235 280 H345" class="fill-none stroke-muted pencil" stroke-width="3" marker-end="url(#dream-arr)"></path>
+
+      <circle cx="450" cy="280" r="105" class="fill-sky wash" opacity="0.7"></circle>
+      <circle cx="450" cy="280" r="100" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
+      <text x="450" y="70" text-anchor="middle" font-size="36" class="fill-cobalt">Night</text>
+      <text x="450" y="270" text-anchor="middle" font-size="36" class="fill-cobalt">reflect</text>
+      <text x="450" y="310" text-anchor="middle" font-size="30" class="fill-cobalt">on the logs</text>
+
+      <path d="M555 280 H660" class="fill-none stroke-muted pencil" stroke-width="3" marker-end="url(#dream-arr)"></path>
+      <text x="775" y="70" text-anchor="middle" font-size="36" class="fill-teal">Morning</text>
+      <g font-size="32" class="fill-teal">
+        <text x="675" y="200">fixed notes</text>
+        <text x="675" y="260">new rules</text>
+        <text x="675" y="320">wiki pages</text>
+        <text x="675" y="380">a digest</text>
+      </g>
+      <text x="450" y="560" text-anchor="middle" font-size="34" class="fill-ink">like replaying experience during sleep</text>
+    </svg>
+  </figure>
+  <div class="text">
+    <p>Offline, the agent reflects on its logs “to fix mistakes or produce new notes and representations.”</p>
+    <p class="fragment">Ours runs nightly: it reads the day's turns and the agents' board, and leaves a digest and new rules.</p>
+  </div>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Draft</strong> new slide from Cail's brain dump.</li>
+      <li><strong>Anthropic's account</strong> "The components of agent memory", Lance Martin, Anthropic Engineering, 6 Nov 2026: while idle between sessions the agent reflects on its logs "to fix mistakes or produce new notes and representations. This process is often called dreaming." It checks notes against transcripts, builds linked wiki pages, promotes key notes to the always-loaded layer, finds repeated mistakes across sessions. Compared to the hippocampus replaying experience during sleep.</li>
+      <li><strong>Their numbers</strong> on ~350k files the wiki alone went from 13% (2 dreamed sessions) to 48% (128); wiki plus search 61% vs 53% for search alone. Read from the page by a research agent today; Cail to confirm before quoting aloud.</li>
+      <li><strong>Product</strong> dreaming is also a research-preview feature of Claude Managed Agents (May 2026), with the option to review changes before they land.</li>
+      <li><strong>Cail's version</strong> a scheduled agent every night at 04:30 reads every turn Cail typed or dictated that day plus the agents' board; cheap readers go through it chunk by chunk and a stronger model acts. Example rule it wrote: a deliverable for other people is started only on Cail's own words, after an unasked deck.</li>
+      <li><strong>Sources</strong> <a href="https://anthropic.com/engineering/components-of-agent-memory">anthropic.com/engineering/components-of-agent-memory</a>.</li>
+    </ul>
+  </aside>
+</section>

@@ -1,0 +1,57 @@
+<section data-layout="figure-text" data-split="50">
+  <h2>Rethinking scientific software development</h2>
+  <figure>
+    <svg viewBox="0 0 900 610" role="img" aria-label="Above, the old picture: a pull request is checked, merged and lands in a pristine main branch. Below, a loop: change main, run on the data, look at the plots, notice and fix, and change again.">
+      <defs>
+        <marker id="sw-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" class="fill-none stroke-muted" stroke-width="1.6"></path></marker>
+      </defs>
+      <text x="40" y="52" font-size="36" class="fill-muted">The old picture</text>
+      <g class="fill-panel stroke-rule" stroke-width="2">
+        <rect x="30" y="80" width="130" height="70" rx="6"></rect>
+        <rect x="220" y="80" width="200" height="70" rx="6"></rect>
+        <rect x="480" y="80" width="150" height="70" rx="6"></rect>
+        <rect x="690" y="80" width="190" height="70" rx="6"></rect>
+      </g>
+      <g font-size="36" text-anchor="middle" class="fill-muted">
+        <text x="95" y="126">PR</text><text x="320" y="126">“correct?”</text><text x="555" y="126">merge</text><text x="785" y="126">pristine</text>
+      </g>
+      <g class="fill-none stroke-muted pencil" stroke-width="3">
+        <path d="M165 115 H212" marker-end="url(#sw-arr)"></path>
+        <path d="M425 115 H472" marker-end="url(#sw-arr)"></path>
+        <path d="M635 115 H682" marker-end="url(#sw-arr)"></path>
+      </g>
+      <path d="M30 210 H880" class="fill-none stroke-rule" stroke-width="2"></path>
+
+      <text x="40" y="270" font-size="36" class="fill-teal">At the speed of main</text>
+      <circle cx="450" cy="430" r="108" class="fill-sky wash" opacity="0.5"></circle>
+      <circle id="sw-loop" cx="450" cy="430" r="100" class="fill-none stroke-teal" stroke-width="3.5"></circle>
+      <circle r="10" class="fill-accent">
+        <animateMotion dur="6s" repeatCount="indefinite" path="M450 330 A100 100 0 1 1 449.9 330"></animateMotion>
+      </circle>
+      <g font-size="36" class="fill-ink">
+        <text x="450" y="300" text-anchor="middle">change main</text>
+        <text x="565" y="442">run on the data</text>
+        <text x="450" y="574" text-anchor="middle">look at the plots</text>
+        <text x="335" y="442" text-anchor="end">notice, fix</text>
+      </g>
+    </svg>
+  </figure>
+  <div class="text tight">
+    <p>Learning from the data means your software changes constantly.</p>
+    <p class="fragment">That fits badly with checking a PR for “correctness” and merging it into a pristine main.</p>
+    <p class="fragment">Experiment quickly so you can run more experiments.</p>
+    <p class="fragment">Better to break main and notice fast than never make the change.</p>
+    <p class="fragment">Look at the data: changes to a scientific quantity carry plots.</p>
+  </div>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Draft</strong> new slide, 1 Dec, combining three of Cail's practices plus experimenting quickly (added 1 Dec): look at the data, PRs that touch a scientific quantity carry plots, break main and notice fast. Words from Cail's message and Cail's own Loom notes.</li>
+      <li><strong>Cail's point</strong> "your software should be changing constantly, if you're properly scaling and learning from trying things on the data. this isn't totally compatible with the idea of opening a PR, checking to make sure it is 'correct', then merging it into a pristine main branch."</li>
+      <li><strong>Experiment quickly</strong> Cail, 1 Dec: find ways to experiment quickly, so that you can run more experiments.</li>
+      <li><strong>Speed of main</strong> from Cail's 11 Nov notes: "it's kind of okay to break main… because we're going to fix it fast"; better to break main, notice quickly and fix it, than never to have made the change. The cost to manage is time to notice, not time to fix. "We can't afford to be waiting until everything is perfect and checked for progress."</li>
+      <li><strong>Example</strong> the UNIONS missing-tiles gap: "As soon as we noticed it, we fixed it. No harm done." The failure was diffusion: the observation didn't travel to every product.</li>
+      <li><strong>Limits</strong> review isn't dropped: "waiting until a human has looked at a PR in GitHub is not a very useful thing anymore." Features that need thinking through still get PRs. Unblinding is never an agent's to do.</li>
+      <li><strong>Overlap</strong> the roles slide also says "time to notice"; trim one if it feels repeated.</li>
+    </ul>
+  </aside>
+</section>

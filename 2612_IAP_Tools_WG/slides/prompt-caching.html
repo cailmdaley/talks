@@ -73,8 +73,8 @@
   </figure>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Why caching matters</strong> — every turn re-sends the whole conversation; a warm prefix cache discounts repeated input by 10×–40×, whereas a cold cache or mid-prefix edit forces a full re-read.</li>
-      <li><strong>Practical habit</strong> — keep tool lists and system prompts stable during a session, hand off to a fresh session once context grows large or goes cold, and delegate bulky exploration to sub-agents so it does not inflate the lead's prefix.</li>
+      <li><strong>Why caching matters</strong> every turn re-sends the whole conversation; a warm prefix cache discounts repeated input by 10×–40×, whereas a cold cache or mid-prefix edit forces a full re-read.</li>
+      <li><strong>Practical habit</strong> keep tool lists and system prompts stable during a session, hand off to a fresh session once context grows large or goes cold, and delegate bulky exploration to sub-agents so it does not inflate the lead's prefix.</li>
     </ul>
     <details><summary>Sources</summary>
       <p><a href="https://developers.openai.com/api/docs/guides/prompt-caching">OpenAI prompt caching</a>; <a href="https://developers.openai.com/api/docs/pricing#text-tokens">OpenAI pricing</a>; <a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude pricing</a> (checked 17 Sep 2026). Rates shown for Astra and Fable 5.1: \$10/M base input, \$12.50/M short-cache write (1.25×), \$1/M or \$0.25/M cache read (0.1× or 0.025×), \$50/M output (5×). Example uses 100k initial prefix, +24k/turn, 20k output/turn at Astra 0.1× read rate.</p>

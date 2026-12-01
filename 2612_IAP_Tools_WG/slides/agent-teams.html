@@ -1,46 +1,55 @@
 <section data-layout="figure">
-  <h2>Agent teams coordinate while work is running</h2>
+  <h2>Teams let a main session coordinate larger amounts of work</h2>
   <figure>
-    <svg viewBox="0 0 1600 680" role="img" aria-label="You communicate with a Lead agent, which exchanges ongoing messages with Search, Build, and Review worker agents.">
-      <defs>
-        <marker id="team-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto-start-reverse">
-          <path d="M0 0 L8 4 L0 8" class="fill-none stroke-muted" stroke-width="1.8"></path>
-        </marker>
-      </defs>
-      <path d="M250 300 H505" class="fill-none stroke-muted" stroke-width="3" marker-start="url(#team-arr)" marker-end="url(#team-arr)"></path>
-      <circle cx="165" cy="300" r="80" class="fill-panel stroke-accent" stroke-width="3.5"></circle>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="You talk to a lead agent, which keeps exchanging messages with Search, Build and Review agents while they work.">
+      <path d="M245 300 H525" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+      <path d="M705 300 Q900 300 1070 135" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+      <path d="M705 300 H1250" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+      <path d="M705 300 Q900 300 1030 495" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+
+      <circle cx="165" cy="300" r="80" class="fill-rose wash" opacity="0.55"></circle>
+      <circle cx="165" cy="300" r="80" class="fill-none stroke-accent" stroke-width="3.5"></circle>
       <text x="165" y="313" text-anchor="middle" font-size="38" class="fill-accent">You</text>
 
-      <circle cx="600" cy="300" r="90" class="fill-panel stroke-teal" stroke-width="3.5"></circle>
-      <text x="600" y="313" text-anchor="middle" font-size="38" class="fill-teal">Lead</text>
+      <circle cx="620" cy="300" r="90" class="fill-sky wash" opacity="0.55"></circle>
+      <circle cx="620" cy="300" r="90" class="fill-none stroke-teal" stroke-width="3.5"></circle>
+      <text x="620" y="313" text-anchor="middle" font-size="38" class="fill-teal">Lead</text>
 
-      <g class="fragment" data-fragment-index="0">
-        <path d="M695 270 Q900 220 1055 130" class="fill-none stroke-muted" stroke-width="3" marker-start="url(#team-arr)" marker-end="url(#team-arr)"></path>
-        <circle cx="1145" cy="115" r="80" class="fill-panel stroke-cobalt" stroke-width="3.5"></circle>
-        <text x="1145" y="128" text-anchor="middle" font-size="38" class="fill-cobalt">Search</text>
+      <circle cx="1150" cy="130" r="80" class="fill-sky wash" opacity="0.4"></circle>
+      <circle cx="1150" cy="130" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
+      <text x="1150" y="143" text-anchor="middle" font-size="36" class="fill-cobalt">Search</text>
 
-        <path d="M695 300 H1210" class="fill-none stroke-muted" stroke-width="3" marker-start="url(#team-arr)" marker-end="url(#team-arr)"></path>
-        <circle cx="1300" cy="300" r="80" class="fill-panel stroke-cobalt" stroke-width="3.5"></circle>
-        <text x="1300" y="313" text-anchor="middle" font-size="38" class="fill-cobalt">Build</text>
+      <circle cx="1330" cy="300" r="80" class="fill-sky wash" opacity="0.4"></circle>
+      <circle cx="1330" cy="300" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
+      <text x="1330" y="313" text-anchor="middle" font-size="36" class="fill-cobalt">Build</text>
 
-        <path d="M695 330 Q900 380 1055 470" class="fill-none stroke-muted" stroke-width="3" marker-start="url(#team-arr)" marker-end="url(#team-arr)"></path>
-        <circle cx="1145" cy="485" r="80" class="fill-panel stroke-cobalt" stroke-width="3.5"></circle>
-        <text x="1145" y="498" text-anchor="middle" font-size="38" class="fill-cobalt">Review</text>
+      <circle cx="1100" cy="500" r="80" class="fill-sky wash" opacity="0.4"></circle>
+      <circle cx="1100" cy="500" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
+      <text x="1100" y="513" text-anchor="middle" font-size="36" class="fill-cobalt">Review</text>
 
-        <path d="M1200 185 Q1255 210 1265 225" class="fill-none stroke-teal" stroke-width="2.5" stroke-dasharray="7 6"></path>
-        <path d="M1265 375 Q1255 390 1200 415" class="fill-none stroke-teal" stroke-width="2.5" stroke-dasharray="7 6"></path>
-        <text x="1420" y="210" font-size="34" class="fill-teal">peer</text>
-        <text x="1420" y="250" font-size="34" class="fill-teal">messages</text>
-      </g>
+      <circle r="10" class="fill-teal">
+        <animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M705 300 Q900 300 1070 135" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      </circle>
+      <circle r="10" class="fill-teal">
+        <animateMotion dur="6s" begin="-2s" repeatCount="indefinite" path="M705 300 H1250" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      </circle>
+      <circle r="10" class="fill-teal">
+        <animateMotion dur="6s" begin="-4s" repeatCount="indefinite" path="M705 300 Q900 300 1030 495" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      </circle>
+      <circle r="10" class="fill-accent">
+        <animateMotion dur="6s" begin="-1s" repeatCount="indefinite" path="M245 300 H525" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      </circle>
 
-      <text x="800" y="618" text-anchor="middle" font-size="38" class="fill-ink">Strong model holds judgment; scoped workers explore, implement and review in separate contexts</text>
+      <text x="800" y="635" text-anchor="middle" font-size="40" class="fill-ink">Models now trained in multi-agent environments…</text>
     </svg>
   </figure>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Agent-to-agent messaging</strong> — unlike fire-and-forget sub-agents, a team lets the lead redirect workers mid-flight and lets peers hand off findings without routing every byte through one context window.</li>
-      <li><strong>Cost and context allocation</strong> — keep planning and scientific judgment in the lead; offload bulky log reading, codebase search, and independent code review to cheaper or fresh-context workers.</li>
-      <li><strong>Failure mode</strong> — more messages do not automatically mean better coordination; clear ownership and explicit done-conditions matter more than team size.</li>
+      <li><strong>Animation</strong> the moving dots illustrate ongoing communication, not real telemetry.</li>
+      <li><strong>Unlike delegation</strong> the lead can clarify scope, interrupt, redirect and integrate emerging results; some systems also support peer messaging. This differs from fire-and-forget delegation.</li>
+      <li><strong>Discipline</strong> shared goals, ownership and communication discipline are necessary: more messages do not automatically mean better coordination. Preserve your ability to steer.</li>
+      <li><strong>Cost allocation</strong> a strong, expensive lead concentrates judgment in design and decomposition, giving cheaper workers clear task parameters. Model choice should follow task difficulty: review and ambiguous research can still need frontier intelligence. A useful pattern, not a guarantee of lower total cost.</li>
+      <li><strong>Source</strong> ported from the Crete keynote (Sep 2026), content unchanged.</li>
     </ul>
   </aside>
 </section>

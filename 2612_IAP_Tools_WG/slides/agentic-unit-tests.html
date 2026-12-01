@@ -1,0 +1,74 @@
+<section data-layout="figure-text" data-split="50">
+  <h2>Agentic unit tests: where can agents be trusted?</h2>
+  <figure>
+    <svg viewBox="0 0 900 660" role="img" aria-label="Schematic: a grid of analysis settings. Agents get the right answer in a region near the simple corner, shaded as the trusted region, and fail further out.">
+      <path d="M130 560 Q 120 200 150 190 Q 520 170 640 300 Q 700 420 640 520 Q 600 570 130 560 Z" class="fill-sky wash" opacity="0.6"></path>
+      <path d="M120 570 V60 M120 570 H880" class="fill-none stroke-muted" stroke-width="3"></path>
+        <circle cx="170" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="170" cy="420" r="13" class="fill-teal"></circle>
+        <circle cx="170" cy="340" r="13" class="fill-teal"></circle>
+        <circle cx="170" cy="260" r="13" class="fill-teal"></circle>
+        <circle cx="170" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="265" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="265" cy="420" r="13" class="fill-teal"></circle>
+        <circle cx="265" cy="340" r="13" class="fill-teal"></circle>
+        <circle cx="265" cy="260" r="13" class="fill-teal"></circle>
+        <circle cx="265" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="360" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="360" cy="420" r="13" class="fill-teal"></circle>
+        <circle cx="360" cy="340" r="13" class="fill-teal"></circle>
+        <circle cx="360" cy="260" r="13" class="fill-teal"></circle>
+        <circle cx="360" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="455" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="455" cy="420" r="13" class="fill-teal"></circle>
+        <circle cx="455" cy="340" r="13" class="fill-teal"></circle>
+        <circle cx="455" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="455" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="550" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="550" cy="420" r="13" class="fill-teal"></circle>
+        <circle cx="550" cy="340" r="13" class="fill-teal"></circle>
+        <circle cx="550" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="550" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="645" cy="500" r="13" class="fill-teal"></circle>
+        <circle cx="645" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="645" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="645" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="645" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="740" cy="500" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="740" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="740" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="740" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="740" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="835" cy="500" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="835" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="835" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="835" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="835" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+      <text x="500" y="625" text-anchor="middle" font-size="36" class="fill-ink">harder systematics →</text>
+      <text x="70" y="315" text-anchor="middle" font-size="36" class="fill-ink" transform="rotate(-90 70 315)">harder inference →</text>
+      <text x="160" y="110" font-size="36" class="fill-cobalt">trusted region</text>
+      <g font-size="36">
+        <circle cx="640" cy="98" r="11" class="fill-teal"></circle><text x="662" y="110" class="fill-teal">right</text>
+        <circle cx="760" cy="98" r="10" class="fill-none stroke-accent" stroke-width="3"></circle><text x="782" y="110" class="fill-accent">wrong</text>
+      </g>
+    </svg>
+  </figure>
+  <div class="text">
+    <p>Beyond simulations, split an analysis into blocks and generate instances with known truth.</p>
+    <p class="fragment">Vary the analysis knobs; cheap agents try each one.</p>
+    <p class="fragment">Score each run against the best possible inference, including honest error bars.</p>
+    <p class="fragment">The result is a map of where agents get it right.</p>
+  </div>
+  <p class="source">With Calum Murray (Oct 2026).</p>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Draft</strong> new slide, 1 Dec, from Cail's message: "the step beyond the simulations. basically finding the region of analysis-parameter-space where agents can be trusted to get the right answer". Details from Cail's own Loom notes on the framework built with Calum.</li>
+      <li><strong>The figure is schematic</strong>: the grid and the region are drawn for illustration, not measured. The axis names are examples of knobs from the notes.</li>
+      <li><strong>Framing</strong> (Cail, 2 Oct): "a framework you can use to decompose your scientific analysis into small parts, and do agentic unit tests and integration tests on these in a way that provides back pressure and verification pressure on your analysis." A research tool rather than a benchmark: it shows what agents can do and where human focus belongs.</li>
+      <li><strong>Design</strong> each block is an ASTRA spec: decisions are the knobs (systematics, priors), universes are the instances, recipes give the data, the gold answer and the checks. Each instance is scored against the gold computed on its own noise realisation, so sample variance drops out. "Error bars almost infinite" is a fair answer; a task no agent could pass is not. Difficulty comes from harder problems, not withheld prompts. Solvers are cheap models by default. Human expertise goes into the knob ranges and the forward models, not into writing each task.</li>
+      <li><strong>Status</strong> six blocks built in October (cosmic shear with IA, PSF leakage, clustering with Δz, covariance from mocks, galaxy clustering, galaxy-galaxy lensing); paused since 6 Oct.</li>
+      <li><strong>Findings worth telling</strong> in cosmic shear with IA, passing on S8 alone let agents ignore IA (15 of 16 passed), so a pass now needs both S8 and A_IA. In covariance from mocks the published Percival corrections pass nearly every instance; what separates analyses is whether they propagate covariance noise at all.</li>
+      <li><strong>The extreme version</strong> (Cail's words for the First Principles proposal): a second agent is given a varied toy problem with hidden truth and must find what's wrong, to map what can and can't be known.</li>
+    </ul>
+  </aside>
+</section>

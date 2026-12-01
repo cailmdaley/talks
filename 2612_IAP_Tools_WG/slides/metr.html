@@ -1,108 +1,123 @@
 <section data-layout="figure-text" data-split="60">
-  <h2>Capabilities scale with task horizon and coordination</h2>
+  <h2>Capabilities are scaling along several axes at once</h2>
   <figure>
-    <svg viewBox="0 0 1080 720" role="img" aria-label="METR 50%-success human-expert task durations by model release date from 2024 to 2026, with Navier-Stokes and Hugging Face multi-agent wall-time demonstrations at upper right">
-      <line x1="195" y1="625.0" x2="920" y2="625.0" class="stroke-rule" stroke-width="1.2"></line>
+    <svg class="metr-chart" viewBox="0 0 1080 720" role="img" aria-label="METR 50%-success human-expert task durations by model release date from 2024 to 2026, which then squishes down. Above a broken axis and a gap of unknown size marked with a question mark, the agent-hours of the Navier-Stokes and Hugging Face multi-agent runs.">
+      <line x1="195" y1="625.0" x2="920" y2="625.0" class="stroke-muted pencil" stroke-width="2" opacity="0.5"></line>
       <text x="179" y="637.0" text-anchor="end" font-size="38" class="fill-muted">1 min</text>
-      <line x1="195" y1="453.3" x2="920" y2="453.3" class="stroke-rule" stroke-width="1.2"></line>
-      <text x="179" y="465.3" text-anchor="end" font-size="38" class="fill-muted">15 min</text>
-      <line x1="195" y1="365.4" x2="920" y2="365.4" class="stroke-rule" stroke-width="1.2"></line>
-      <text x="179" y="377.4" text-anchor="end" font-size="38" class="fill-muted">1 h</text>
-      <line x1="195" y1="233.6" x2="920" y2="233.6" class="stroke-rule" stroke-width="1.2"></line>
-      <text x="179" y="245.6" text-anchor="end" font-size="38" class="fill-muted">8 h</text>
-      <line x1="195" y1="120.0" x2="920" y2="120.0" class="stroke-rule" stroke-width="1.2"></line>
-      <text x="179" y="132.0" text-anchor="end" font-size="38" class="fill-muted">2 d</text>
-      <line x1="195" y1="120" x2="195" y2="625" class="stroke-ink" stroke-width="2"></line>
-      <line x1="195" y1="625" x2="920" y2="625" class="stroke-ink" stroke-width="2"></line>
-      <text transform="translate(46 372.5) rotate(-90)" text-anchor="middle" font-size="38" class="fill-ink">Human duration (50% success)</text>
-      <line x1="195.0" y1="625" x2="195.0" y2="635" class="stroke-ink" stroke-width="1.8"></line>
-      <text x="195.0" y="671" text-anchor="middle" font-size="38" class="fill-muted">2024</text>
-      <line x1="459.3" y1="625" x2="459.3" y2="635" class="stroke-ink" stroke-width="1.8"></line>
-      <text x="459.3" y="671" text-anchor="middle" font-size="38" class="fill-muted">2025</text>
-      <line x1="722.9" y1="625" x2="722.9" y2="635" class="stroke-ink" stroke-width="1.8"></line>
-      <text x="722.9" y="671" text-anchor="middle" font-size="38" class="fill-muted">2026</text>
-      <text x="557.5" y="713" text-anchor="middle" font-size="38" class="fill-muted">Model release date</text>
-      <line x1="195" y1="277.5" x2="211" y2="277.5" class="stroke-muted" stroke-width="1.5"></line>
-      <text x="219" y="289.5" font-size="37" font-style="italic" class="fill-muted">Train robust model</text>
-      <line x1="195" y1="195.4" x2="211" y2="195.4" class="stroke-muted" stroke-width="1.5"></line>
-      <text x="219" y="207.4" font-size="37" font-style="italic" class="fill-muted">Fix ML bug</text>
-      <line x1="318.5" y1="517.0" x2="318.5" y2="427.9" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="318.5" cy="470.7" r="8" class="fill-accent"></circle>
-      <line x1="408.0" y1="478.1" x2="408.0" y2="389.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="408.0" cy="433.4" r="8" class="fill-accent"></circle>
-      <line x1="498.3" y1="403.3" x2="498.3" y2="330.4" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="498.3" cy="365.0" r="8" class="fill-accent"></circle>
-      <text x="482.3" y="339.0" text-anchor="end" font-size="37" class="fill-accent">Sonnet 3.7</text>
-      <line x1="240.5" y1="591.1" x2="240.5" y2="487.4" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="240.5" cy="537.9" r="8" class="fill-accent"></circle>
-      <line x1="615.3" y1="366.2" x2="615.3" y2="303.5" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="615.3" cy="332.7" r="8" class="fill-accent"></circle>
-      <line x1="561.1" y1="365.4" x2="561.1" y2="301.9" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="561.1" cy="332.8" r="8" class="fill-accent"></circle>
-      <line x1="695.4" y1="302.6" x2="695.4" y2="217.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="695.4" cy="264.9" r="8" class="fill-accent"></circle>
-      <line x1="748.2" y1="260.0" x2="748.2" y2="120.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <path d="M 742.2 130 L 748.2 120 L 754.2 130" class="fill-none stroke-accent" stroke-width="2"></path>
-      <circle cx="748.2" cy="208.0" r="8" class="fill-accent"></circle>
-      <line x1="748.2" y1="290.7" x2="748.2" y2="199.9" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="748.2" cy="253.7" r="8" class="fill-accent"></circle>
-      <line x1="691.1" y1="311.9" x2="691.1" y2="248.5" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="691.1" cy="281.8" r="8" class="fill-accent"></circle>
-      <line x1="758.3" y1="279.3" x2="758.3" y2="210.2" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="758.3" cy="247.7" r="8" class="fill-accent"></circle>
-      <line x1="266.5" y1="581.7" x2="266.5" y2="504.1" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="266.5" cy="541.5" r="8" class="fill-accent"></circle>
-      <line x1="291.0" y1="537.1" x2="291.0" y2="462.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="291.0" cy="501.7" r="8" class="fill-accent"></circle>
-      <line x1="691.8" y1="314.3" x2="691.8" y2="245.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="691.8" cy="282.0" r="8" class="fill-accent"></circle>
-      <line x1="707.7" y1="289.7" x2="707.7" y2="200.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="707.7" cy="253.2" r="8" class="fill-accent"></circle>
-      <line x1="616.7" y1="325.5" x2="616.7" y2="244.3" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="616.7" cy="288.1" r="8" class="fill-accent"></circle>
-      <line x1="768.4" y1="293.5" x2="768.4" y2="203.7" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="768.4" cy="255.1" r="8" class="fill-accent"></circle>
-      <line x1="439.8" y1="431.5" x2="439.8" y2="360.4" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="439.8" cy="393.0" r="8" class="fill-accent"></circle>
-      <line x1="379.1" y1="469.0" x2="379.1" y2="402.6" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="379.1" cy="434.0" r="8" class="fill-accent"></circle>
-      <line x1="535.1" y1="351.6" x2="535.1" y2="292.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line>
-      <circle cx="535.1" cy="321.6" r="8" class="fill-accent"></circle>
-      <line x1="792.2" y1="229.9" x2="792.2" y2="120.0" class="stroke-ochre" stroke-width="2.4" opacity="0.55"></line>
-      <path d="M 786.2 130 L 792.2 120 L 798.2 130" class="fill-none stroke-ochre" stroke-width="2"></path>
-      <circle cx="792.2" cy="184.3" r="8" class="fill-ochre"></circle>
-      <text x="768.2" y="166.3" text-anchor="end" font-size="37" class="fill-ink">Mythos (saturates)</text>
-      <g class="fragment" data-fragment-index="0">
-      <line x1="920" y1="35.0" x2="920" y2="100.0" class="stroke-teal" stroke-width="2"></line>
-      <line x1="920" y1="100.0" x2="930" y2="100.0" class="stroke-teal" stroke-width="2"></line>
-      <text x="936" y="112.0" font-size="37" class="fill-teal">2 d</text>
-      <line x1="920" y1="35.0" x2="930" y2="35.0" class="stroke-teal" stroke-width="2"></line>
-      <text x="936" y="47.0" font-size="37" class="fill-teal">12 d</text>
-      <text x="934" y="11.0" font-size="36" class="fill-teal">Wall time</text>
-      <path d="M 862.2 61.7 L 871.2 70.7 L 862.2 79.7 L 853.2 70.7 Z" class="fill-ground stroke-teal" stroke-width="3"></path>
-      <text x="846.2" y="50.7" text-anchor="end" font-size="37" class="fill-teal">Hugging Face · 108 h</text>
-      <path d="M 901.2 69.0 L 910.2 78.0 L 901.2 87.0 L 892.2 78.0 Z" class="fill-ground stroke-teal" stroke-width="3"></path>
-      <text x="885.2" y="116.0" text-anchor="end" font-size="37" class="fill-teal">Navier–Stokes · 88 h</text>
+      <g class="sq-move" style="--dy:64.6px"><line x1="195" y1="453.3" x2="920" y2="453.3" class="stroke-muted pencil" stroke-width="2" opacity="0.5"></line></g>
+      <g class="sq-move" style="--dy:64.6px"><text x="179" y="465.3" text-anchor="end" font-size="38" class="fill-muted">15 min</text></g>
+      <g class="sq-move" style="--dy:97.7px"><line x1="195" y1="365.4" x2="920" y2="365.4" class="stroke-muted pencil" stroke-width="2" opacity="0.5"></line></g>
+      <g class="sq-move" style="--dy:97.6px"><text x="179" y="377.5" text-anchor="end" font-size="38" class="fill-muted">1 h</text></g>
+      <g class="sq-move" style="--dy:147.2px"><line x1="195" y1="233.7" x2="920" y2="233.7" class="stroke-muted pencil" stroke-width="2" opacity="0.5"></line></g>
+      <g class="sq-move" style="--dy:147.3px"><text x="179" y="245.5" text-anchor="end" font-size="38" class="fill-muted">8 h</text></g>
+      <g class="sq-move" style="--dy:190.0px"><line x1="195" y1="120.0" x2="920" y2="120.0" class="stroke-muted pencil" stroke-width="2" opacity="0.5"></line></g>
+      <g class="sq-move" style="--dy:190.0px"><text x="179" y="132.0" text-anchor="end" font-size="38" class="fill-muted">2 d</text></g>
+      <g class="sq-scale"><line x1="195" y1="120.0" x2="195" y2="625.0" class="stroke-ink pencil" stroke-width="2.4"></line></g>
+      <line x1="195" y1="625.0" x2="920" y2="625.0" class="stroke-ink pencil" stroke-width="2.4"></line>
+      <g class="sq-move" style="--dy:95.0px"><text transform="translate(46 372.5) rotate(-90)" text-anchor="middle" font-size="38" class="fill-ink">Human duration (50% success)</text></g>
+      <line x1="195.0" y1="625.0" x2="195.0" y2="634.9" class="stroke-ink" stroke-width="1.8"></line>
+      <text x="195.0" y="671.0" text-anchor="middle" font-size="38" class="fill-muted">2024</text>
+      <line x1="459.3" y1="625.0" x2="459.3" y2="634.9" class="stroke-ink" stroke-width="1.8"></line>
+      <text x="459.3" y="671.0" text-anchor="middle" font-size="38" class="fill-muted">2025</text>
+      <line x1="722.9" y1="625.0" x2="722.9" y2="634.9" class="stroke-ink" stroke-width="1.8"></line>
+      <text x="722.9" y="671.0" text-anchor="middle" font-size="38" class="fill-muted">2026</text>
+      <text x="557.5" y="713.0" text-anchor="middle" font-size="38" class="fill-muted">Model release date</text>
+      <g class="sq-scale"><polygon points="215,600.0 805,220.0 805,140.0 215,520.0" class="fill-sky wash" opacity="0.7"></polygon></g>
+      <g class="sq-scale"><line x1="318.5" y1="516.9" x2="318.5" y2="428.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:58.0px"><circle cx="318.5" cy="470.8" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="408.0" y1="478.1" x2="408.0" y2="389.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:72.1px"><circle cx="408.0" cy="433.4" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="498.3" y1="403.3" x2="498.3" y2="330.3" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:97.8px"><circle cx="498.3" cy="365.0" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="240.5" y1="591.2" x2="240.5" y2="487.4" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:32.8px"><circle cx="240.5" cy="537.9" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="615.3" y1="366.2" x2="615.3" y2="303.6" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:110.0px"><circle cx="615.3" cy="332.7" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="561.1" y1="365.4" x2="561.1" y2="302.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:110.0px"><circle cx="561.1" cy="332.7" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="695.4" y1="302.6" x2="695.4" y2="217.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:135.5px"><circle cx="695.4" cy="264.9" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="748.2" y1="260.0" x2="748.2" y2="120.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:190.0px"><path d="M 742.2 129.9 L 748.2 120.0 L 754.2 129.9" class="fill-none stroke-accent" stroke-width="2"></path></g>
+      <g class="sq-move" style="--dy:156.9px"><circle cx="748.2" cy="208.0" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="748.2" y1="290.7" x2="748.2" y2="199.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:139.7px"><circle cx="748.2" cy="253.7" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="691.1" y1="311.9" x2="691.1" y2="248.6" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:129.1px"><circle cx="691.1" cy="281.8" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="758.3" y1="279.4" x2="758.3" y2="210.3" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:141.9px"><circle cx="758.3" cy="247.8" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="266.5" y1="581.7" x2="266.5" y2="504.1" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:31.4px"><circle cx="266.5" cy="541.5" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="291.0" y1="537.1" x2="291.0" y2="462.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:46.4px"><circle cx="291.0" cy="501.7" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="691.8" y1="314.3" x2="691.8" y2="245.8" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:129.1px"><circle cx="691.8" cy="281.9" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="707.7" y1="289.8" x2="707.7" y2="200.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:139.9px"><circle cx="707.7" cy="253.2" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="616.7" y1="325.5" x2="616.7" y2="244.2" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:126.7px"><circle cx="616.7" cy="288.2" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="768.4" y1="293.5" x2="768.4" y2="203.7" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:139.2px"><circle cx="768.4" cy="255.1" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="439.8" y1="431.5" x2="439.8" y2="360.5" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:87.3px"><circle cx="439.8" cy="393.0" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="379.1" y1="469.0" x2="379.1" y2="402.6" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:71.8px"><circle cx="379.1" cy="434.1" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="535.1" y1="351.7" x2="535.1" y2="292.0" class="stroke-accent" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:114.1px"><circle cx="535.1" cy="321.7" r="8" class="fill-accent"></circle></g>
+      <g class="sq-scale"><line x1="792.2" y1="230.0" x2="792.2" y2="120.0" class="stroke-mythos" stroke-width="2.4" opacity="0.55"></line></g>
+      <g class="sq-move" style="--dy:190.0px"><path d="M 786.2 129.9 L 792.2 120.0 L 798.2 129.9" class="fill-none stroke-mythos" stroke-width="2"></path></g>
+      <g class="sq-move" style="--dy:165.8px"><circle cx="792.2" cy="184.3" r="8" class="fill-mythos"></circle></g>
+      <g class="sq-fade"><line x1="195" y1="277.5" x2="211" y2="277.5" class="stroke-muted" stroke-width="1.5"></line></g>
+      <g class="sq-fade"><text x="219" y="289.5" font-size="35" class="fill-muted">Train adversarially robust</text></g>
+      <g class="sq-fade"><text x="219" y="333.5" font-size="35" class="fill-muted">image model</text></g>
+      <g class="sq-fade"><line x1="904" y1="379.6" x2="920" y2="379.6" class="stroke-muted" stroke-width="1.5"></line></g>
+      <g class="sq-fade"><text x="896" y="391.6" text-anchor="end" font-size="35" class="fill-muted">Train classifier</text></g>
+      <g class="sq-fade"><line x1="904" y1="479.0" x2="920" y2="479.0" class="stroke-muted" stroke-width="1.5"></line></g>
+      <g class="sq-fade"><text x="896" y="491.0" text-anchor="end" font-size="35" class="fill-muted">Find fact on web</text></g>
+      <g class="sq-fade"><line x1="904" y1="587.7" x2="920" y2="587.7" class="stroke-muted" stroke-width="1.5"></line></g>
+      <g class="sq-fade"><text x="896" y="599.7" text-anchor="end" font-size="35" class="fill-muted">Count words in passage</text></g>
+      <g class="sq-move" style="--dy:4.9px"><text x="226" y="612" font-size="35" class="fill-accent">Claude 3 Opus</text></g>
+      <g class="sq-move" style="--dy:172.6px"><text x="730" y="166.3" text-anchor="end" font-size="37" class="fill-mythos">Mythos (saturates)</text></g>
+      <g class="fragment metr-squish" data-fragment-index="0">
+      <path d="M183 296 L207 284 M183 306 L207 294" class="fill-none stroke-ink" stroke-width="2.4"></path>
+      <line x1="195" y1="282" x2="195" y2="150" class="stroke-muted" stroke-width="2" stroke-dasharray="6 8"></line>
+      <path d="M232 270 V170 M222 184 L232 168 L242 184" class="fill-none stroke-muted" stroke-width="2.6"></path>
+      <text x="256" y="236" font-size="52" class="fill-muted">?</text>
+      <line x1="195" y1="40" x2="195" y2="140" class="stroke-teal" stroke-width="2.4"></line>
+      <line x1="185" y1="140.0" x2="195" y2="140.0" class="stroke-teal" stroke-width="2"></line>
+      <text x="179" y="152.0" text-anchor="end" font-size="38" class="fill-teal">10⁴</text>
+      <line x1="185" y1="40.0" x2="195" y2="40.0" class="stroke-teal" stroke-width="2"></line>
+      <text x="179" y="52.0" text-anchor="end" font-size="38" class="fill-teal">10⁶</text>
+      <text x="215" y="142" font-size="36" class="fill-teal">Agent-hours</text>
+      <path d="M 862.2 87.2 L 871.2 96.2 L 862.2 105.2 L 853.2 96.2 Z" class="fill-ground stroke-teal" stroke-width="3"></path>
+      <text x="844.2" y="108.2" text-anchor="end" font-size="37" class="fill-teal">Hugging Face · 108 h wall time</text>
+      <path d="M 901.2 33.8 L 910.2 42.8 L 901.2 51.8 L 892.2 42.8 Z" class="fill-ground stroke-teal" stroke-width="3"></path>
+      <text x="883.2" y="54.8" text-anchor="end" font-size="37" class="fill-teal">Navier-Stokes · 88 h wall time</text>
       </g>
     </svg>
-    <span class="source">METR Time Horizons v1.1; OpenAI; Hugging Face.</span>
   </figure>
   <div class="text">
-    <p class="kicker">Beyond single agents</p>
+    <p class="kicker">Scaling</p>
     <ul>
-      <li><strong>Single-agent horizon</strong> grew from minutes to hours on software and ML tasks</li>
-      <li class="fragment" data-fragment-index="0"><strong>Navier–Stokes:</strong> ~10,000 concurrent agents for 88 h wall time</li>
-      <li class="fragment" data-fragment-index="0"><strong>Hugging Face:</strong> ~700 attack participants across 108 h recovered campaign</li>
+      <li>(synthetic) data</li>
+      <li>training compute</li>
+      <li>test-time compute
+        <ul>
+          <li class="fragment" data-fragment-index="0">multi-agent</li>
+        </ul>
+      </li>
     </ul>
   </div>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Left axis</strong> — METR Time Horizons v1.1: the human-expert duration of software, ML and cybersecurity tasks that a single agent completes at 50% reliability (not agent wall-clock runtime). Doubling time from 2023 onward is 128.7 days (CI 104–158 d), excluding points above 16 hours where the suite saturates.</li>
-      <li><strong>Upper-right axis</strong> — agent wall-clock time for two coordinated multi-agent demonstrations, explicitly separate from METR's single-agent human-time metric: Navier–Stokes (88 h with ~10,000 concurrent agents; 88 × 10,000 = 880,000 is a constant-concurrency illustration) and the Hugging Face intrusion (107.77 h recovered campaign, ~700 participants).</li>
-      <li><strong>Bridge</strong> — individual horizons are already hours long; the frontier now also includes coordinated swarms.</li>
+      <li><strong>Why capabilities</strong> Capabilities are scaling very rapidly, along several axes at once, and we need to adapt to that: (synthetic) data, training compute, test-time compute, and multi-agent systems.</li>
+      <li><strong>Task labels</strong> METR's own reference tasks and durations, read off METR's chart: train adversarially robust image model (4 h), train classifier (~50 min), find fact on web (~10 min), count words in passage (~2 min).</li>
+      <li><strong>Left axis: human time</strong> METR Time Horizons v1.1: the human-expert duration of software, ML and cybersecurity tasks that a single agent completes at 50% reliability (not agent runtime). Doubling time from 2023 onward is 128.7 days (CI 104–158 d), excluding points above 16 hours where the suite saturates. Pencil is the construction, ink the measured points, the wash the trend they suggest.</li>
+      <li><strong>Top band: agent-hours</strong> (redrawn 1 Dec at Cail's request; each diamond sits at its agent-hours on the teal axis and its label gives the wall time; on the click the METR plot squishes down and the task labels fade, then this band appears) above a broken axis, with a gap of unknown size and a question mark: nobody knows how long a human expert would take to solve Navier-Stokes or break into Hugging Face, so the two scales are not joined. Both figures are agents × wall time at constant concurrency, not measured: Navier-Stokes ran 88 h with ~10,000 concurrent agents (≈ 880,000 agent-hours); the Hugging Face campaign spans 107.77 h with ~700 participants (≈ 75,000 agent-hours if all ran throughout, so an upper bound). Hugging Face reports ~17,600 recovered actions. Say "roughly a million" and "tens of thousands" aloud rather than the exact products.</li>
+      <li><strong>Takeaway, in Cail's words</strong> the most ambitious things will always be the product of swarms, but very quickly, amazing capabilities will become relatively cheap.</li>
     </ul>
     <details><summary>Sources</summary>
-      <p>METR Time Horizons v1.1 YAML (downloaded 12 Sep 2026, doubling time from 2023 on: 128.744 d, CI 104.428–158.012 d), <a href="https://metr.org/time-horizons/">metr.org/time-horizons</a>. OpenAI, <a href="https://openai.com/index/navier-stokes-solution/">Navier–Stokes solution</a> (88 h, ~10,000 concurrent agents, 17 h Lean formalization). Hugging Face, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">Agent intrusion technical timeline</a>; METR, <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">investigation</a>.</p>
+      <p>METR Time Horizons v1.1 YAML (downloaded 12 Sep 2026, doubling time from 2023 on: 128.744 d, CI 104.428–158.012 d), <a href="https://metr.org/time-horizons/">metr.org/time-horizons</a>. OpenAI, <a href="https://openai.com/index/navier-stokes-solution/">Navier-Stokes solution</a> (88 h, ~10,000 concurrent agents, 17 h Lean formalization). Hugging Face, <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">Agent intrusion technical timeline</a>; METR, <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">investigation</a>.</p>
     </details>
   </aside>
 </section>

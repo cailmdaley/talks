@@ -1,0 +1,20 @@
+<section data-layout="points">
+  <h2>Persistent roles: a superfan for each responsibility</h2>
+  <ul>
+    <li>At Anthropic, a “superfan” is a Claude “obsessively focused on the health of a single component” that reads its telemetry and logs</li>
+    <li class="fragment">In science, a standing agent would carry continuous responsibility for one part of an analysis</li>
+    <li class="fragment">Each agent keeps one identity “not tied to a model” that persists through upgrades</li>
+    <li class="fragment">The real cost of a mistake is <strong>time to notice</strong>, not time to fix</li>
+  </ul>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Draft</strong> new slide from Cail's brain dump.</li>
+      <li><strong>Anthropic</strong> "Redesigning source control at Anthropic", Nick G. and the source control team, 13 Oct 2026: they tasked Claude with being obsessively focused on the health of a single component and call these Claudes "superfans" (a scion-daemon superfan, a scion-cache superfan, a merge-queue superfan). Each sits in a Slack channel with access to telemetry and logs; the post says they "can detect subtle and novel issues that make these alerts seem one-dimensional by comparison" (qualitative, no numbers). Quotes re-checked against the page on 1 Dec. The post does not use the phrase "persistent roles"; that is Cail's framing.</li>
+      <li><strong>Identity</strong> from the Anthropic Institute's "Measurements for understanding the pace of AI development inside frontier labs" (Marina Favaro and Phillie Wright, about 17 Sep 2026; the page itself shows no date), appendix "Oversight of agents": "we have found it important to give agents an individual identity", tying everything an agent creates to it, so an agent treats other agents' output as "a claim to check rather than a thought of its own"; "because the identity is not tied to a model, it persists through model upgrades". This is the monitoring piece Cail remembered. It says identity, not roles; standing responsibility per role is still Cail's framing.</li>
+      <li><strong>Sources</strong> <a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">anthropic.com/institute/measuring-pace-of-ai-development</a>; <a href="https://www.anthropic.com/engineering/redesigning-source-control">anthropic.com/engineering/redesigning-source-control</a>.</li>
+      <li><strong>Cail's extension</strong> the article uses superfans only for monitoring system components. Applying it to standing responsibility for parts of a science analysis is Cail's own move: roles as offices, each with a charter (craft, standard of proof, gates) that an agent reads before doing that kind of work.</li>
+      <li><strong>Why it matters for science</strong> the UNIONS missing-tiles gap was "basically just sync problems": fixed as soon as noticed. The watchers should be Claudes: dreaming, superfans. Unblinding is never an agent's to do.</li>
+      <li><strong>Example</strong> risk-tiered merging: low-risk changes merge without a human, merged changes get a 14-day watch, human review shifts to understanding.</li>
+    </ul>
+  </aside>
+</section>
