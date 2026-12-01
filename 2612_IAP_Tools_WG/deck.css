@@ -134,3 +134,4 @@
 .slide[data-layout="title"]:has(figure.art) h1.three-lines { max-width: 1180px; white-space: pre; }  /* title on exactly 3 lines, at the newlines in the source */
 /* slide 3: Mythos point and label share one darker ochre, dark enough for text */
 .slide svg .fill-mythos { fill: #85600F; } .slide svg .stroke-mythos { stroke: #85600F; }
+.slide svg text.mono { font-family: var(--mono); }

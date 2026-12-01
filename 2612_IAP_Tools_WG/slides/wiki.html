@@ -1,52 +1,91 @@
 <section data-layout="figure">
   <h2>Searchable markdown wikis carry findings across projects</h2>
   <figure>
-    <svg viewBox="0 0 1600 720" role="img" aria-label="Linked markdown notes carry a low-ell mode-coupling binning fix from a multi-probe cosmology project to a cosmic shear systematics project.">
+    <svg viewBox="0 0 1600 735" role="img" aria-label="A nested tree of markdown files carries cosmology-shift blinding from Euclid x CMB cross-correlations into UNIONS cosmic shear, with an actual cross-project wikilink and total scale across ~6,200 research notes.">
       <defs>
-        <marker id="wiki-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto-start-reverse">
-          <path d="M0 0 L8 4 L0 8" class="fill-none stroke-teal" stroke-width="1.6"></path>
+        <marker id="wiki-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+          <path d="M0 0 L8 4 L0 8" class="fill-none stroke-accent" stroke-width="2"></path>
+        </marker>
+        <marker id="wiki-down-teal" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+          <path d="M0 0 L7 4 L0 8" class="fill-none stroke-teal" stroke-width="1.8"></path>
+        </marker>
+        <marker id="wiki-down-cobalt" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+          <path d="M0 0 L7 4 L0 8" class="fill-none stroke-cobalt" stroke-width="1.8"></path>
         </marker>
       </defs>
-      <text x="80" y="62" font-size="38" font-weight="600" class="fill-teal">Multi-probe cosmology</text>
-      <rect x="80" y="95" width="650" height="165" rx="8" class="fill-panel stroke-rule" stroke-width="2"></rect>
-      <text x="108" y="142" font-size="34" class="fill-teal">[[Spectrum bias]]</text>
-      <text x="108" y="190" font-size="33" class="fill-ink">“…missing low-ℓ mode coupling…”</text>
-      <text x="108" y="236" font-size="33" class="fill-teal">→ [[Low-ℓ binning fix]]</text>
 
-      <path d="M405 268 V332" class="fill-none stroke-teal" stroke-width="2.5" marker-start="url(#wiki-arr)" marker-end="url(#wiki-arr)"></path>
+      <!-- BEAT 0: Left project tree (Euclid x CMB) + focused note -->
+      <text x="45" y="38" font-size="32" font-weight="600" class="fill-teal">Euclid × CMB cross-correlations</text>
+      <rect x="45" y="54" width="710" height="224" rx="10" class="fill-sage wash" opacity="0.28"></rect>
+      <rect x="45" y="54" width="710" height="224" rx="10" class="fill-none stroke-teal pencil" stroke-width="2"></rect>
+      <rect x="62" y="132" width="676" height="36" rx="6" class="fill-sage wash-fine" opacity="0.55"></rect>
 
-      <rect x="80" y="340" width="650" height="165" rx="8" class="fill-panel stroke-rule" stroke-width="2"></rect>
-      <text x="108" y="387" font-size="34" class="fill-teal">[[Low-ℓ binning fix]]</text>
-      <text x="108" y="435" font-size="33" class="fill-ink">“…extend bins to low ℓ to avoid bias…”</text>
-      <text x="108" y="481" font-size="33" class="fill-teal">← [[Spectrum bias]]</text>
-
-      <g class="fragment" data-fragment-index="0">
-        <text x="870" y="62" font-size="38" font-weight="600" class="fill-cobalt">Cosmic shear systematics</text>
-        <rect x="870" y="95" width="650" height="165" rx="8" class="fill-panel stroke-rule" stroke-width="2"></rect>
-        <text x="898" y="142" font-size="34" class="fill-cobalt">[[Shear power spectrum]]</text>
-        <text x="898" y="190" font-size="33" class="fill-ink">“…check the binning at low ℓ…”</text>
-        <text x="898" y="236" font-size="33" class="fill-cobalt">→ [[Mode-coupling checks]]</text>
-
-        <path d="M1195 268 V332" class="fill-none stroke-cobalt" stroke-width="2.5" marker-start="url(#wiki-arr)" marker-end="url(#wiki-arr)"></path>
-
-        <rect x="870" y="340" width="650" height="165" rx="8" class="fill-panel stroke-rule" stroke-width="2"></rect>
-        <text x="898" y="387" font-size="34" class="fill-cobalt">[[Mode-coupling checks]]</text>
-        <text x="898" y="435" font-size="33" class="fill-ink">“…test recovery with extended bins…”</text>
-        <text x="898" y="481" font-size="33" class="fill-cobalt">← [[Shear power spectrum]]</text>
+      <g font-size="21">
+        <text x="72" y="92" font-weight="600" class="mono fill-teal">cmbx/</text>
+        <text x="72" y="124" class="mono fill-ink">├── blinding/</text>
+        <text x="72" y="157" font-weight="600" class="mono fill-teal">│   ├── cosmology-shift-adopted.md</text>
+        <text x="72" y="190" class="mono fill-muted">│   └── covariance-under-blinding.md</text>
+        <text x="72" y="224" class="mono fill-muted">├── methodology/  (low-ℓ binning, …)</text>
+        <text x="72" y="256" class="mono fill-muted">└── sims/         (GLASS mocks, …)</text>
       </g>
 
+      <path d="M400 280 V308" class="fill-none stroke-teal pencil" stroke-width="2.6" marker-end="url(#wiki-down-teal)"></path>
+
+      <rect x="45" y="314" width="710" height="174" rx="10" class="fill-panel stroke-teal pen" stroke-width="2.2"></rect>
+      <text x="72" y="352" font-size="19" font-weight="600" class="mono fill-teal">cmbx/blinding/cosmology-shift-adopted.md</text>
+      <text x="72" y="394" font-size="24" class="fill-ink">Cosmology-shift self-blind adopted for CMBX.</text>
+      <text x="72" y="428" font-size="23" class="fill-muted">Envelope ±0.075 in S₈, ±0.1 in Ωₘ (sized to S₈ tension).</text>
+      <text x="72" y="462" font-size="23" class="fill-muted">Hash-committed self-seal; shift added to data only.</text>
+
+      <!-- BEAT 1: Prompt -->
+      <g class="fragment" data-fragment-index="0">
+        <rect x="125" y="514" width="1350" height="72" rx="10" class="fill-rose wash" opacity="0.34"></rect>
+        <rect x="125" y="514" width="1350" height="72" rx="10" class="fill-none stroke-accent pencil" stroke-width="2.2" stroke-dasharray="8 6"></rect>
+        <text x="800" y="560" text-anchor="middle" font-size="31" class="fill-accent">Prompt: “Set up the same blinding-shift infrastructure we're using in Euclid.”</text>
+      </g>
+
+      <!-- BEAT 2: Right project tree (UNIONS) + focused note with real backlink -->
       <g class="fragment" data-fragment-index="1">
-        <path d="M735 178 Q800 108 865 178" class="fill-none stroke-accent" stroke-width="3" stroke-dasharray="8 7"></path>
-        <path d="M735 422 Q800 492 865 422" class="fill-none stroke-accent" stroke-width="3" stroke-dasharray="8 7"></path>
-        <text x="800" y="618" text-anchor="middle" font-size="38" class="fill-accent">“Apply the low-ℓ mode-coupling binning fix</text>
-        <text x="800" y="666" text-anchor="middle" font-size="38" class="fill-accent">we validated in the multi-probe cosmology project.”</text>
+        <text x="845" y="38" font-size="32" font-weight="600" class="fill-cobalt">UNIONS cosmic shear</text>
+        <rect x="845" y="54" width="710" height="224" rx="10" class="fill-sky wash" opacity="0.28"></rect>
+        <rect x="845" y="54" width="710" height="224" rx="10" class="fill-none stroke-cobalt pencil" stroke-width="2"></rect>
+        <rect x="862" y="132" width="676" height="36" rx="6" class="fill-sky wash-fine" opacity="0.55"></rect>
+
+        <g font-size="21">
+          <text x="872" y="92" font-weight="600" class="mono fill-cobalt">unions/</text>
+          <text x="872" y="124" class="mono fill-ink">├── shear_tomographic/</text>
+          <text x="872" y="157" font-weight="600" class="mono fill-cobalt">│   └── blinding-strategy.md</text>
+          <text x="872" y="190" class="mono fill-muted">├── blinding/     (custody, mocks-vs-data)</text>
+          <text x="872" y="224" class="mono fill-muted">├── bmodes/       (Paper II, Cℓ checks)</text>
+          <text x="872" y="256" class="mono fill-muted">└── covariances/  (tomo footprint, …)</text>
+        </g>
+
+        <path d="M1200 280 V308" class="fill-none stroke-cobalt pencil" stroke-width="2.6" marker-end="url(#wiki-down-cobalt)"></path>
+
+        <rect x="845" y="314" width="710" height="174" rx="10" class="fill-panel stroke-cobalt pen" stroke-width="2.2"></rect>
+        <text x="872" y="352" font-size="19" font-weight="600" class="mono fill-cobalt">unions/shear_tomographic/blinding-strategy.md</text>
+        <text x="872" y="392" font-size="23" class="fill-ink">“Euclid uses Muir+19 shift blinding, and we have working code:</text>
+        <text x="872" y="427" font-size="19" font-weight="600" class="mono fill-accent">[[cmbx/blinding/cosmology-shift-adopted]]</text>
+        <text x="872" y="462" font-size="23" class="fill-muted">carries the scheme (self-seal, S₈ envelope, ΔCℓ cross-check).”</text>
+
+        <!-- Cross-project bridge arrow between the two notes -->
+        <path d="M760 404 H836" class="fill-none stroke-accent pencil" stroke-width="3.2" stroke-dasharray="6 5" marker-end="url(#wiki-arr)"></path>
+      </g>
+
+      <!-- BEAT 3: Scale zoom-out -->
+      <g class="fragment" data-fragment-index="2">
+        <rect x="45" y="616" width="1510" height="94" rx="10" class="fill-butter wash" opacity="0.28"></rect>
+        <rect x="45" y="616" width="1510" height="94" rx="10" class="fill-none stroke-rule pencil" stroke-width="2"></rect>
+        <text x="800" y="655" text-anchor="middle" font-size="26" font-weight="600" class="fill-ink">Real scale: ~6,200 markdown notes across shared research projects (plain git repo)</text>
+        <text x="800" y="692" text-anchor="middle" font-size="18" class="mono fill-muted">unions/ 2,035 · cmbx/ 1,379 · kinematic_lensing/ 276 · intrinsic_alignments/ 235 · spt/ 180 · spherex/ 159 · practices/ 58</text>
       </g>
     </svg>
   </figure>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Why wikis</strong> sessions start amnesiac; git-tracked, searchable markdown notes let agents retrieve prior diagnostics, decisions and failure modes instead of rediscovering them.</li>
-      <li><strong>Cosmology example</strong> extending bandpower bins to low multipoles fixed truncated mode-coupling bias in a multi-probe analysis and transferred directly into a separate cosmic shear project.</li>
+      <li><strong>Just markdown in git</strong> a plain nested tree of markdown files — searchable with grep or a small CLI (felt), no vector database or proprietary store — lets amnesiac sessions inherit prior diagnostics, decisions and failure modes.</li>
+      <li><strong>Real cross-project transfer</strong> Euclid × CMB's cosmology-shift blinding design (<code>cmbx/blinding/cosmology-shift-adopted.md</code>) is directly backlinked from UNIONS's tomographic blinding strategy (<code>unions/shear_tomographic/blinding-strategy.md</code>), carrying over the self-seal, S₈-tension envelope, and two-code ΔCℓ cross-check.</li>
+      <li><strong>Real scale</strong> as of Dec 2026 our shared cosmology notes store holds ~6,200 markdown files across surveys (UNIONS, Euclid CMBX, kinematic lensing, intrinsic alignments, SPT, SPHEREx, plus shared practices &amp; roles).</li>
       <li><strong>Discipline</strong> rewrite notes to state what is true now rather than appending logs; keep one-line outcomes so search returns conclusions, not noise.</li>
     </ul>
   </aside>

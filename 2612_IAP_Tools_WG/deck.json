@@ -35,7 +35,6 @@
         "agent-teams",
         "generated-workflow",
         "peer-messaging",
-        "context",
         "wiki",
         "dreaming",
         "multiplayer",
@@ -72,6 +71,7 @@
       "title": "Backup",
       "outline": "Cost versus intelligence benchmarks, harnesses as working environments, generated multi-agent workflows, HTML review reports, and optional Lightcone Lab setup in JupyterLab.",
       "slides": [
+        "context",
         "prompt-caching",
         "cost-performance",
         "harnesses",
