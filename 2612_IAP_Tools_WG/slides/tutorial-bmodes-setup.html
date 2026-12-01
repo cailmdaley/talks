@@ -1,22 +1,33 @@
 <section data-layout="points">
-  <h2>Tutorial B: clone a published paper &amp; open Lightcone Lab</h2>
-  <p class="small">Explore online with zero install: <a href="https://cailmdaley.github.io/unions-bmodes-mystra/">cailmdaley.github.io/unions-bmodes-mystra</a> — or, <strong>if we're ambitious</strong>, run it locally:</p>
-  <div class="cols">
+  <h2>A more complex example: UNIONS-3500 B-modes</h2>
+  <div class="cols even">
     <div>
-      <div class="prompt-box">
-        <p>Clone <span class="url">https://github.com/cailmdaley/unions-bmodes-mystra</span> into a sibling folder (full clone, no --depth 1), set it up following its README, and open it in <strong>Lightcone Lab</strong> (<span class="url">https://docs.lightconeresearch.org/lightcone-lab/getting-started</span>) in JupyterLab.</p>
+      <p class="small"><strong>UNIONS-3500 Weak Lensing: II. B-mode validation for cosmic shear</strong><br><span class="muted">Daley et al. (2026), <em>A&amp;A</em> accepted · <a href="https://arxiv.org/abs/2604.03227">2604.03227</a></span></p>
+      <ul>
+        <li>One of the first observational cosmology analyses conceived and executed end-to-end with agents</li>
+        <li>First to be published in <a href="https://www.lightconeresearch.org/">Lightcone Research</a>’s reproducible <a href="https://astra-spec.org/">ASTRA</a> format</li>
+      </ul>
+    </div>
+    <div>
+      <span class="kicker">Optional — run locally</span>
+      <div class="prompt-box compact" data-copy="Clone https://github.com/cailmdaley/unions-bmodes-mystra into a sibling folder (full clone, no --depth 1), set it up following its README, and open it in Lightcone Lab (https://docs.lightconeresearch.org/lightcone-lab/getting-started) in JupyterLab.">
+        <p>Clone <span class="url">github.com/cailmdaley/unions-bmodes-mystra</span> into a sibling folder (full clone, no --depth 1), set it up following its README, and open it in <strong>Lightcone Lab</strong> (<span class="url">docs.lightconeresearch.org/<wbr>lightcone-lab/getting-started</span>) in JupyterLab.</p>
+      </div>
+      <div class="prompt-box compact" data-copy="Turn off PSF leakage correction, rematerialize the C_ell figure, and compare full-range vs fiducial PTEs.">
+        <p>Turn off PSF leakage correction, rematerialize the $C_\ell$ figure, and compare full-range vs fiducial PTEs.</p>
+        <p class="muted">Or: “Switch to the initial catalog and remake the pure E/B figure.”</p>
       </div>
     </div>
   </div>
-  <p class="source">Full clone for commit provenance · public PyPI: uv tool install jupyterlab --with "jupyterlab-lightcone[full]".</p>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Why this works for everyone</strong> Lightcone Lab (jupyterlab-lightcone[full]) is public on PyPI and opens any ASTRA project in JupyterLab with Project Home, ASTRA Inventory, pipeline freshness, provenance, report preview, and agent sessions — no private repo required.</li>
-      <li><strong>Adaptive time</strong> pure CLI + agent + public JupyterLab scales smoothly to whatever minutes remain (5–15 min).</li>
+      <li><strong>Why this comes before Studio &amp; Report</strong> gives the audience context on Paper II first — and lets anyone ambitious kick off the clone + Lightcone Lab setup while you tour Studio and the Report on the next two slides.</li>
+      <li><strong>Observed live results</strong> turning off PSF leakage drops full-range $C_\ell^{BB}$ PTE from 0.136 to 0.077 while the fiducial scale cut holds (0.299 → 0.292). Switching to the initial catalog drops fiducial $\xi_-^B$ PTE from 0.019 to 0.001. Asking for Blind B causes the agent to decline cleanly (not in the released archive).</li>
+      <li><strong>Cleanup</strong> run lc compute down local when done. Runnable locally on a laptop: fiducial_catalog × leakage_correction.</li>
       <li><strong>Sub-analyses version note</strong> Paper II uses nested ASTRA sub-analyses; its README.md pins the lightcone-cli commit (b8aee5b9d) that supports them until 0.6 ships on PyPI.</li>
     </ul>
     <details><summary>Sources</summary>
-      <p><a href="https://github.com/cailmdaley/unions-bmodes-mystra">cailmdaley/unions-bmodes-mystra</a>; <a href="https://docs.lightconeresearch.org/lightcone-lab/getting-started">Lightcone Lab Quick Start</a>.</p>
+      <p><a href="https://github.com/cailmdaley/unions-bmodes-mystra">cailmdaley/unions-bmodes-mystra</a>; <a href="https://cailmdaley.github.io/unions-bmodes-mystra/">Studio &amp; Report</a>; <a href="https://arxiv.org/abs/2604.03227">arXiv:2604.03227</a>.</p>
     </details>
   </aside>
 </section>

@@ -59,11 +59,19 @@
   color: var(--ink);
 }
 .slide .prompt-box p + p { margin-top: 14px; }
-.slide .prompt-box .url { font-family: var(--mono); font-size: var(--t-fine); color: var(--cobalt); word-break: break-all; }
+.slide .prompt-box .url { font-family: var(--mono); font-size: var(--t-fine); color: var(--cobalt); overflow-wrap: break-word; }
+.slide .prompt-box.compact { padding: 14px 68px 14px 22px; font-size: var(--t-fine); line-height: 1.26; }
+.slide .prompt-box.compact p + p { margin-top: 8px; }
+.slide .prompt-box.cmd { padding: 16px 76px 16px 24px; font-family: var(--mono); font-size: var(--t-small); border-left-color: var(--cobalt); }
+.slide .prompt-box + .kicker { margin-top: 18px; }
+.slide .prompt-box + .prompt-box { margin-top: 16px; }
+.slide .cmd-note { margin: 6px 0 18px 28px; font-size: var(--t-fine); color: var(--muted); }
+.slide .nowrap { white-space: nowrap; }
 
 /* Two-column tutorial layout (prompt left, spec/result right) */
 .slide[data-layout="points"] > .body:has(> .cols.wide) { max-width: none; }
 .slide[data-layout="points"] > .body:has(> .cols.even) { max-width: none; }
+.slide .cols > div { min-width: 0; }
 .slide .cols.wide { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: start; }
 .slide .cols.even { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
 .slide .cols pre { white-space: pre-wrap; word-break: break-word; padding: 12px 18px; line-height: 1.24; margin-bottom: 12px; }

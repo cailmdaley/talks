@@ -29,6 +29,14 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
           npm ci
 
+      - name: Cache baked house media
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.cache/house
+          key: house-media-${{ runner.os }}-${{ github.sha }}
+          restore-keys: |
+            house-media-${{ runner.os }}-
+
       - name: Test the checker, then check every house deck
         run: |
           npm test

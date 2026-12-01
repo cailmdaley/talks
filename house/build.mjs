@@ -483,9 +483,11 @@ function frameFigures(frame, deckDir, problems, where, assets, variants, local) 
     if (!poster || !fs.existsSync(file)) { problems.push(`${where}: <iframe> needs a data-poster image`); continue; }
     let im;
     try { im = loadImage(file); } catch (e) { problems.push(`${where}: ${poster}: ${e.message}`); continue; }
-    const src = iframe.getAttribute('src') || '';
+    const localSrc = iframe.getAttribute('data-local-src') || '';
+    const src = (local && localSrc) ? localSrc : (iframe.getAttribute('src') || '');
     iframe.setAttribute('data-page-src', src);
     iframe.removeAttribute('src');
+    iframe.removeAttribute('data-local-src');
     iframe.removeAttribute('data-poster');
     const fig = iframe.parentElement;
     const img = frame.ownerDocument.createElement('img');
@@ -1085,7 +1087,7 @@ ${assetScript(slides.assets, body)}
     btn.setAttribute('aria-label', 'Copy prompt');
     btn.innerHTML = COPY_ICON;
     btn.addEventListener('click', function () {
-      var text = Array.prototype.slice.call(box.children)
+      var text = box.getAttribute('data-copy') || Array.prototype.slice.call(box.children)
         .filter(function (c) { return c !== btn; })
         .map(function (c) { return c.innerText.trim(); })
         .filter(Boolean).join('\\n\\n');

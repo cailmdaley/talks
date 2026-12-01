@@ -524,7 +524,7 @@
       btn.innerHTML = COPY_ICON;
       btn.addEventListener('click', function (e) {
         e.stopPropagation();
-        var text = Array.prototype.slice.call(box.children)
+        var text = box.getAttribute('data-copy') || Array.prototype.slice.call(box.children)
           .filter(function (c) { return c !== btn; })
           .map(function (c) { return c.innerText.trim(); })
           .filter(Boolean).join('\n\n');

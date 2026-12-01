@@ -1,0 +1,35 @@
+<section data-layout="points">
+  <h2>Step 4: Did the agent take notes?</h2>
+  <div class="cols even">
+    <div>
+      <span class="kicker">Run in your terminal</span>
+      <div class="prompt-box cmd" data-copy="felt tree">
+        <p>felt tree</p>
+      </div>
+      <p class="cmd-note">See the hierarchy of notes it created</p>
+      <div class="prompt-box cmd" data-copy="felt ls -s all">
+        <p>felt ls -s all</p>
+      </div>
+      <p class="cmd-note">List all active and closed findings</p>
+      <div class="prompt-box cmd" data-copy="felt find covariance">
+        <p>felt find covariance</p>
+      </div>
+      <p class="cmd-note">Search across notes for how systematics were resolved</p>
+    </div>
+    <div>
+      <span class="kicker">What to check</span>
+      <ul>
+        <li>Did it record the Suzuki et al. (2012) check and systematics fix?</li>
+        <li>Plain markdown files in .felt/ — readable by humans and future sessions</li>
+        <li>Commit alongside astra.yaml so reasoning lives with the pipeline</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Why this step</strong> Slide 28 asked the agent to initialize felt and take notes throughout the session — this closes the loop and shows how lightweight a markdown wiki is in practice.</li>
+      <li><strong>Commands</strong> felt tree shows the containment hierarchy; felt ls -s all includes statusless notes and closed tasks; felt find covariance searches bodies and metadata across the store.</li>
+      <li><strong>What to expect</strong> even in a 10-minute session, agents capture the stat-only vs sys diagnosis, Suzuki+12 quote, and analytic ΔM choice as plain markdown you can grep, diff, and share in git.</li>
+    </ul>
+  </aside>
+</section>

@@ -1,13 +1,12 @@
 <section data-layout="points">
-  <h2>Step 3: Diagnose systematics and record a decision</h2>
+  <h2>Step 3: Diagnose systematics &amp; make decisions explicit</h2>
   <div class="cols wide">
     <div>
       <span class="kicker">Paste into your agent</span>
-      <div class="prompt-box">
-        <p>Why are our error bars 3× tighter? Let's improve our systematics treatment to reproduce Suzuki et al. (2012) and track changes as ASTRA decisions.</p>
+      <div class="prompt-box" data-copy="Why are our error bars tighter than Suzuki et al. (2012)? Let's improve our systematics treatment to reproduce their published result, and be explicit about all decisions we have made in this analysis.&#10;&#10;https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_nosys.txt&#10;https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_sys.txt">
+        <p>Why are our error bars tighter than Suzuki et al. (2012)? Let's improve our systematics treatment to reproduce their published result, and be explicit about all decisions we have made in this analysis.</p>
         <p class="url">https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_nosys.txt<br>https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_sys.txt</p>
       </div>
-      <p class="small accent fragment" data-fragment-index="0">Still $0.714 \pm 0.030$ vs $0.705^{+0.040}_{-0.043}$ — <strong>what's the remaining gap?</strong></p>
     </div>
     <div>
       <span class="kicker">Measured across universes</span>
@@ -16,9 +15,8 @@
           <tr><th>Analysis</th><th>$\Omega_\Lambda$</th><th>$\chi^2/\text{dof}$</th></tr>
         </thead>
         <tbody>
-          <tr><td>Stat only (stat_only)</td><td>$0.722 \pm 0.013$</td><td>0.97</td></tr>
-          <tr><td>Stat + sys (full, fixed $M$)</td><td>$0.714 \pm 0.030$</td><td>0.94</td></tr>
-          <tr class="hl fragment" data-fragment-index="1"><td>+ Marginalize $\Delta M$</td><td>$0.705 \pm 0.041$</td><td>0.94</td></tr>
+          <tr><td>Stat only (stat_only)</td><td>$0.722 \pm 0.019$</td><td>0.97</td></tr>
+          <tr class="hl fragment" data-fragment-index="0"><td>Stat + sys (full)</td><td>$0.705 \pm 0.041$</td><td>0.94</td></tr>
           <tr><td>Suzuki et al. (2012)</td><td>$0.705^{+0.040}_{-0.043}$</td><td>—</td></tr>
         </tbody>
       </table>
@@ -27,10 +25,8 @@
   <aside class="notes">
     <ul class="skim">
       <li><strong>Diagnostic</strong> the table's error column matches $\sqrt{\mathrm{diag}(C_{\text{nosys}})}$ to $10^{-12}$: Step 1 was statistical-only.</li>
-      <li><strong>First piece (2.3×)</strong> switching to the full systematic covariance moves $\Omega_\Lambda$ from $0.722 \pm 0.013$ to $0.714 \pm 0.030$ — still tighter than Suzuki et al. (2012).</li>
-      <li><strong>Ask the room</strong> pause on click 1 and ask the audience (and the agent): what accounts for the remaining gap?</li>
-      <li><strong>Second piece (exact 3-sig-fig match)</strong> Step 1 held $M(h=0.7)$ fixed (and Union2.1 even shifts $M$ slightly between stat-only and sys); analytically marginalizing the constant zero-point offset $\Delta M$ gives $\Omega_\Lambda = 0.705 \pm 0.041$ ($\chi^2 = 545.1 / 578$), matching Suzuki et al. (2012)'s $0.705^{+0.040}_{-0.043}$ to three significant figures.</li>
-      <li><strong>Full URLs</strong> both covariance URLs are directly copy-pasteable from the prompt box on this slide.</li>
+      <li><strong>Payoff</strong> switching to the full systematic covariance (with analytic $\Delta M$ zero-point marginalization) moves $\Omega_\Lambda$ from $0.722 \pm 0.019$ to $0.705 \pm 0.041$ ($\chi^2 = 545.1 / 578$), reproducing Suzuki et al. (2012)'s $0.705^{+0.040}_{-0.043}$ to three significant figures.</li>
+      <li><strong>If an attendee's agent fixed $H_0 = 70$ in Step 1</strong> it starts at $0.722 \pm 0.013$ (3× tighter) and hits $0.714 \pm 0.030$ with systematics alone; making all decisions explicit surfaces the fixed-vs-marginalized $\Delta M$ choice too!</li>
     </ul>
   </aside>
 </section>

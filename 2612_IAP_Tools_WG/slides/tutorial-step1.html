@@ -3,9 +3,9 @@
   <div class="cols wide">
     <div>
       <span class="kicker">Paste into your agent</span>
-      <div class="prompt-box">
-        <p>I'd like to use Lightcone tools to analyze the Union2.1 supernova compilation from the Supernova Cosmology Project. Let's start up Lightcone Lab in JupyterLab, then write an ASTRA analysis that fits a flat ΛCDM model to this data and recovers Ω_Λ.</p>
-        <p>Produce the best-fit Ω_Λ with uncertainties and a PNG Hubble diagram (absolute + residuals). Don't add any decisions yet.</p>
+      <div class="prompt-box" data-copy="I'd like to use Lightcone tools to analyze the Union2.1 supernova compilation from the Supernova Cosmology Project. Let's start up Lightcone Lab in JupyterLab, then write an ASTRA analysis that fits a flat LCDM model to this data and recovers Omega_Lambda.&#10;&#10;Estimate the best-fit Omega_Lambda and make a PNG Hubble diagram. Don't add any decisions yet.&#10;&#10;https://supernova.lbl.gov/Union/figures/SCPUnion2.1_mu_vs_z.txt">
+        <p>I'd like to use Lightcone tools to analyze the Union2.1 supernova compilation from the Supernova Cosmology Project. Let's start up Lightcone Lab in JupyterLab, then write an ASTRA analysis that fits a flat $\Lambda$CDM model to this data and recovers $\Omega_\Lambda$.</p>
+        <p>Estimate the best-fit $\Omega_\Lambda$ and make a PNG Hubble diagram. Don't add any decisions yet.</p>
         <p class="url">https://supernova.lbl.gov/Union/figures/SCPUnion2.1_mu_vs_z.txt</p>
       </div>
     </div>
@@ -22,7 +22,7 @@ outputs:
   - id: hubble_diagram
     format: png
     inputs: [union21, best_fit]</code></pre>
-      <p class="small teal">Expected: $\Omega_\Lambda = 0.722 \pm 0.013$ ($\chi^2/\text{dof} = 0.97$)</p>
+      <p class="small teal">Expected: $\Omega_\Lambda = 0.722 \pm 0.019$ ($\chi^2/\text{dof} = 0.97$)</p>
     </div>
   </div>
   <aside class="notes">
