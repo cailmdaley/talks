@@ -40,12 +40,19 @@
 
 /* footer: in place of the progress bar, a ruled hairline closes the page, a tick between parts,
    each part in its wash and inked as far as the talk has come. Under it runs one line of small
-   type: the notes at the left, the running foot (who, where, when) in the middle, the choice of
-   variant and the folio at the right */
+   type in a fixed 3-column grid: the notes button at the left, the running foot (who, where, when)
+   dead-centered so it never shifts as folio digits change, and the folio at the right */
 .theme-aquarelle .reveal .progress { display: none !important; }
-.theme-aquarelle .slide:not(.detail) > .foot { bottom: 30px; font-size: var(--t-foot); letter-spacing: 0.09em; }
+.theme-aquarelle .slide:not(.detail) > .foot {
+  bottom: 26px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  font-size: var(--t-foot);
+  letter-spacing: 0.09em;
+}
 .theme-aquarelle .slide > .foot > .parts {
-  display: flex; position: absolute; left: 0; right: 0; bottom: 44px; height: 14px;
+  display: flex; position: absolute; left: 0; right: 0; bottom: 46px; height: 14px;
   background: linear-gradient(var(--muted), var(--muted)) center / 100% 1.2px no-repeat;
   border-right: 1.5px solid var(--muted);
 }
@@ -61,23 +68,33 @@
   width: calc(var(--done) * 100%);
   background: linear-gradient(var(--ink), var(--ink)) center / 100% 1.8px no-repeat, var(--c);
 }
-/* the running foot stands at the right, beside the folio */
-.theme-aquarelle .slide:not(.detail) > .foot > span:first-of-type { margin-left: auto; white-space: pre; }
-.theme-aquarelle .slide:not(.detail) > .foot > .num { margin-left: 1.5em; font-size: 30px; }
-/* sources & notes: small capitals throughout, as quiet as the running foot */
+/* centered running foot, right-aligned folio */
+.theme-aquarelle .slide:not(.detail) > .foot > span:first-of-type { grid-column: 2; justify-self: center; margin-left: 0; white-space: pre; }
+.theme-aquarelle .slide:not(.detail) > .foot > .num { grid-column: 3; justify-self: end; margin-left: 0; font-size: 30px; font-variant-numeric: tabular-nums; }
+/* sources & notes: small capitals in a subtle clickable pill at the left */
 .theme-aquarelle .slide > .foot > .notes-open {
-  padding: 0; border: 0; border-radius: 0; background: none;
+  grid-column: 1;
+  justify-self: start;
+  padding: 4px 12px 5px;
+  border: 1px solid color-mix(in srgb, var(--rule) 85%, transparent);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--panel) 55%, transparent);
   font-size: var(--t-foot);
   font-variant-caps: all-small-caps;
   font-feature-settings: "smcp" 1, "c2sc" 1, "lnum" 1;
   letter-spacing: 0.09em;
   color: var(--muted);
+  transition: color 150ms ease, border-color 150ms ease, background 150ms ease;
 }
 .theme-aquarelle .slide > .foot > .notes-open::before { content: none; }
-.theme-aquarelle .slide > .foot > .notes-open:hover { color: var(--ink); }
+.theme-aquarelle .slide > .foot > .notes-open:hover {
+  color: var(--ink);
+  border-color: var(--muted);
+  background: var(--panel);
+}
 /* over a photograph the rule of parts is not drawn, and the notes stand on the veil as the folio does */
 .theme-aquarelle .slide[data-layout="bleed"] > .foot > .parts { display: none; }
-.theme-aquarelle .slide[data-layout="bleed"] > .foot > .notes-open { margin: 0 12px 0 0; padding: 8px 12px; border-radius: 6px; background: var(--veil); color: var(--ink); }
+.theme-aquarelle .slide[data-layout="bleed"] > .foot > .notes-open { margin: 0; padding: 6px 12px; border-radius: 6px; background: var(--veil); color: var(--ink); }
 /* the choice of variant stands on the footer's line, between the notes and the running foot */
 .theme-aquarelle .slide > .variants { left: 330px; right: 830px; bottom: 26px; justify-content: center; font-variant-caps: small-caps; letter-spacing: 0.09em; }
 /* a choice of variant: marginal notes like the one beside them; the option on screen is in ink over a pen line, the others in pencil */
