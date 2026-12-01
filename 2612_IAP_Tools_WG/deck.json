@@ -51,17 +51,17 @@
     },
     {
       "title": "Part 2 · Lightcone Research and a hands-on tutorial",
-      "outline": "Why high agent throughput needs structured provenance, the ASTRA specification and Lightcone stack, a live Lightcone Studio demonstration on UNIONS Paper II, and which scientific labor scales. Then a tutorial in two parts. A: Build a Lightcone analysis from scratch on 580 Union2.1 Type Ia supernovae: setup across Claude Code, OpenCode and Codex, fit flat ΛCDM, verify Suzuki et al. (2012) against the cached PDF, and record systematic covariance as an ASTRA decision. B: Explore, click, and extend a published A&A cosmology analysis (UNIONS-3500 Paper II B-modes) in Lightcone Studio: clone the laptop branch, toggle decisions live, prompt a new universe, and edit a figure recipe.",
+      "outline": "Why high agent throughput needs structured provenance, the ASTRA specification and Lightcone stack, Tutorial A from scratch on 580 Union2.1 Type Ia supernovae (minimal Quick Start + felt setup, flat ΛCDM, PDF quote verification, systematic covariance and ΔM marginalization), then UNIONS-3500 Paper II live in Lightcone Studio and the MyST report, followed by Tutorial B: cloning the paper and flipping a decision locally via CLI and agent.",
       "slides": [
         "chaos",
         "lightcone-research",
-        "lightcone",
-        "report",
         "tutorial-overview",
         "tutorial-setup",
         "tutorial-step1",
         "tutorial-step2",
         "tutorial-step3",
+        "lightcone",
+        "report",
         "tutorial-bmodes-setup",
         "tutorial-bmodes-explore",
         "closing"

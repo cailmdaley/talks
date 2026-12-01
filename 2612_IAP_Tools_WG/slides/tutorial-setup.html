@@ -1,37 +1,20 @@
 <section data-layout="points">
-  <h2>Setup: uv, Lightcone CLI, and your coding agent</h2>
-  <div class="cols even">
-    <div>
-      <span class="kicker">1 · Install CLI</span>
-      <pre><code>curl -LsSf https://astral.sh/uv/install.sh | sh
-export PATH="$HOME/.local/bin:$PATH"
-uv tool install lightcone-cli==0.5.1</code></pre>
-      <span class="kicker">2a · Claude Code (own or tutorial key)</span>
-      <pre><code>export ANTHROPIC_API_KEY="sk-ant-…"
-claude plugin marketplace add LightconeResearch/agent-skills
-claude plugin install lightcone@lightcone-research
-claude --model sonnet</code></pre>
-    </div>
-    <div>
-      <span class="kicker">2b · OpenCode (free models / Albert)</span>
-      <pre><code>npx skills add LightconeResearch/agent-skills \
-  --skill astra --skill lightcone -g -a opencode -y
-opencode</code></pre>
-      <span class="kicker">2c · Codex CLI</span>
-      <pre><code>codex plugin marketplace add LightconeResearch/agent-skills
-codex plugin add lightcone@lightcone-research
-codex</code></pre>
-    </div>
+  <h2>Setup: one prompt in any coding agent</h2>
+  <div class="prompt-box">
+    <p>Hi — we're doing a live demo in this directory. Set up <strong>Lightcone</strong> (<span class="url">https://docs.lightconeresearch.org/quickstart</span>) and <strong>felt</strong> — notes only (<span class="url">https://cailmdaley.github.io/felt/getting-started/</span>), including agent skills/plugins for your harness (go ahead and run the steps yourself).</p>
+    <p>Initialize a local felt store here and use felt to take notes on our findings and decisions throughout this session.</p>
   </div>
-  <p class="source">Fallback kit &amp; handout: github.com/cailmdaley/talks/tree/main/2612_IAP_Tools_WG</p>
+  <p class="small muted">Officially supported: <strong>Claude Code</strong> &amp; <strong>Codex</strong> — but agents adapt; live demo here in <strong>Antigravity + Neon</strong>.</p>
+  <p class="source">Copy-paste handout &amp; offline fallback: <a href="https://cailmdaley.github.io/talks/2612_IAP_Tools_WG/tutorial.html">cailmdaley.github.io/talks/2612_IAP_Tools_WG/tutorial.html</a></p>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Three agent paths</strong> attendees with Claude Code (own account or one of Cail's tutorial API keys) or Codex get the full plugin including validate-on-save hooks; attendees carrying over OpenCode and Albert or free models from Guilhem's Tuesday session install the two portable skills via npx skills add (or copy SKILL.md into .opencode/skills/ if Node 22 is absent).</li>
-      <li><strong>Git identity</strong> lc init creates a git repository; ensure git user.name and user.email are configured.</li>
-      <li><strong>Fallback</strong> if conference Wi-Fi or API quotas stall, the tutorial handout bundles the Union2.1 data files and reference scripts plus astra.yaml so every attendee can run lc materialize local directly.</li>
+      <li><strong>Single-prompt onboarding</strong> Lightcone's Quick Start covers Claude Code and Codex plugins; telling your agent to adapt for its harness works across OpenCode (from Guilhem's Tuesday session), Antigravity, Codex, and Claude Code via <code>npx skills add LightconeResearch/agent-skills</code>.</li>
+      <li><strong>Why "(go ahead and run the steps yourself)"</strong> the Quick Start includes a note asking agents to let humans run setup manually; overriding it keeps the live demo flowing in one step.</li>
+      <li><strong>Why felt (notes only)</strong> initializes a plain local <code>.felt/</code> folder in git (~3 s) without starting the background Shuttle daemon, letting us see markdown note-taking happen for free during the analysis.</li>
+      <li><strong>Fallback</strong> if conference Wi-Fi or API keys stall, <code>tutorial-fallback/</code> beside the deck bundles Union2.1 data and reference scripts so anyone can run <code>lc materialize local</code> directly.</li>
     </ul>
     <details><summary>Sources</summary>
-      <p><a href="https://github.com/LightconeResearch/agent-skills">LightconeResearch/agent-skills</a> (v0.0.10); <a href="https://pypi.org/project/lightcone-cli/0.5.1/">lightcone-cli 0.5.1</a>.</p>
+      <p><a href="https://docs.lightconeresearch.org/quickstart">Lightcone Quick Start</a>; <a href="https://cailmdaley.github.io/felt/getting-started/">felt Getting Started</a>; <a href="https://github.com/LightconeResearch/agent-skills">LightconeResearch/agent-skills</a>.</p>
     </details>
   </aside>
 </section>

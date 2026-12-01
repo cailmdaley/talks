@@ -1,28 +1,28 @@
 <section data-layout="points">
-  <h2>Click a decision, prompt a universe, edit a plot</h2>
+  <h2>Prompt a new universe, inspect the shift</h2>
   <div class="cols even">
     <div>
-      <span class="kicker">1 · Explore &amp; click in Studio</span>
-      <ul>
-        <li>Inspect <strong>Decisions</strong>, <strong>Lineage graph</strong>, <strong>Provenance</strong>, and <strong>Bibliography</strong></li>
-        <li>Open <code>fig_cl_fiducial</code> → click <code>fiducial_catalog → initial</code> (~13 s live run)</li>
-        <li>Inspect the job in <strong>Queue</strong> and toggle back instantaneously</li>
-      </ul>
-    </div>
-    <div>
-      <span class="kicker">2 · Prompt your agent in paper-ii/</span>
+      <span class="kicker">Try with your agent in paper-ii/</span>
       <div class="prompt-box">
-        <p><strong>New universe:</strong> "Turn off PSF leakage correction and remake the pure E/B data vector figure. How do the B-mode PTEs change?"</p>
-        <p><strong>Code edit:</strong> "Add a shaded band for the fiducial scale cut on the Cℓ plot, commit, and rematerialize it."</p>
+        <p><strong>Flip PSF leakage:</strong> “Turn off PSF leakage correction (<code>leakage_correction=uncorrected</code>), rematerialize the harmonic $C_\ell$ figure, and compare full-range vs fiducial PTEs.”</p>
+        <p><strong>Switch catalog:</strong> “Switch <code>fiducial_catalog</code> to <code>initial</code> and remake the pure E/B figure.”</p>
       </div>
     </div>
+    <div>
+      <span class="kicker">What changes (observed live)</span>
+      <ul>
+        <li><strong>Uncorrected $C_\ell^{BB}$:</strong> full-range PTE drops <strong>0.136 → 0.077</strong> ($\ell &lt; 300$), while the fiducial cut ($300 &lt; \ell &lt; 1600$) holds steady (<strong>0.299 → 0.292</strong>)</li>
+        <li><strong>Initial catalog $\xi_-^B$:</strong> fiducial PTE drops <strong>0.019 → 0.001</strong> (fails null test)</li>
+        <li><strong>Out-of-scope ask</strong> (e.g. Blind B): agent reads <code>CLAUDE.md</code> and declines cleanly</li>
+      </ul>
+    </div>
   </div>
-  <p class="source">Supported live options: fiducial_catalog (size_cut, initial, masked, relaxed_flags) × leakage_correction (applied, uncorrected).</p>
+  <p class="source">Clean up when done: <code>lc compute down local</code> · locally runnable: <code>fiducial_catalog</code> × <code>leakage_correction</code>.</p>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Click-to-run</strong> clicking a decision option in Studio (--run) creates a new universe, queues lc materialize local, swaps the figure on the exact frame it lands, and records the job's inputs, recipe and commit in Queue.</li>
-      <li><strong>Agentic modification</strong> the repo's CLAUDE.md tells any coding agent which variations can run locally (~13 s for Cℓ, ~40–65 s for pure E/B or COSEBIs) and which require cluster mocks (such as another blind or adaptive quadrature), so agents decline impossible requests in seconds instead of hacking workarounds.</li>
-      <li><strong>Code edits</strong> editing a plotting script, committing, and deleting the old output + manifest lets lc rematerialize a fresh figure tied to the new commit hash.</li>
+      <li><strong>Why this lands</strong> turning off PSF leakage correction visibly degrades low-$\ell$ $C_\ell^{BB}$ while leaving the fiducial cut intact — directly demonstrating why Paper II adopted its scale cut. Switching to the initial catalog breaks the $\xi_-^B$ null test (PTE 0.019 → 0.001).</li>
+      <li><strong>By hand (without an agent)</strong> <code>python3 tools/new_universe.py uncorrected leakage_correction=uncorrected</code>, commit, then <code>lc materialize local uncorrected/significance.cl_data_vector_figure</code> (~20 s).</li>
+      <li><strong>Boundaries</strong> asking for Blind B or adaptive quadrature tests whether the agent respects <code>CLAUDE.md</code> constraints rather than fabricating a workaround.</li>
     </ul>
   </aside>
 </section>

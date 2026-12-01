@@ -1,7 +1,7 @@
-/* Shared ICE rules for reused slides: agentic, lightcone-research, lightcone */
-[data-house-slide="lightcone"] .slide:not(.detail) > h2 { opacity: 0; pointer-events: none; }
-[data-house-slide="lightcone"] .slide:not(.detail) > .foot > .notes-open { display: none; }
-[data-house-slide="lightcone"] .slide:not(.detail) > .foot > .num { visibility: hidden; }
+/* Shared ICE rules for reused slides: agentic, lightcone-research, lightcone, report */
+:is([data-house-slide="lightcone"], [data-house-slide="report"]) .slide:not(.detail) > h2 { opacity: 0; pointer-events: none; }
+:is([data-house-slide="lightcone"], [data-house-slide="report"]) .slide:not(.detail) > .foot > .notes-open { display: none; }
+:is([data-house-slide="lightcone"], [data-house-slide="report"]) .slide:not(.detail) > .foot > .num { visibility: hidden; }
 
 [data-house-slide="agentic"] .slide:not(.detail) > .body > ul > li {
   position: absolute; left: 113px; width: 1076px; margin: 0;

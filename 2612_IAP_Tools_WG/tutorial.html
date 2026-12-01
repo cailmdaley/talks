@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Hands-on Tutorials: Union2.1 SNe Ia &amp; UNIONS Paper II B-modes with Lightcone</title>
+<title>Hands-on Tutorial: Union2.1 SNe Ia &amp; UNIONS Paper II B-modes with Lightcone</title>
 <style>
   :root {
     --ground: #F6F0E4;
@@ -74,53 +74,28 @@
 <main>
 <header>
   <div class="eyebrow">GDR CoPhy Tools Working Group · IAP, Paris · Wednesday 2 December 2026</div>
-  <h1>Hands-on Tutorials: Lightcone Research in Cosmology</h1>
-  <p class="meta">Cail Daley (CosmoStat, CEA Paris-Saclay) · Part A: Union2.1 SNe Ia (15–20 min) · Part B: UNIONS Paper II B-modes in Lightcone Studio (15–20 min).</p>
+  <h1>Hands-on Tutorial: Lightcone Research &amp; felt in Cosmology</h1>
+  <p class="meta">Cail Daley (CosmoStat, CEA Paris-Saclay) · Part A: Union2.1 SNe Ia from scratch · Part B: UNIONS Paper II B-modes via CLI &amp; agent.</p>
   <nav class="toc">
-    <a href="#setup">0. Setup</a>
+    <a href="#setup">0. One-prompt setup</a>
     <a href="#part-a">Part A: Union2.1 from scratch</a>
-    <a href="#part-b">Part B: UNIONS Paper II in Studio</a>
+    <a href="#part-b">Part B: UNIONS Paper II</a>
     <a href="#fallback">Offline fallback</a>
   </nav>
 </header>
 
-<h2 id="setup">0. Setup (5 minutes)</h2>
+<h2 id="setup">0. One-prompt setup</h2>
+<p>Create a fresh folder and start whichever coding agent you have (Claude Code, Codex, OpenCode from Tuesday's session, or Antigravity):</p>
+<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>mkdir sn-cosmology &amp;&amp; cd sn-cosmology</code></pre></div>
 
-<h3>Install <code>uv</code> and <code>lightcone-cli</code></h3>
-<p><code>lightcone-cli</code> bundles <code>git-annex</code> and manages Python via <code>uv</code>. Ensure git knows your identity (<code>git config --global user.name</code> / <code>user.email</code>).</p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>curl -LsSf https://astral.sh/uv/install.sh | sh
-export PATH="$HOME/.local/bin:$PATH"
-uv tool install lightcone-cli==0.5.1
-lc --version</code></pre></div>
+<p>Paste this single setup prompt — Lightcone officially supports Claude Code and Codex plugins, but coding agents adapt cleanly across harnesses via <code>LightconeResearch/agent-skills</code>:</p>
+<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Hi — we're doing a live demo in this directory. Set up Lightcone (https://docs.lightconeresearch.org/quickstart) and felt — notes only (https://cailmdaley.github.io/felt/getting-started/), including agent skills/plugins for your harness (go ahead and run the steps yourself).
 
-<h3>Connect Lightcone skills to your coding agent (choose one)</h3>
+Initialize a local felt store here and use felt to take notes on our findings and decisions throughout this session.</pre></div>
 
-<p><strong>Path A — Claude Code</strong> (own account, or a tutorial API key from the room):</p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code># If using a tutorial API key:
-export ANTHROPIC_API_KEY="sk-ant-..."
+<div class="callout"><strong>Manual alternative:</strong> If you prefer running commands yourself, install <code>uv</code> (<code>curl -LsSf https://astral.sh/uv/install.sh | sh</code>), <code>uv tool install lightcone-cli</code>, and follow <a href="https://docs.lightconeresearch.org/quickstart">docs.lightconeresearch.org/quickstart</a>. For OpenCode or Antigravity skills: <code>npx -y skills add LightconeResearch/agent-skills --skill astra --skill lightcone -a opencode -y</code> (or <code>-a antigravity</code>).</div>
 
-claude plugin marketplace add LightconeResearch/agent-skills
-claude plugin install lightcone@lightcone-research</code></pre></div>
-
-<p><strong>Path B — OpenCode</strong> (carrying over your free-model / Albert / OpenRouter / Ollama setup from Guilhem Lavaux's Tuesday session):</p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code># With Node.js 22+:
-npx skills add LightconeResearch/agent-skills --skill astra --skill lightcone -g -a opencode -y
-
-# Without Node.js 22 (copies the two skills directly into your project):
-git clone --depth 1 https://github.com/LightconeResearch/agent-skills /tmp/lc-skills
-mkdir -p .opencode/skills
-cp -r /tmp/lc-skills/skills/astra /tmp/lc-skills/skills/lightcone .opencode/skills/</code></pre></div>
-
-<p><strong>Path C — Codex CLI:</strong></p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>codex plugin marketplace add LightconeResearch/agent-skills
-codex plugin add lightcone@lightcone-research</code></pre></div>
-
-<div class="callout"><strong>Note on free / smaller models:</strong> Skills-only installs (OpenCode) do not fire validate-on-save hooks automatically, so the prompts below name <code>lc</code> and <code>astra</code> commands explicitly to keep any model on track.</div>
-
-<h2 id="part-a">Part A: Build from scratch — Union2.1 Type Ia Supernovae (15–20 min)</h2>
-<p>Create a fresh folder and start your agent (<code>claude --model sonnet</code>, <code>opencode</code>, or <code>codex</code>):</p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>mkdir sn-cosmology &amp;&amp; cd sn-cosmology
-claude --model sonnet   # or: opencode / codex</code></pre></div>
+<h2 id="part-a">Part A: Build from scratch — Union2.1 Type Ia Supernovae</h2>
 
 <h3>Step A1 · Specify and materialize flat &Lambda;CDM</h3>
 <div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Start a new Lightcone analysis fitting a flat LCDM model to the Union2.1 supernova compilation to recover Omega_Lambda, holding H0 = 70 km/s/Mpc as given in the file's header.
@@ -132,15 +107,13 @@ Use numpy, scipy (scipy.integrate.quad for luminosity distance), and matplotlib.
 1. best_fit (metric, format: json) — Omega_Lambda, 1-sigma uncertainty from delta-chi2 = 1, chi2, dof
 2. hubble_diagram (figure, format: png) — distance modulus vs redshift with best-fit LCDM and Einstein-de Sitter curves, plus residuals panel
 
-Don't add any decisions yet. Initialize with `lc init`, launch a local cluster with `lc compute launch --wait`, materialize both outputs with `lc materialize local`, and report the fitted Omega_Lambda.</pre></div>
+Don't add any decisions yet. Materialize both outputs locally and report the fitted Omega_Lambda.</pre></div>
 <p>Expected result: <strong>&Omega;<sub>&Lambda;</sub> = 0.722 &plusmn; 0.013</strong> (&chi;<sup>2</sup>/dof = 562.2 / 579 = 0.97).</p>
 
 <h3>Step A2 · Verify the published constraint against the PDF</h3>
-<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>The paper that published this catalogue is Suzuki et al. 2012, arXiv:1105.3470.
+<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>The paper that published this catalogue is Suzuki et al. 2012, arXiv:1105.3470 (DOI: 10.48550/arXiv.1105.3470).
 
-Cache the paper with `uvx --from astra-tools==0.2.18 astra paper add 10.48550/arXiv.1105.3470`, locate their SNe-only flat-LCDM Omega_Lambda constraint (including systematics), record it in astra.yaml as a prior_insight with the exact quote and page number, and run `uvx --from astra-tools==0.2.18 astra validate astra.yaml --verify-evidence`.
-
-Then compare our constraint to theirs.</pre></div>
+Cache the paper with astra paper add, locate their SNe-only flat-LCDM Omega_Lambda constraint (including systematics), record it in astra.yaml as a prior_insight with the exact quote and page number, validate the evidence with astra validate --verify-evidence, and compare our constraint to theirs.</pre></div>
 <p>Suzuki et al. (2012), page 17, report <strong>&Omega;<sub>&Lambda;</sub> = 0.705<sup>+0.040</sup><sub>&minus;0.043</sub></strong> including systematics — central value agrees, error bar is <strong>3&times; too tight</strong>.</p>
 
 <h3>Step A3 · Diagnose systematics and record an ASTRA decision</h3>
@@ -148,49 +121,45 @@ Then compare our constraint to theirs.</pre></div>
   https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_nosys.txt
   https://supernova.lbl.gov/Union/figures/SCPUnion2.1_covmat_sys.txt
 
-Check which covariance matrix's diagonal matches the data table's error column. Then add a `covariance` decision to astra.yaml with options `stat_only` and `full` (default `full`), define two universes (`universes/baseline.yaml` and `universes/stat_only.yaml`, nesting options under `decisions:`), materialize both universes with `lc materialize local`, and print a comparison table.</pre></div>
+Check which covariance matrix's diagonal matches the data table's error column. Then add a `covariance` decision to astra.yaml with options `stat_only` and `full` (default `full`), define two universes (`baseline` and `stat_only`), materialize both locally, and print a comparison table.</pre></div>
+
+<p><strong>Follow-up question:</strong> Even with the full systematic covariance, we get <code>0.714 &plusmn; 0.030</code> vs Suzuki et al.'s <code>0.705 (+0.040, &minus;0.043)</code>. What accounts for the remaining gap?</p>
+<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>We're at 0.714 +/- 0.030 vs Suzuki et al.'s 0.705 (+0.040, -0.043). What do you think accounts for the remaining gap? Test it and add a decision if needed.</pre></div>
 
 <table>
   <thead><tr><th>Analysis</th><th>&Omega;<sub>&Lambda;</sub></th><th>&chi;<sup>2</sup> / dof</th></tr></thead>
   <tbody>
     <tr><td>Statistical only (<code>stat_only</code>, fixed <em>M</em>)</td><td>0.722 &plusmn; 0.013</td><td>562.2 / 579 (0.97)</td></tr>
     <tr><td>Statistical + systematic (<code>full</code>, fixed <em>M</em>)</td><td>0.714 &plusmn; 0.030</td><td>545.2 / 579 (0.94)</td></tr>
-    <tr class="hl"><td>Stat + sys, marginalized over &Delta;<em>M</em> (bonus decision)</td><td>0.705 &plusmn; 0.041</td><td>545.1 / 578 (0.94)</td></tr>
+    <tr class="hl"><td>Stat + sys, marginalized over &Delta;<em>M</em></td><td>0.705 &plusmn; 0.041</td><td>545.1 / 578 (0.94)</td></tr>
     <tr><td>Suzuki et al. (2012), page 17</td><td>0.705 (+0.040, &minus;0.043)</td><td>—</td></tr>
   </tbody>
 </table>
-<p>The table error column matches &radic;diag(C<sub>nosys</sub>) to 6.7&times;10<sup>&minus;12</sup>. Including the systematic covariance doubles the error bar (0.013 &rarr; 0.030); adding a second ASTRA decision that marginalizes over the constant distance-modulus zero-point &Delta;<em>M</em> reproduces Suzuki et al.'s published constraint (0.705<sup>+0.040</sup><sub>&minus;0.043</sub>) to three significant figures.</p>
+<p>The table error column matches &radic;diag(C<sub>nosys</sub>) to ~10<sup>&minus;12</sup>. Systematic covariance accounts for 2.3&times; (0.013 &rarr; 0.030); analytically marginalizing the constant zero-point offset &Delta;<em>M</em> reproduces Suzuki et al.'s published constraint (0.705<sup>+0.040</sup><sub>&minus;0.043</sub>) to three significant figures.</p>
 
-<h2 id="part-b">Part B: Explore &amp; modify a published cosmology paper — UNIONS-3500 B-modes (15–20 min)</h2>
-<p>Now step up to a real published analysis: <em>UNIONS-3500 Weak Lensing: II. B-mode validation for cosmic shear</em> (Daley et al. 2026, accepted by A&amp;A). The <code>laptop</code> branch ships the measured harmonic-space <em>C</em><sub>&ell;</sub> and real-space &xi;<sub>&plusmn;</sub> bandpowers and covariances for every catalog and PSF-leakage variant so you can toggle decisions and remake figures on your laptop.</p>
+<h2 id="part-b">Part B: Explore &amp; modify a published paper — UNIONS-3500 B-modes</h2>
+<p>Explore <em>UNIONS-3500 Weak Lensing: II. B-mode validation for cosmic shear</em> (Daley et al. 2026, A&amp;A accepted) online first:</p>
+<ul>
+  <li><strong>Web Studio &amp; Interactive Report:</strong> <a href="https://cailmdaley.github.io/unions-bmodes-mystra/">cailmdaley.github.io/unions-bmodes-mystra</a> (<a href="https://cailmdaley.github.io/unions-bmodes-mystra/studio/">Studio</a> · <a href="https://cailmdaley.github.io/unions-bmodes-mystra/report/">Report</a>)</li>
+</ul>
 
-<h3>Step B1 · Clone the full laptop branch and open the viewer</h3>
-<p>Run this in a parent folder (full clone without <code>--depth 1</code> so <code>lc</code> can verify commit provenance):</p>
-<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>git clone -b laptop --single-branch https://github.com/cailmdaley/unions-bmodes-mystra paper-ii
+<h3>Step B1 · Clone the paper and launch local compute</h3>
+<p>Run in a parent directory (full clone without <code>--depth 1</code> so <code>lc</code> can verify commit provenance). Note: Paper II uses nested ASTRA sub-analyses — see the repo <code>README.md</code> for the pinned <code>lightcone-cli</code> commit until 0.6 ships on PyPI.</p>
+<div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>git clone https://github.com/cailmdaley/unions-bmodes-mystra paper-ii
 cd paper-ii
 lc init
 lc compute launch --wait
 
-# Option 1: Lightcone Studio (interactive click-to-run viewer)
-npx github:LightconeResearch/ui-prototype#click-decision --run
-
-# Option 2: Lightcone Lab in JupyterLab (public on PyPI)
+# Optional local browser UI (public on PyPI):
 uv tool install jupyterlab --with "jupyterlab-lightcone[full]"
 jupyter-lab</code></pre></div>
-<p>You can also browse the published static report directly at <a href="https://cailmdaley.github.io/unions-bmodes-mystra/report/">cailmdaley.github.io/unions-bmodes-mystra/report/</a>.</p>
 
-<h3>Step B2 · Click a decision live in Studio (~13 s)</h3>
-<ol>
-  <li>Walk through the paper's <strong>Decisions</strong>, <strong>Lineage graph</strong>, <strong>Provenance</strong>, and <strong>Bibliography</strong> tabs.</li>
-  <li>Open <code>fig_cl_fiducial</code> (the 32-bin harmonic-space B-mode figure) and click <code>fiducial_catalog &rarr; initial</code> (or <code>masked</code>, <code>relaxed_flags</code>, <code>leakage_correction &rarr; uncorrected</code>).</li>
-  <li>Watch the pending state in the <strong>Queue</strong> tab while <code>lc materialize</code> runs (~13 s); once it lands, toggle between <code>baseline</code> and the new universe instantaneously.</li>
-</ol>
-
-<h3>Step B3 · Prompt your coding agent inside <code>paper-ii/</code></h3>
-<p>Open your agent inside <code>paper-ii/</code> (its <code>CLAUDE.md</code> documents every locally runnable decision and how to rematerialize) and try one or both prompts:</p>
-<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Turn off PSF leakage correction (leakage_correction=uncorrected) and remake the pure E/B data vector figure in a new universe. Compare the B-mode PTEs to baseline and summarize what changed in 2–3 sentences.</pre></div>
-<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Edit the harmonic-space C_ell data vector plotting script to highlight the fiducial scale cut with a subtle shaded band, commit the change, remove the old figure + manifest, and rematerialize baseline/significance.cl_data_vector_figure.</pre></div>
-<p>Try asking for something that <em>cannot</em> run on a laptop (e.g. "switch to Blind B" or "switch to adaptive quadrature") — watch the agent read the project constraints and decline cleanly in seconds rather than fabricating a workaround.</p>
+<h3>Step B2 · Flip a methodological decision via your agent (or CLI)</h3>
+<p>Open your agent inside <code>paper-ii/</code> (its <code>CLAUDE.md</code> documents every locally runnable decision) and try one of these:</p>
+<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Turn off PSF leakage correction (leakage_correction=uncorrected), rematerialize the harmonic-space C_ell data vector figure (significance.cl_data_vector_figure) in a new universe, and compare full-range vs fiducial B-mode PTEs to baseline.</pre></div>
+<div class="box prompt"><button class="copy" onclick="cp(this)">Copy</button><pre>Switch fiducial_catalog to initial, rematerialize the pure E/B data vector figure (significance.pure_eb_data_vector_figure), and summarize how the B-mode PTEs change.</pre></div>
+<p><strong>Expected shifts:</strong> turning off PSF leakage drops full-range <em>C</em><sub>&ell;</sub><sup>BB</sup> PTE from <strong>0.136 &rarr; 0.077</strong> (&ell; &lt; 300), while the fiducial scale cut (300 &lt; &ell; &lt; 1600) stays steady (<strong>0.299 &rarr; 0.292</strong>). Switching to the <code>initial</code> catalog drops fiducial &xi;<sub>&minus;</sub><sup>B</sup> PTE from <strong>0.019 &rarr; 0.001</strong>.</p>
+<p>Also try asking for something that <em>cannot</em> run on a laptop (e.g. "switch to Blind B") — watch the agent read <code>CLAUDE.md</code> and decline cleanly.</p>
 
 <h3>Clean up when done</h3>
 <div class="box"><button class="copy" onclick="cp(this)">Copy</button><pre><code>lc compute down local</code></pre></div>
