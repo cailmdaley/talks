@@ -49,10 +49,11 @@
 
 /* Tutorial prompt card and compact code panels */
 .slide .prompt-box {
+  position: relative;
   background: var(--panel);
   border-left: 6px solid var(--teal);
   border-radius: 8px;
-  padding: 20px 26px;
+  padding: 20px 76px 20px 26px;
   font-size: var(--t-small);
   line-height: 1.32;
   color: var(--ink);

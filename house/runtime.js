@@ -509,6 +509,41 @@
   Reveal.on('ready', mountVariants);
   Reveal.on('pdf-ready', mountVariants);
 
+  // Click-to-copy button in the top-right corner of every .prompt-box
+  var COPY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>';
+  var CHECK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>';
+  function mountPromptCopy() {
+    if (printing()) return;
+    document.querySelectorAll('.prompt-box').forEach(function (box) {
+      if (box.querySelector('.prompt-copy')) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'prompt-copy';
+      btn.title = 'Copy prompt';
+      btn.setAttribute('aria-label', 'Copy prompt');
+      btn.innerHTML = COPY_ICON;
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var text = Array.prototype.slice.call(box.children)
+          .filter(function (c) { return c !== btn; })
+          .map(function (c) { return c.innerText.trim(); })
+          .filter(Boolean).join('\n\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {});
+        }
+        btn.classList.add('copied');
+        btn.innerHTML = CHECK_ICON;
+        clearTimeout(btn._t);
+        btn._t = setTimeout(function () {
+          btn.classList.remove('copied');
+          btn.innerHTML = COPY_ICON;
+        }, 1500);
+      });
+      box.appendChild(btn);
+    });
+  }
+  Reveal.on('ready', mountPromptCopy);
+
   // A fragment with data-set-variant="axis:option" switches the deck's variant
   // when it is shown (so the next keypress flips the slide's control) and puts
   // the previous choice back when it is hidden again or its slide is left.
