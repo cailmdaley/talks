@@ -1106,6 +1106,10 @@ export async function buildDeck(dir, outRoot, { theme: themeOverride, web = fals
   const preview = previewSource(deck);
   if (preview) fs.copyFileSync(preview, path.join(out, 'preview.png'));
   fs.writeFileSync(report, reportHTML(deck, slides, mathCss, theme));
+  for (const f of fs.readdirSync(deck.dir)) {
+    if (f.endsWith('.html') && f !== 'index.html' && f !== 'report.html')
+      fs.copyFileSync(path.join(deck.dir, f), path.join(out, f));
+  }
   return { deck, slides, index, report };
 }
 
