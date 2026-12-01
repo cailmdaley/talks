@@ -1,50 +1,108 @@
 <section data-layout="figure">
   <h2>High throughput without provenance produces chaos</h2>
   <figure>
-    <svg viewBox="0 0 1600 660" role="img" aria-label="A slop cannon scatters fit_v7.py, final2.ipynb, chain.npy and plots. An analysis record reconnects inputs, decisions, and recipe to outputs.">
-      <path d="M90 560 H790" class="fill-none stroke-rule" stroke-width="2.5"></path>
-      <g transform="translate(135 365) rotate(-19)">
-        <path d="M0 0 Q-45 65 0 125 L300 125 V0 Z" class="fill-rule stroke-ink" stroke-width="4"></path>
-        <ellipse cx="300" cy="62" rx="24" ry="64" class="fill-ink"></ellipse>
-        <ellipse cx="300" cy="62" rx="12" ry="47" class="fill-muted"></ellipse>
-        <path d="M25 15 H265 M25 108 H265" class="fill-none stroke-muted" stroke-width="3"></path>
-        <text x="136" y="78" font-size="38" text-anchor="middle" class="fill-ink">SLOP</text>
-      </g>
-      <path d="M190 450 L140 540 H360 L295 430" class="fill-muted stroke-ink" stroke-width="3"></path>
-      <circle cx="245" cy="514" r="48" class="fill-panel stroke-ink" stroke-width="5"></circle>
-      <circle cx="245" cy="514" r="9" class="fill-ink"></circle>
-      <path d="M245 466 V562 M197 514 H293 M211 480 L279 548 M211 548 L279 480" class="fill-none stroke-ink" stroke-width="2"></path>
-      <path d="M438 308 l40 -32 m-14 65 l42 -6 m-79 -64 l5 -40" class="fill-none stroke-accent" stroke-width="5" stroke-linecap="round"></path>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="On the left, a slop cannon blasts out untraceable scripts, notebooks, plots and chains. On the right, a provenance graph binds inputs, decisions, and recipe into a committed output.">
+      <defs>
+        <marker id="chs-arr-ink" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ink" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
 
-      <g transform="translate(525 85) rotate(-14)">
-        <path d="M0 0 H125 L155 30 V140 H0 Z M125 0 V30 H155" class="fill-panel stroke-cobalt" stroke-width="2.5"></path>
-        <text x="14" y="70" font-size="33" class="fill-ink">fit_v7.py</text>
-        <path d="M18 94 H100 M18 110 H125" class="fill-none stroke-cobalt" stroke-width="3"></path>
+      <!-- LEFT HALF: Chaos / Slop Cannon in Aquarelle + Pencil -->
+      <!-- Muzzle blast watercolour plume -->
+      <ellipse cx="520" cy="276" rx="195" ry="135" class="fill-rose wash" opacity="0.34" transform="rotate(-18 520 276)"></ellipse>
+      <ellipse cx="445" cy="306" rx="120" ry="82" class="fill-butter wash" opacity="0.48" transform="rotate(-18 445 306)"></ellipse>
+
+      <!-- Ground line -->
+      <path d="M52 558 H828" class="fill-none stroke-muted pencil" stroke-width="2.4"></path>
+
+      <!-- Hand-inked cannon -->
+      <g transform="translate(88 358) rotate(-19)">
+        <path d="M0 0 Q-44 62 0 124 L290 120 V4 Z" class="fill-rule glaze"></path>
+        <path d="M0 0 Q-44 62 0 124 L290 120 V4 Z" class="fill-none stroke-ink pen" stroke-width="3.6"></path>
+        <ellipse cx="290" cy="62" rx="22" ry="60" class="fill-ink pen"></ellipse>
+        <ellipse cx="290" cy="62" rx="10" ry="44" class="fill-muted"></ellipse>
+        <path d="M24 18 H258 M24 106 H258" class="fill-none stroke-muted pencil" stroke-width="2.4"></path>
+        <text x="134" y="76" font-size="38" font-weight="700" text-anchor="middle" class="fill-ink">SLOP</text>
       </g>
-      <g transform="translate(735 198) rotate(16)">
-        <path d="M0 0 H125 L155 30 V140 H0 Z M125 0 V30 H155" class="fill-panel stroke-accent" stroke-width="2.5"></path>
-        <path d="M22 114 V46 M22 114 H129 M30 98 L49 88 L65 97 L87 58 L105 70 L122 40" class="fill-none stroke-accent" stroke-width="3.5"></path>
-      </g>
-      <g transform="translate(490 385) rotate(12)">
-        <path d="M0 0 H125 L155 30 V140 H0 Z M125 0 V30 H155" class="fill-panel stroke-muted" stroke-width="2.5"></path>
-        <text x="14" y="68" font-size="33" class="fill-ink">final2</text>
-        <text x="14" y="108" font-size="33" class="fill-ink">.ipynb</text>
-      </g>
-      <g transform="translate(775 430) rotate(-10)">
-        <path d="M0 0 H125 L155 30 V140 H0 Z M125 0 V30 H155" class="fill-panel stroke-teal" stroke-width="2.5"></path>
-        <text x="14" y="72" font-size="33" class="fill-ink">chain.npy</text>
-        <path d="M16 98 H129 M16 114 H129" class="fill-none stroke-teal" stroke-width="2.5"></path>
+      <path d="M142 442 L94 544 H304 L244 426" class="fill-rule glaze"></path>
+      <path d="M142 442 L94 544 H304 L244 426" class="fill-none stroke-ink pen" stroke-width="3"></path>
+      <circle cx="196" cy="512" r="46" class="fill-ground stroke-ink pen" stroke-width="4.2"></circle>
+      <circle cx="196" cy="512" r="8" class="fill-ink"></circle>
+      <path d="M196 466 V558 M150 512 H242 M164 480 L228 544 M164 544 L228 480" class="fill-none stroke-ink pen" stroke-width="2"></path>
+
+      <!-- Sketchy blast streaks -->
+      <path d="M388 302 l42 -30 m-16 62 l44 -6 m-80 -62 l6 -40" class="fill-none stroke-accent pen" stroke-width="4" stroke-linecap="round"></path>
+
+      <!-- Tumbled flying files with pastel glazes & pen borders -->
+      <g transform="translate(442 74) rotate(-13)">
+        <path d="M0 0 H176 L206 30 V140 H0 Z" class="fill-sky glaze" opacity="0.52"></path>
+        <path d="M0 0 H176 L206 30 V140 H0 Z M176 0 V30 H206" class="fill-none stroke-cobalt pen" stroke-width="2.5"></path>
+        <text x="16" y="72" font-size="31" class="mono fill-ink">fit_v7.py</text>
+        <path d="M18 96 H136 M18 114 H168" class="fill-none stroke-cobalt pencil" stroke-width="2.6"></path>
       </g>
 
-      <text x="480" y="625" font-size="38" text-anchor="middle" class="fill-accent">100 files from 20 experiments</text>
-      <path d="M995 55 V600" class="fill-none stroke-rule" stroke-width="2.5"></path>
+      <g transform="translate(692 178) rotate(14)">
+        <path d="M0 0 H126 L156 30 V140 H0 Z" class="fill-rose glaze" opacity="0.48"></path>
+        <path d="M0 0 H126 L156 30 V140 H0 Z M126 0 V30 H156" class="fill-none stroke-accent pen" stroke-width="2.5"></path>
+        <path d="M22 114 V46 M22 114 H132 M30 98 L49 86 L66 96 L88 56 L106 70 L124 40" class="fill-none stroke-accent pen" stroke-width="3"></path>
+      </g>
 
+      <g transform="translate(422 376) rotate(11)">
+        <path d="M0 0 H136 L166 30 V140 H0 Z" class="fill-butter glaze" opacity="0.55"></path>
+        <path d="M0 0 H136 L166 30 V140 H0 Z M136 0 V30 H166" class="fill-none stroke-ink pen" stroke-width="2.5"></path>
+        <text x="14" y="68" font-size="31" class="mono fill-ink">final2</text>
+        <text x="14" y="108" font-size="31" class="mono fill-ink">.ipynb</text>
+      </g>
+
+      <g transform="translate(646 410) rotate(-9)">
+        <path d="M0 0 H176 L206 30 V140 H0 Z" class="fill-sage glaze" opacity="0.52"></path>
+        <path d="M0 0 H176 L206 30 V140 H0 Z M176 0 V30 H206" class="fill-none stroke-teal pen" stroke-width="2.5"></path>
+        <text x="16" y="72" font-size="31" class="mono fill-ink">chain.npy</text>
+        <path d="M18 98 H164 M18 116 H130" class="fill-none stroke-teal pencil" stroke-width="2.6"></path>
+      </g>
+
+      <text x="435" y="628" font-size="36" font-weight="600" text-anchor="middle" class="fill-accent">100 files from 20 experiments</text>
+
+      <!-- Hand-drawn vertical divider -->
+      <path d="M908 42 Q902 330 908 625" class="fill-none stroke-rule pencil" stroke-width="2.4"></path>
+
+      <!-- RIGHT HALF (Fragment 0): Provenance convergence graph -->
       <g class="fragment" data-fragment-index="0">
-        <text x="1300" y="110" text-anchor="middle" font-size="42" font-weight="600" class="fill-ink">What belongs together?</text>
-        <path d="M1085 200 H1062 V476 H1085" class="fill-none stroke-muted" stroke-width="3"></path>
-        <text x="1115" y="242" font-size="40" class="fill-cobalt">Inputs &amp; data hashes</text>
-        <text x="1115" y="346" font-size="40" class="fill-accent">Methodological decisions</text>
-        <text x="1115" y="450" font-size="40" class="fill-teal">Recipes → committed outputs</text>
+        <text x="1256" y="74" text-anchor="middle" font-size="40" font-weight="600" class="fill-ink">What belongs together?</text>
+
+        <!-- Converging provenance arrows -->
+        <g class="fill-none stroke-ink pencil" stroke-width="2.6">
+          <path d="M1238 190 C1288 190 1288 336 1336 336" marker-end="url(#chs-arr-ink)"></path>
+          <path d="M1238 336 H1336" marker-end="url(#chs-arr-ink)"></path>
+          <path d="M1238 482 C1288 482 1288 336 1336 336" marker-end="url(#chs-arr-ink)"></path>
+        </g>
+
+        <!-- Three bound provenance ingredients -->
+        <rect x="946" y="136" width="286" height="106" rx="14" class="fill-sky glaze" opacity="0.5"></rect>
+        <rect x="946" y="136" width="286" height="106" rx="14" class="fill-none stroke-cobalt pen" stroke-width="2.6"></rect>
+        <text x="1089" y="182" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">Inputs &amp;</text>
+        <text x="1089" y="222" text-anchor="middle" font-size="34" class="fill-cobalt">data hashes</text>
+
+        <rect x="946" y="283" width="286" height="106" rx="14" class="fill-rose glaze" opacity="0.48"></rect>
+        <rect x="946" y="283" width="286" height="106" rx="14" class="fill-none stroke-accent pen" stroke-width="2.6"></rect>
+        <text x="1089" y="329" text-anchor="middle" font-size="34" font-weight="600" class="fill-accent">Scientific</text>
+        <text x="1089" y="369" text-anchor="middle" font-size="34" class="fill-accent">decisions</text>
+
+        <rect x="946" y="430" width="286" height="106" rx="14" class="fill-butter glaze" opacity="0.54"></rect>
+        <rect x="946" y="430" width="286" height="106" rx="14" class="fill-none stroke-ink pen" stroke-width="2.6"></rect>
+        <text x="1089" y="476" text-anchor="middle" font-size="34" font-weight="600" class="fill-ink">Recipe &amp;</text>
+        <text x="1089" y="516" text-anchor="middle" font-size="34" class="fill-ink">code commit</text>
+
+        <!-- Bound committed output -->
+        <ellipse cx="1464" cy="336" rx="120" ry="132" class="fill-sage wash" opacity="0.46"></ellipse>
+        <rect x="1350" y="250" width="226" height="172" rx="16" class="fill-sage glaze" opacity="0.52"></rect>
+        <rect x="1350" y="250" width="226" height="172" rx="16" class="fill-none stroke-teal pen" stroke-width="3"></rect>
+        <text x="1463" y="316" text-anchor="middle" font-size="35" font-weight="600" class="fill-teal">Committed</text>
+        <text x="1463" y="358" text-anchor="middle" font-size="35" font-weight="600" class="fill-teal">output</text>
+        <text x="1463" y="400" text-anchor="middle" font-size="32" class="mono fill-ink">sha ✓</text>
+
+        <text x="1256" y="628" font-size="34" text-anchor="middle" class="fill-teal">Every result bound to what made it</text>
       </g>
     </svg>
   </figure>

@@ -1,27 +1,43 @@
 <section data-layout="figure">
   <h2>Scalable labor versus data- and people-limited work</h2>
   <figure>
-    <svg viewBox="0 0 1600 680" role="img" aria-label="One current rises into a wave while curling into a sheltered eddy, contrasting work limited by data, instruments or people with verifiable work that benefits from more computation.">
-      <defs>
-        <linearGradient id="choice-grad" x1="0" x2="1">
-          <stop offset="0" stop-color="#3D5BA0"></stop>
-          <stop offset="1" stop-color="#2F6F68"></stop>
-        </linearGradient>
-      </defs>
-      <text x="800" y="54" text-anchor="middle" font-size="42" class="fill-ink">Not all cosmological labor scales the same way.</text>
-      <path d="M65 340 C210 325 300 380 470 375 C720 375 895 335 1030 205 C1125 110 1215 50 1320 90 C1390 118 1400 200 1345 220 C1320 230 1290 215 1295 187 C1340 238 1430 300 1535 315 L1535 465 C1190 500 785 485 450 475 C240 465 135 445 65 425 Z" fill="url(#choice-grad)" opacity="0.1"></path>
-      <g fill="none" stroke="url(#choice-grad)" stroke-linecap="round">
-        <path d="M65 340 C210 325 300 380 470 375 C720 375 895 335 1030 205 C1125 110 1215 50 1320 90 C1390 118 1400 200 1345 220 C1320 230 1290 215 1295 187" stroke-width="6"></path>
-        <path d="M65 382 C205 365 280 413 470 415 C720 415 960 370 1120 230 C1215 150 1260 143 1295 160" stroke-width="4" opacity="0.65"></path>
-        <path d="M65 425 C230 440 320 465 510 455 C800 445 1030 435 1210 315 C1350 225 1420 320 1535 350" stroke-width="3" opacity="0.4"></path>
-        <path d="M650 379 C535 353 540 240 410 210 C290 183 215 255 250 320 C285 380 455 390 480 305 C505 225 370 209 324 253 C275 300 354 349 411 319 C446 300 412 261 380 277" stroke-width="4"></path>
-        <path d="M580 401 C508 395 485 382 475 365" stroke-width="3" opacity="0.5"></path>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="A watercolour current splits into a sheltered lilac eddy on the left for work limited by data, instruments or people, and a rising teal wave on the right for verifiable work that scales with computation.">
+      <!-- Soft watercolour washes: sheltered lilac/butter eddy on the left, rising sky/sage wave on the right -->
+      <ellipse cx="420" cy="272" rx="225" ry="135" class="fill-lilac wash" opacity="0.46"></ellipse>
+      <ellipse cx="385" cy="282" rx="140" ry="88" class="fill-butter wash" opacity="0.34"></ellipse>
+
+      <path d="M520 385 C740 370 910 320 1045 182 C1145 80 1255 32 1365 76 C1440 106 1445 198 1388 222 C1355 235 1320 218 1328 186 C1376 244 1465 302 1555 322 L1555 448 C1220 478 860 462 520 450 Z" class="fill-sky wash" opacity="0.52"></path>
+      <path d="M840 365 C980 315 1095 215 1190 128 C1265 65 1350 75 1390 128 C1420 168 1385 220 1345 208 C1405 268 1480 320 1555 344 L1555 432 C1280 452 1030 442 840 426 Z" class="fill-sage wash" opacity="0.5"></path>
+      <path d="M65 335 C225 320 355 365 550 365 L550 438 C340 440 200 428 65 408 Z" class="fill-sky wash" opacity="0.28"></path>
+
+      <!-- Hand-inked pen & pencil streamlines -->
+      <g class="fill-none" stroke-linecap="round">
+        <!-- Main rising wave crest in pen -->
+        <path d="M70 342 C220 326 320 378 500 372 C740 368 915 322 1052 188 C1148 92 1245 36 1352 78 C1425 108 1435 194 1378 216 C1350 227 1318 210 1324 182" class="stroke-teal pen" stroke-width="5.2"></path>
+        <!-- Inner wave contours in pencil -->
+        <path d="M70 384 C215 368 300 412 495 412 C740 410 975 362 1140 218 C1232 138 1285 132 1324 152" class="stroke-teal pencil" stroke-width="3.2" opacity="0.78"></path>
+        <path d="M70 424 C235 438 335 458 530 450 C815 440 1050 425 1230 304 C1365 215 1445 308 1548 342" class="stroke-cobalt pencil" stroke-width="2.6" opacity="0.55"></path>
+
+        <!-- Spray droplets off the crest -->
+        <circle cx="1418" cy="142" r="4.5" class="fill-teal pen"></circle>
+        <circle cx="1445" cy="118" r="3.5" class="fill-teal pen" opacity="0.7"></circle>
+        <circle cx="1436" cy="176" r="3" class="fill-cobalt pen" opacity="0.65"></circle>
+
+        <!-- Sheltered curling eddy in cobalt pen + pencil -->
+        <path d="M668 370 C552 344 555 224 424 196 C300 168 224 242 260 310 C296 372 470 380 494 294 C518 212 384 196 336 242 C288 288 368 338 426 308 C460 288 426 248 394 265" class="stroke-cobalt pen" stroke-width="4"></path>
+        <path d="M598 394 C525 388 500 374 490 356" class="stroke-cobalt pencil" stroke-width="2.6" opacity="0.65"></path>
       </g>
-      <path d="M365 395 V520 M1215 290 V520" class="fill-none stroke-muted" stroke-width="2.5"></path>
-      <text x="365" y="578" text-anchor="middle" font-size="38" class="fill-ink">Work limited by data,</text>
-      <text x="365" y="626" text-anchor="middle" font-size="38" class="fill-ink">instruments or people</text>
-      <text x="1215" y="578" text-anchor="middle" font-size="38" class="fill-ink">Verifiable work that benefits</text>
-      <text x="1215" y="626" text-anchor="middle" font-size="38" class="fill-ink">from more computation</text>
+
+      <!-- Gentle curved pencil callout leaders -->
+      <path d="M392 396 Q388 456 380 502" class="fill-none stroke-muted pencil" stroke-width="2.6" stroke-dasharray="5 5"></path>
+      <path d="M1215 312 Q1218 415 1220 502" class="fill-none stroke-muted pencil" stroke-width="2.6" stroke-dasharray="5 5"></path>
+
+      <!-- Crisp, explanatory labels -->
+      <text x="380" y="556" text-anchor="middle" font-size="38" font-weight="600" class="fill-cobalt">Data-, instrument- &amp; people-limited</text>
+      <text x="380" y="608" text-anchor="middle" font-size="33" class="fill-muted">observing time · hardware · consensus</text>
+
+      <text x="1220" y="556" text-anchor="middle" font-size="38" font-weight="600" class="fill-teal">Verifiable &amp; compute-scalable</text>
+      <text x="1220" y="608" text-anchor="middle" font-size="33" class="fill-muted">pipelines · mocks · systematics sweeps</text>
     </svg>
   </figure>
   <aside class="notes">

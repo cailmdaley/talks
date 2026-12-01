@@ -1,25 +1,65 @@
 <section data-layout="figure">
   <h2>Delegate to sub-agents for scoped work</h2>
   <figure>
-    <svg viewBox="0 0 1600 680" role="img" aria-label="You talk to an agent; on the next step the agent hands scoped work to a sub-agent.">
-      <path d="M245 300 H525" class="fill-none stroke-muted pencil" stroke-width="3"></path>
-      <circle cx="165" cy="300" r="80" class="fill-rose wash" opacity="0.55"></circle>
-      <circle cx="165" cy="300" r="80" class="fill-none stroke-accent" stroke-width="3.5"></circle>
-      <text x="165" y="313" text-anchor="middle" font-size="38" class="fill-accent">You</text>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="You converse with a main agent that plans and holds the thread; on the next step it dispatches a scoped brief to a sub-agent working inside its own isolated context, which returns a summary.">
+      <defs>
+        <marker id="del-arr-muted" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="del-arr-cobalt" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="del-arr-teal" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
 
-      <circle cx="620" cy="300" r="90" class="fill-sky wash" opacity="0.55"></circle>
-      <circle cx="620" cy="300" r="90" class="fill-none stroke-teal" stroke-width="3.5"></circle>
-      <text x="620" y="313" text-anchor="middle" font-size="38" class="fill-teal">Agent</text>
+      <!-- You ↔ Main Agent: ongoing conversation -->
+      <path d="M278 278 Q420 245 554 278" class="fill-none stroke-muted pencil" stroke-width="2.6" marker-end="url(#del-arr-muted)"></path>
+      <path d="M554 322 Q420 355 278 322" class="fill-none stroke-muted pencil" stroke-width="2.6" marker-end="url(#del-arr-muted)"></path>
+      <text x="416" y="242" text-anchor="middle" font-size="32" class="fill-muted">intent &amp; judgment</text>
 
+      <!-- You -->
+      <circle cx="178" cy="300" r="96" class="fill-rose wash" opacity="0.58"></circle>
+      <circle cx="178" cy="300" r="84" class="fill-none stroke-accent pen" stroke-width="3"></circle>
+      <text x="178" y="313" text-anchor="middle" font-size="40" font-weight="600" class="fill-accent">You</text>
+
+      <!-- Main Agent -->
+      <circle cx="660" cy="300" r="112" class="fill-sage wash" opacity="0.58"></circle>
+      <circle cx="660" cy="300" r="96" class="fill-none stroke-teal pen" stroke-width="3.2"></circle>
+      <text x="660" y="294" text-anchor="middle" font-size="40" font-weight="600" class="fill-teal">Agent</text>
+      <text x="660" y="336" text-anchor="middle" font-size="32" class="fill-ink">holds thread</text>
+
+      <!-- Fragment: Scoped delegation into an isolated context envelope -->
       <g class="fragment">
-        <path d="M710 300 Q900 300 1070 135" class="fill-none stroke-muted pencil" stroke-width="3"></path>
-        <circle cx="1150" cy="130" r="80" class="fill-sky wash" opacity="0.4"></circle>
-        <circle cx="1150" cy="130" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
-        <text x="1150" y="143" text-anchor="middle" font-size="36" class="fill-cobalt">Sub-agent</text>
+        <!-- Isolated context envelope -->
+        <rect x="1030" y="62" width="510" height="420" rx="44" class="fill-sky wash" opacity="0.28"></rect>
+        <rect x="1030" y="62" width="510" height="420" rx="44" class="fill-none stroke-cobalt pencil" stroke-width="2.4" stroke-dasharray="10 8"></rect>
+        <text x="1285" y="114" text-anchor="middle" font-size="32" class="fill-cobalt">fresh, isolated context</text>
+
+        <!-- Sub-agent node -->
+        <circle cx="1285" cy="255" r="98" class="fill-sky glaze" opacity="0.55"></circle>
+        <circle cx="1285" cy="255" r="92" class="fill-none stroke-cobalt pen" stroke-width="3"></circle>
+        <text x="1285" y="268" text-anchor="middle" font-size="38" font-weight="600" class="fill-cobalt">Sub-agent</text>
+
+        <!-- Scoped task tags inside envelope -->
+        <text x="1285" y="424" text-anchor="middle" font-size="32" class="fill-ink">search · code · review</text>
+
+        <!-- Dispatch & return arcs -->
+        <path d="M756 268 Q895 190 1018 228" class="fill-none stroke-cobalt pen" stroke-width="2.8" marker-end="url(#del-arr-cobalt)"></path>
+        <text x="892" y="186" text-anchor="middle" font-size="32" class="fill-cobalt">scoped brief</text>
+
+        <path d="M1018 308 Q895 368 756 332" class="fill-none stroke-teal pencil" stroke-width="2.8" stroke-dasharray="7 5" marker-end="url(#del-arr-teal)"></path>
+        <text x="892" y="392" text-anchor="middle" font-size="32" class="fill-teal">summary / diff</text>
       </g>
 
-      <text x="800" y="590" text-anchor="middle" font-size="38"><tspan class="fill-ink">Useful pattern: </tspan><tspan class="fill-teal">strong model for discussion and planning</tspan></text>
-      <text x="800" y="640" text-anchor="middle" font-size="38" class="fill-cobalt">sub-agent for scoped exploration and implementation</text>
+      <!-- Crisp single takeaway -->
+      <text x="800" y="612" text-anchor="middle" font-size="38">
+        <tspan class="fill-teal" font-weight="600">Strong model</tspan>
+        <tspan class="fill-ink"> plans &amp; integrates  ·  </tspan>
+        <tspan class="fill-cobalt" font-weight="600">Sub-agent</tspan>
+        <tspan class="fill-ink"> runs scoped work</tspan>
+      </text>
     </svg>
   </figure>
   <aside class="notes">
