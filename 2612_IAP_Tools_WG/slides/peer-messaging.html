@@ -1,7 +1,7 @@
-<section data-layout="figure-text" data-split="60">
+<section data-layout="figure">
   <h2>Agents message each other across machines</h2>
   <figure>
-    <svg viewBox="0 0 940 650" role="img" aria-label="A code agent on one cluster and a data agent on another exchange patches and diagnostics directly over a private network without waiting on Git.">
+    <svg viewBox="0 0 1160 540" role="img" aria-label="A code agent on Cluster A and a data agent on Cluster B exchange new versions and diagnostics directly.">
       <defs>
         <marker id="p2p-arr-co" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
           <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"></path>
@@ -12,61 +12,54 @@
       </defs>
 
       <!-- Left island: Cluster A (code) -->
-      <rect x="14" y="74" width="292" height="436" rx="28" class="fill-sky wash" opacity="0.22"></rect>
-      <rect x="14" y="74" width="292" height="436" rx="28" class="fill-none stroke-cobalt pencil" stroke-width="2.2" stroke-dasharray="9 7"></rect>
-      <text x="160" y="130" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">Cluster A</text>
+      <rect x="64" y="42" width="320" height="456" rx="30" class="fill-sky wash" opacity="0.22"></rect>
+      <rect x="64" y="42" width="320" height="456" rx="30" class="fill-none stroke-cobalt pencil" stroke-width="2.2" stroke-dasharray="9 7"></rect>
+      <text x="224" y="102" text-anchor="middle" font-size="36" font-weight="600" class="fill-cobalt">Cluster A</text>
 
-      <circle cx="160" cy="286" r="102" class="fill-sky wash" opacity="0.52"></circle>
-      <circle cx="160" cy="286" r="92" class="fill-none stroke-cobalt pen" stroke-width="3"></circle>
-      <text x="160" y="278" text-anchor="middle" font-size="36" font-weight="600" class="fill-cobalt">Code</text>
-      <text x="160" y="320" text-anchor="middle" font-size="34" class="fill-cobalt">session</text>
+      <circle cx="224" cy="264" r="106" class="fill-sky wash" opacity="0.52"></circle>
+      <circle cx="224" cy="264" r="96" class="fill-none stroke-cobalt pen" stroke-width="3"></circle>
+      <text x="224" y="256" text-anchor="middle" font-size="38" font-weight="600" class="fill-cobalt">Code</text>
+      <text x="224" y="300" text-anchor="middle" font-size="34" class="fill-cobalt">session</text>
       <!-- Tiny sketched code brackets -->
-      <path d="M124 430 L108 446 L124 462 M196 430 L212 446 L196 462 M170 426 L150 466" class="pen fill-none stroke-cobalt" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path>
+      <path d="M186 414 L168 432 L186 450 M262 414 L280 432 L262 450 M234 410 L214 454" class="pen fill-none stroke-cobalt" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path>
 
       <!-- Right island: Cluster B (data) -->
-      <rect x="634" y="74" width="292" height="436" rx="28" class="fill-sage wash" opacity="0.24"></rect>
-      <rect x="634" y="74" width="292" height="436" rx="28" class="fill-none stroke-teal pencil" stroke-width="2.2" stroke-dasharray="9 7"></rect>
-      <text x="780" y="130" text-anchor="middle" font-size="34" font-weight="600" class="fill-teal">Cluster B</text>
+      <rect x="776" y="42" width="320" height="456" rx="30" class="fill-sage wash" opacity="0.24"></rect>
+      <rect x="776" y="42" width="320" height="456" rx="30" class="fill-none stroke-teal pencil" stroke-width="2.2" stroke-dasharray="9 7"></rect>
+      <text x="936" y="102" text-anchor="middle" font-size="36" font-weight="600" class="fill-teal">Cluster B</text>
 
-      <circle cx="780" cy="286" r="102" class="fill-sage wash" opacity="0.54"></circle>
-      <circle cx="780" cy="286" r="92" class="fill-none stroke-teal pen" stroke-width="3"></circle>
-      <text x="780" y="278" text-anchor="middle" font-size="36" font-weight="600" class="fill-teal">Data</text>
-      <text x="780" y="320" text-anchor="middle" font-size="34" class="fill-teal">session</text>
+      <circle cx="936" cy="264" r="106" class="fill-sage wash" opacity="0.54"></circle>
+      <circle cx="936" cy="264" r="96" class="fill-none stroke-teal pen" stroke-width="3"></circle>
+      <text x="936" y="256" text-anchor="middle" font-size="38" font-weight="600" class="fill-teal">Data</text>
+      <text x="936" y="300" text-anchor="middle" font-size="34" class="fill-teal">session</text>
       <!-- Tiny sketched diagnostic curve -->
       <g class="pen fill-none stroke-teal" stroke-width="2.4" stroke-linecap="round" opacity="0.8">
-        <path d="M724 466 V422 M724 466 H836"></path>
-        <path d="M734 458 Q766 426 798 440 T830 426"></path>
+        <path d="M878 452 V408 M878 452 H994"></path>
+        <path d="M888 444 Q920 412 954 426 T988 412"></path>
       </g>
 
-      <!-- Direct message arcs across private network -->
-      <path d="M260 244 Q470 166 676 244" class="fill-none stroke-cobalt pen" stroke-width="3" marker-end="url(#p2p-arr-co)"></path>
-      <text x="470" y="182" text-anchor="middle" font-size="33" font-weight="600" class="fill-cobalt">new version</text>
+      <!-- Direct message arcs -->
+      <path d="M328 220 Q580 132 832 220" class="fill-none stroke-cobalt pen" stroke-width="3.2" marker-end="url(#p2p-arr-co)"></path>
+      <text x="580" y="156" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">new version</text>
 
-      <path d="M676 332 Q470 412 260 332" class="fill-none stroke-teal pen" stroke-width="3" marker-end="url(#p2p-arr-te)"></path>
-      <text x="470" y="424" text-anchor="middle" font-size="33" font-weight="600" class="fill-teal">too slow · bad result</text>
+      <path d="M832 312 Q580 400 328 312" class="fill-none stroke-teal pen" stroke-width="3.2" marker-end="url(#p2p-arr-te)"></path>
+      <text x="580" y="408" text-anchor="middle" font-size="34" font-weight="600" class="fill-teal">too slow · bad result</text>
 
       <!-- Animated message droplets -->
-      <circle r="8" class="fill-cobalt">
-        <animateMotion dur="4.5s" repeatCount="indefinite" path="M260 244 Q470 166 676 244"></animateMotion>
+      <circle r="8.5" class="fill-cobalt">
+        <animateMotion dur="4.5s" repeatCount="indefinite" path="M328 220 Q580 132 832 220"></animateMotion>
       </circle>
-      <circle r="8" class="fill-teal">
-        <animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite" path="M676 332 Q470 412 260 332"></animateMotion>
+      <circle r="8.5" class="fill-teal">
+        <animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite" path="M832 312 Q580 400 328 312"></animateMotion>
       </circle>
-
-      <text x="470" y="592" text-anchor="middle" font-size="34" class="fill-ink">direct over a private network · no waiting on Git</text>
     </svg>
   </figure>
-  <div class="text">
-    <p>“…messages going back and forth between experts in different regimes, already means that I can step back a little bit.”</p>
-  </div>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Draft</strong> new slide from Cail's brain dump; content from Cail's own Loom notes.</li>
       <li><strong>The pattern</strong> first seen with UNIONS: one session works on the software implementation, another runs it on the data and feeds back ("this breaks because it's a bad scientific result, or this thing is computationally too slow").</li>
       <li><strong>Plumbing</strong> each cluster runs its own agent daemon; the hubs reach each other over Tailscale and route messages directly, without waiting for Git synchronization.</li>
       <li><strong>Another example</strong> the CMB-lensing agent on Leonardo (Cineca) sent the MetaCal × SPT-3G data vector to the agent building the Barcelona talk as message files.</li>
       <li><strong>Limits</strong> a peer message can't approve anything on your behalf; a message to an idle session waits rather than waking it.</li>
-      <li><strong>Quote</strong> Cail, dictated note (Loom, commons/proposals/companions).</li>
     </ul>
   </aside>
 </section>
