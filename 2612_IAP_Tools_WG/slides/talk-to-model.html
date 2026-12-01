@@ -1,37 +1,96 @@
 <section data-layout="figure-text" data-split="60">
   <h2>Just talk to the model!</h2>
   <figure>
-    <svg viewBox="0 0 950 760" role="img" aria-label="A meeting with decisions A and B and open question C becomes a VTT transcript, then pull requests A and B and report C.">
+    <svg viewBox="0 0 960 720" role="img" aria-label="Spoken voice waves carry intent; a meeting with decisions A and B and open question C becomes meeting.vtt, which branches into pull requests A and B and report C.">
       <defs>
-        <marker id="meeting-arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7" class="fill-none stroke-muted" stroke-width="1.4"></path></marker>
+        <marker id="talk-arr-mu" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-te" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-co" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-ac" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-accent" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
       </defs>
+
+      <!-- Beat 1 (voice & intent wave, appears with fragment 1 or visible early) -->
+      <g class="fragment" data-fragment-index="1">
+        <ellipse cx="480" cy="70" rx="340" ry="48" class="fill-rose wash" opacity="0.32"></ellipse>
+        <path d="M160 72 Q200 32 240 72 T320 72 Q355 24 390 72 T470 72 Q510 18 550 72 T630 72 Q670 36 710 72 T790 72" class="fill-none stroke-accent pen" stroke-width="3.2" stroke-linecap="round"></path>
+        <path d="M190 74 Q230 96 270 74 T350 74 Q395 104 440 74 T520 74 Q565 100 610 74 T760 74" class="fill-none stroke-muted pencil" stroke-width="2" opacity="0.65"></path>
+        <text x="480" y="136" text-anchor="middle" font-size="32" class="fill-accent">voice carries context, doubts &amp; intent</text>
+      </g>
+
+      <!-- Beat 2: Meeting → meeting.vtt → PR A, PR B, Report C -->
       <g class="fragment" data-fragment-index="2">
-        <ellipse cx="220" cy="215" rx="150" ry="72" class="fill-sky wash" opacity="0.6"></ellipse>
-        <ellipse cx="220" cy="215" rx="145" ry="68" class="fill-none stroke-teal" stroke-width="3"></ellipse>
-        <g class="fill-panel stroke-teal" stroke-width="3">
-          <circle cx="95" cy="130" r="23"></circle><path d="M55 189 Q55 156 95 156 Q135 156 135 189"></path>
-          <circle cx="220" cy="95" r="23"></circle><path d="M180 154 Q180 121 220 121 Q260 121 260 154"></path>
-          <circle cx="345" cy="130" r="23"></circle><path d="M305 189 Q305 156 345 156 Q385 156 385 189"></path>
+        <!-- Meeting table in soft sage wash + hand-sketched collaborators -->
+        <ellipse cx="255" cy="285" rx="168" ry="86" class="fill-sage wash" opacity="0.45"></ellipse>
+        <ellipse cx="255" cy="296" rx="146" ry="56" class="fill-none stroke-teal pen" stroke-width="2.8"></ellipse>
+        <g class="fill-ground stroke-teal pen" stroke-width="2.8" stroke-linecap="round">
+          <circle cx="136" cy="218" r="22"></circle>
+          <path d="M98 272 Q98 242 136 242 Q174 242 174 272"></path>
+          <circle cx="255" cy="190" r="22"></circle>
+          <path d="M217 244 Q217 214 255 214 Q293 214 293 244"></path>
+          <circle cx="374" cy="218" r="22"></circle>
+          <path d="M336 272 Q336 242 374 242 Q412 242 412 272"></path>
         </g>
-        <g font-size="35"><text x="470" y="125" class="fill-teal">Decision A</text><text x="470" y="185" class="fill-cobalt">Decision B</text><text x="470" y="245" class="fill-accent">Open question C</text></g>
-        <path d="M160 208 H280 M188 229 H250" class="fill-none stroke-teal" stroke-width="3" opacity=".5"></path>
-        <path d="M430 282 V352" class="fill-none stroke-muted pencil" stroke-width="3" marker-end="url(#meeting-arr)"></path>
-        <path d="M270 365 H560 L600 405 V495 H270 Z M560 365 V405 H600" class="fill-panel stroke-rule" stroke-width="2"></path>
-        <text x="435" y="444" text-anchor="middle" font-size="34" font-family="monospace" class="fill-ink">meeting.vtt</text>
-        <g class="fill-none stroke-muted pencil" stroke-width="2.5"><path d="M435 500 V545 Q435 570 170 590 V630" marker-end="url(#meeting-arr)"></path><path d="M435 500 V630" marker-end="url(#meeting-arr)"></path><path d="M435 500 V545 Q435 570 710 590 V630" marker-end="url(#meeting-arr)"></path></g>
-        <g font-size="34" text-anchor="middle"><text x="170" y="680" class="fill-teal">Pull request A</text><text x="435" y="680" class="fill-cobalt">Pull request B</text><text x="710" y="680" class="fill-accent">Report C</text></g>
+        <!-- Subtle table notes lines -->
+        <path d="M196 290 H314 M220 308 H290" class="fill-none stroke-teal pencil" stroke-width="2.4" opacity="0.6"></path>
+
+        <!-- Extracted meeting items -->
+        <g>
+          <rect x="482" y="176" width="320" height="52" rx="12" class="fill-sage glaze" opacity="0.42"></rect>
+          <text x="504" y="213" font-size="34" font-weight="600" class="fill-teal">Decision A</text>
+
+          <rect x="482" y="242" width="320" height="52" rx="12" class="fill-sky glaze" opacity="0.42"></rect>
+          <text x="504" y="279" font-size="34" font-weight="600" class="fill-cobalt">Decision B</text>
+
+          <rect x="482" y="308" width="320" height="52" rx="12" class="fill-rose glaze" opacity="0.42"></rect>
+          <text x="504" y="345" font-size="34" font-weight="600" class="fill-accent">Open question C</text>
+        </g>
+
+        <!-- Arrow into transcript sheet -->
+        <path d="M472 362 V418" class="fill-none stroke-muted pencil" stroke-width="2.8" marker-end="url(#talk-arr-mu)"></path>
+
+        <!-- Sketched dog-eared meeting.vtt sheet -->
+        <path d="M300 430 H604 L644 470 V548 H300 Z" class="fill-butter glaze" opacity="0.52"></path>
+        <path d="M300 430 H604 L644 470 V548 H300 Z M604 430 V470 H644" class="fill-none stroke-ink pen" stroke-width="2.6" stroke-linejoin="round"></path>
+        <text x="466" y="502" text-anchor="middle" font-size="34" font-weight="600" class="mono fill-ink">meeting.vtt</text>
+
+        <!-- Organic branching splines to deliverables -->
+        <path d="M472 554 C472 598 180 582 180 628" class="fill-none stroke-teal pencil" stroke-width="2.8" marker-end="url(#talk-arr-te)"></path>
+        <path d="M472 554 V628" class="fill-none stroke-cobalt pencil" stroke-width="2.8" marker-end="url(#talk-arr-co)"></path>
+        <path d="M472 554 C472 598 764 582 764 628" class="fill-none stroke-accent pencil" stroke-width="2.8" marker-end="url(#talk-arr-ac)"></path>
+
+        <!-- Deliverable pills -->
+        <rect x="52" y="638" width="256" height="64" rx="14" class="fill-sage glaze" opacity="0.52"></rect>
+        <rect x="52" y="638" width="256" height="64" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="180" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-teal">Pull request A</text>
+
+        <rect x="344" y="638" width="256" height="64" rx="14" class="fill-sky glaze" opacity="0.52"></rect>
+        <rect x="344" y="638" width="256" height="64" rx="14" class="fill-none stroke-cobalt pen" stroke-width="2.4"></rect>
+        <text x="472" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">Pull request B</text>
+
+        <rect x="636" y="638" width="256" height="64" rx="14" class="fill-rose glaze" opacity="0.52"></rect>
+        <rect x="636" y="638" width="256" height="64" rx="14" class="fill-none stroke-accent pen" stroke-width="2.4"></rect>
+        <text x="764" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-accent">Report C</text>
       </g>
     </svg>
   </figure>
   <div class="text">
-    <p class="fragment" data-fragment-index="0">Convey intent rather than commands.</p>
-    <p class="fragment" data-fragment-index="1">Voice / transcription is faster and gives the model a richer picture of your intent.</p>
+    <p class="fragment" data-fragment-index="0">Convey <strong>intent</strong>, not commands.</p>
+    <p class="fragment" data-fragment-index="1">Voice is faster — and richer.</p>
     <p class="fragment" data-fragment-index="2">Meeting transcripts are a goldmine.</p>
   </div>
   <aside class="notes">
     <ul class="skim">
       <li><strong>Conversation as interface</strong> a practical way to communicate intent. Voice and transcription make it easier to share the context, uncertainty and motivations that get lost when you compress a request into a short command.</li>
       <li><strong>Meetings</strong> a transcript carries the decisions and the open questions; each can become a pull request or a report.</li>
+      <li><strong>Live demo idea</strong> show a Zoom recording feeding an agent live here.</li>
       <li><strong>Source</strong> ported from the Crete keynote (Sep 2026), content unchanged.</li>
     </ul>
   </aside>

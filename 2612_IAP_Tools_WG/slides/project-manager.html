@@ -1,13 +1,65 @@
-<section data-layout="points">
+<section data-layout="figure-text" data-split="50">
   <h2>Becoming a project manager</h2>
-  <ul>
-    <li>Agents are like brilliant but amnesiac interns</li>
-    <li>Agentic work pushes you towards doing many things at once</li>
-    <li>You can only keep so many chats in your head at once…</li>
-  </ul>
+  <figure>
+    <svg viewBox="0 0 860 660" role="img" aria-label="You sit at the center of an attention-limit ring, juggling five parallel agent chat threads at once, each a bright intern with a fading memory cloud.">
+      <!-- Outer dashed working-memory boundary -->
+      <circle cx="430" cy="330" r="248" class="fill-none stroke-accent pencil" stroke-width="2.4" stroke-dasharray="10 8" opacity="0.7"></circle>
+      <text x="430" y="636" text-anchor="middle" font-size="35" class="fill-accent">working-memory limit</text>
+
+      <!-- Spokes radiating from You to 5 concurrent chats -->
+      <g class="fill-none stroke-muted pencil" stroke-width="2.4">
+        <path d="M362 276 Q280 218 228 176"></path>
+        <path d="M498 276 Q580 218 632 176"></path>
+        <path d="M518 342 Q615 352 668 358"></path>
+        <path d="M474 412 Q524 472 560 510"></path>
+        <path d="M368 400 Q276 446 218 470"></path>
+      </g>
+
+      <!-- Center: You -->
+      <circle cx="430" cy="330" r="96" class="fill-rose wash" opacity="0.62"></circle>
+      <circle cx="430" cy="330" r="82" class="fill-none stroke-accent pen" stroke-width="3.2"></circle>
+      <text x="430" y="343" text-anchor="middle" font-size="40" font-weight="600" class="fill-accent">You</text>
+
+      <!-- 5 parallel chat bubbles (pastel washes + pen outlines + faint '?' amnesia hint) -->
+      <g>
+        <!-- Top-left: mocks -->
+        <ellipse cx="176" cy="136" rx="112" ry="54" class="fill-sky wash" opacity="0.56"></ellipse>
+        <rect x="78" y="92" width="196" height="82" rx="22" class="fill-none stroke-cobalt pen" stroke-width="2.6"></rect>
+        <text x="176" y="145" text-anchor="middle" font-size="35" font-weight="600" class="fill-cobalt">mocks</text>
+
+        <!-- Top-right: PR #42 -->
+        <ellipse cx="684" cy="136" rx="112" ry="54" class="fill-sage wash" opacity="0.56"></ellipse>
+        <rect x="586" y="92" width="196" height="82" rx="22" class="fill-none stroke-teal pen" stroke-width="2.6"></rect>
+        <text x="684" y="145" text-anchor="middle" font-size="35" font-weight="600" class="fill-teal">PR #42</text>
+
+        <!-- Right: plots -->
+        <ellipse cx="732" cy="362" rx="102" ry="54" class="fill-butter wash" opacity="0.62"></ellipse>
+        <rect x="644" y="318" width="176" height="82" rx="22" class="fill-none stroke-ink pen" stroke-width="2.6"></rect>
+        <text x="732" y="371" text-anchor="middle" font-size="35" font-weight="600" class="fill-ink">plots</text>
+
+        <!-- Bottom-right: chains -->
+        <ellipse cx="606" cy="540" rx="112" ry="50" class="fill-lilac wash" opacity="0.58"></ellipse>
+        <rect x="508" y="498" width="196" height="80" rx="22" class="fill-none stroke-cobalt pen" stroke-width="2.6"></rect>
+        <text x="606" y="550" text-anchor="middle" font-size="35" font-weight="600" class="fill-cobalt">chains</text>
+
+        <!-- Bottom-left: blind -->
+        <ellipse cx="164" cy="482" rx="112" ry="54" class="fill-butter wash" opacity="0.54"></ellipse>
+        <rect x="66" y="438" width="196" height="82" rx="22" class="fill-none stroke-ink pen" stroke-width="2.6"></rect>
+        <text x="164" y="491" text-anchor="middle" font-size="35" font-weight="600" class="fill-ink">blinding</text>
+      </g>
+    </svg>
+  </figure>
+  <div class="text">
+    <ul>
+      <li>Brilliant, <strong>amnesiac</strong> interns</li>
+      <li>Pushes you into many threads at once</li>
+      <li>Only so many chats fit in your head…</li>
+    </ul>
+  </div>
   <aside class="notes">
     <ul class="skim">
       <li><strong>Source</strong> ported from the Crete keynote (Sep 2026). The Symphony video that sat beside the list is dropped (Cail, 1 Dec).</li>
+      <li><strong>Why it matters</strong> agents remove execution bottlenecks, which immediately exposes human attention and context-switching as the new bottleneck. Wikis, reports, and persistent roles are how you scale past your own working memory.</li>
     </ul>
   </aside>
 </section>

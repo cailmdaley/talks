@@ -1,46 +1,69 @@
 <section data-layout="figure">
   <h2>Teams let a main session coordinate larger amounts of work</h2>
   <figure>
-    <svg viewBox="0 0 1600 680" role="img" aria-label="You talk to a lead agent, which keeps exchanging messages with Search, Build and Review agents while they work.">
-      <path d="M245 300 H525" class="fill-none stroke-muted pencil" stroke-width="3"></path>
-      <path d="M705 300 Q900 300 1070 135" class="fill-none stroke-muted pencil" stroke-width="3"></path>
-      <path d="M705 300 H1250" class="fill-none stroke-muted pencil" stroke-width="3"></path>
-      <path d="M705 300 Q900 300 1030 495" class="fill-none stroke-muted pencil" stroke-width="3"></path>
+    <svg viewBox="0 0 1600 680" role="img" aria-label="You talk to a lead agent, which exchanges live messages with specialist Search, Build, and Review agents sharing a workspace and goals.">
+      <!-- Shared team aura -->
+      <rect x="980" y="22" width="560" height="546" rx="48" class="fill-butter wash" opacity="0.22"></rect>
+      <rect x="980" y="22" width="560" height="546" rx="48" class="fill-none stroke-rule pencil" stroke-width="2.2" stroke-dasharray="10 8"></rect>
+      <text x="1498" y="72" text-anchor="end" font-size="32" class="fill-muted">shared workspace</text>
 
-      <circle cx="165" cy="300" r="80" class="fill-rose wash" opacity="0.55"></circle>
-      <circle cx="165" cy="300" r="80" class="fill-none stroke-accent" stroke-width="3.5"></circle>
-      <text x="165" y="313" text-anchor="middle" font-size="38" class="fill-accent">You</text>
+      <!-- Communication paths -->
+      <path d="M262 290 H520" class="fill-none stroke-muted pencil" stroke-width="2.8"></path>
+      <path d="M718 272 Q910 250 1072 140" class="fill-none stroke-muted pencil" stroke-width="2.8"></path>
+      <path d="M722 290 H1245" class="fill-none stroke-muted pencil" stroke-width="2.8"></path>
+      <path d="M718 308 Q910 330 1068 468" class="fill-none stroke-muted pencil" stroke-width="2.8"></path>
+      <!-- Subtle peer coordination arc between Build & Review -->
+      <path d="M1325 384 Q1290 462 1218 478" class="fill-none stroke-muted pencil" stroke-width="2.2" stroke-dasharray="6 6"></path>
 
-      <circle cx="620" cy="300" r="90" class="fill-sky wash" opacity="0.55"></circle>
-      <circle cx="620" cy="300" r="90" class="fill-none stroke-teal" stroke-width="3.5"></circle>
-      <text x="620" y="313" text-anchor="middle" font-size="38" class="fill-teal">Lead</text>
+      <!-- You -->
+      <circle cx="170" cy="290" r="94" class="fill-rose wash" opacity="0.58"></circle>
+      <circle cx="170" cy="290" r="82" class="fill-none stroke-accent pen" stroke-width="3"></circle>
+      <text x="170" y="303" text-anchor="middle" font-size="40" font-weight="600" class="fill-accent">You</text>
 
-      <circle cx="1150" cy="130" r="80" class="fill-sky wash" opacity="0.4"></circle>
-      <circle cx="1150" cy="130" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
-      <text x="1150" y="143" text-anchor="middle" font-size="36" class="fill-cobalt">Search</text>
+      <!-- Lead -->
+      <circle cx="620" cy="290" r="114" class="fill-sage wash" opacity="0.6"></circle>
+      <circle cx="620" cy="290" r="98" class="fill-none stroke-teal pen" stroke-width="3.2"></circle>
+      <text x="620" y="284" text-anchor="middle" font-size="40" font-weight="600" class="fill-teal">Lead</text>
+      <text x="620" y="326" text-anchor="middle" font-size="32" class="fill-ink">steers live</text>
 
-      <circle cx="1330" cy="300" r="80" class="fill-sky wash" opacity="0.4"></circle>
-      <circle cx="1330" cy="300" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
-      <text x="1330" y="313" text-anchor="middle" font-size="36" class="fill-cobalt">Build</text>
+      <!-- Search specialist -->
+      <circle cx="1152" cy="134" r="92" class="fill-butter wash" opacity="0.62"></circle>
+      <circle cx="1152" cy="134" r="82" class="fill-none stroke-ink pen" stroke-width="2.8"></circle>
+      <g class="pen fill-none stroke-ink" stroke-width="2.4" stroke-linecap="round">
+        <circle cx="1146" cy="94" r="12"></circle>
+        <path d="M1155 103 L1166 114"></path>
+      </g>
+      <text x="1152" y="160" text-anchor="middle" font-size="36" font-weight="600" class="fill-ink">Search</text>
 
-      <circle cx="1100" cy="500" r="80" class="fill-sky wash" opacity="0.4"></circle>
-      <circle cx="1100" cy="500" r="80" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
-      <text x="1100" y="513" text-anchor="middle" font-size="36" class="fill-cobalt">Review</text>
+      <!-- Build specialist -->
+      <circle cx="1352" cy="290" r="94" class="fill-sky wash" opacity="0.58"></circle>
+      <circle cx="1352" cy="290" r="84" class="fill-none stroke-cobalt pen" stroke-width="3"></circle>
+      <g class="pen fill-none stroke-cobalt" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1334 244 L1320 256 L1334 268 M1370 244 L1384 256 L1370 268"></path>
+      </g>
+      <text x="1352" y="318" text-anchor="middle" font-size="36" font-weight="600" class="fill-cobalt">Build</text>
 
-      <circle r="10" class="fill-teal">
-        <animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M705 300 Q900 300 1070 135" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      <!-- Review specialist -->
+      <circle cx="1142" cy="472" r="92" class="fill-lilac wash" opacity="0.6"></circle>
+      <circle cx="1142" cy="472" r="82" class="fill-none stroke-accent pen" stroke-width="2.8"></circle>
+      <path d="M1126 436 L1139 449 L1162 424" class="pen fill-none stroke-accent" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+      <text x="1142" y="498" text-anchor="middle" font-size="36" font-weight="600" class="fill-accent">Review</text>
+
+      <!-- Animated live message droplets -->
+      <circle r="9" class="fill-teal">
+        <animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M718 272 Q910 250 1072 140" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
       </circle>
-      <circle r="10" class="fill-teal">
-        <animateMotion dur="6s" begin="-2s" repeatCount="indefinite" path="M705 300 H1250" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      <circle r="9" class="fill-cobalt">
+        <animateMotion dur="6s" begin="-2s" repeatCount="indefinite" path="M722 290 H1245" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
       </circle>
-      <circle r="10" class="fill-teal">
-        <animateMotion dur="6s" begin="-4s" repeatCount="indefinite" path="M705 300 Q900 300 1030 495" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      <circle r="9" class="fill-accent">
+        <animateMotion dur="6s" begin="-4s" repeatCount="indefinite" path="M718 308 Q910 330 1068 468" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
       </circle>
-      <circle r="10" class="fill-accent">
-        <animateMotion dur="6s" begin="-1s" repeatCount="indefinite" path="M245 300 H525" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
+      <circle r="9" class="fill-accent">
+        <animateMotion dur="6s" begin="-1s" repeatCount="indefinite" path="M262 290 H520" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear"></animateMotion>
       </circle>
 
-      <text x="800" y="635" text-anchor="middle" font-size="40" class="fill-ink">Models now trained in multi-agent environments…</text>
+      <text x="800" y="634" text-anchor="middle" font-size="38" class="fill-ink">Models now trained in multi-agent environments — interrupt, redirect, integrate</text>
     </svg>
   </figure>
   <aside class="notes">

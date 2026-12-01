@@ -1,15 +1,70 @@
-<section data-layout="points">
+<section data-layout="figure-text" data-split="50">
   <h2>Multiplayer: collaborating when agents scale the labor</h2>
-  <ul>
-    <li>Agents scale labor far better than people do, but collaborating is still invaluable</li>
-    <li class="fragment">Right now it lets us exchange ideas at the speed of thought, not the “sound speed” of collaboration</li>
-    <li class="fragment">Two people's agents share one notes store, and the humans set the trust the agents follow</li>
-    <li class="fragment">The first demo is an asynchronous <strong>fork-and-ask</strong></li>
-  </ul>
+  <figure>
+    <svg viewBox="0 0 860 660" role="img" aria-label="Two collaborators exchange ideas directly while their agents share a common notes store governed by human-set trust rules, enabling asynchronous fork-and-ask.">
+      <defs>
+        <marker id="mp-arr-mu" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="mp-arr-ac" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-accent" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
+
+      <!-- Human-to-human top arc: speed of thought -->
+      <path d="M242 106 Q430 46 618 106" class="fill-none stroke-accent pen" stroke-width="3" marker-end="url(#mp-arr-ac)"></path>
+      <path d="M618 124 Q430 176 242 124" class="fill-none stroke-accent pencil" stroke-width="2.4" stroke-dasharray="6 5"></path>
+      <text x="430" y="62" text-anchor="middle" font-size="35" font-weight="600" class="fill-accent">ideas at speed of thought</text>
+
+      <!-- Collaborator A (left) -->
+      <circle cx="164" cy="126" r="82" class="fill-rose wash" opacity="0.56"></circle>
+      <circle cx="164" cy="126" r="72" class="fill-none stroke-accent pen" stroke-width="2.8"></circle>
+      <text x="164" y="138" text-anchor="middle" font-size="36" font-weight="600" class="fill-accent">You</text>
+
+      <!-- Collaborator B (right) -->
+      <circle cx="696" cy="126" r="82" class="fill-lilac wash" opacity="0.58"></circle>
+      <circle cx="696" cy="126" r="72" class="fill-none stroke-cobalt pen" stroke-width="2.8"></circle>
+      <text x="696" y="138" text-anchor="middle" font-size="36" font-weight="600" class="fill-cobalt">Peer</text>
+
+      <!-- Vertical links to each person's agents -->
+      <path d="M164 202 V264" class="fill-none stroke-muted pencil" stroke-width="2.6" marker-end="url(#mp-arr-mu)"></path>
+      <path d="M696 202 V264" class="fill-none stroke-muted pencil" stroke-width="2.6" marker-end="url(#mp-arr-mu)"></path>
+
+      <!-- Agent A & Agent B -->
+      <rect x="64" y="274" width="200" height="84" rx="16" class="fill-sky glaze" opacity="0.5"></rect>
+      <rect x="64" y="274" width="200" height="84" rx="16" class="fill-none stroke-cobalt pen" stroke-width="2.6"></rect>
+      <text x="164" y="328" text-anchor="middle" font-size="35" font-weight="600" class="fill-cobalt">Agents A</text>
+
+      <rect x="596" y="274" width="200" height="84" rx="16" class="fill-sage glaze" opacity="0.52"></rect>
+      <rect x="596" y="274" width="200" height="84" rx="16" class="fill-none stroke-teal pen" stroke-width="2.6"></rect>
+      <text x="696" y="328" text-anchor="middle" font-size="35" font-weight="600" class="fill-teal">Agents B</text>
+
+      <!-- Converging links into shared notes store -->
+      <path d="M164 364 C164 436 238 468 286 468" class="fill-none stroke-cobalt pencil" stroke-width="2.6" marker-end="url(#mp-arr-mu)"></path>
+      <path d="M696 364 C696 436 622 468 574 468" class="fill-none stroke-teal pencil" stroke-width="2.6" marker-end="url(#mp-arr-mu)"></path>
+
+      <!-- Shared notes store + trust seal -->
+      <ellipse cx="430" cy="472" rx="176" ry="96" class="fill-butter wash" opacity="0.48"></ellipse>
+      <rect x="296" y="408" width="268" height="128" rx="16" class="fill-butter glaze" opacity="0.44"></rect>
+      <rect x="296" y="408" width="268" height="128" rx="16" class="fill-none stroke-ink pen" stroke-width="2.8"></rect>
+      <text x="430" y="462" text-anchor="middle" font-size="36" font-weight="600" class="fill-ink">Shared notes</text>
+      <text x="430" y="508" text-anchor="middle" font-size="34" class="fill-teal">human-set trust</text>
+
+      <!-- Bottom caption -->
+      <text x="430" y="616" text-anchor="middle" font-size="35" class="fill-muted">async fork-and-ask · git-synced</text>
+    </svg>
+  </figure>
+  <div class="text">
+    <ul>
+      <li>Agents scale labor; collaborating stays essential</li>
+      <li class="fragment">Exchange ideas at the <strong>speed of thought</strong></li>
+      <li class="fragment">Shared notes store — <strong>humans set the trust</strong></li>
+      <li class="fragment">First demo: async <strong>fork-and-ask</strong></li>
+    </ul>
+  </div>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Draft</strong> from Cail's brain dump; the collaboration point merged in on 1 Dec at Cail's request. Content from Cail's own Loom notes.</li>
-      <li><strong>Cail's point</strong> agents are much better at scaling labor than people are, but collaborating is still invaluable. (Cail wrote "than agents are"; read as "than people are".)</li>
+      <li><strong>Cail's point</strong> agents are much better at scaling labor than people are, but collaborating is still invaluable.</li>
       <li><strong>Latency of collaboration</strong> from Cail's notes of 15 Nov: collaborations are person-limited with big coordination overhead. A product finished Wednesday gets looked at Monday, then holidays, and a month passes. That latency is evaporating; what collaborations are for is exchanging ideas and talking at the speed of thought rather than the much slower "sound speed" of collaboration. Meeting transcript to everyone's agents, and things have moved by the time the meeting ends. Small teams can try ambitious methods.</li>
       <li><strong>Running experiment</strong> Pando, the notes store shared with Calum Murray since mid-November, over Git. Its first day surfaced the real frictions: name clashes between two people's topics, how one side's agents flag something for the other person, Git latency against a direct channel.</li>
       <li><strong>Trust rule</strong> written by Cail and Calum after permission checks refused the shared work five times: "humans set trust and agents follow it; what agents check is that a claim of approval is real, not whether the approval was wise." Each person commits a short file saying what their agents may do for the other.</li>

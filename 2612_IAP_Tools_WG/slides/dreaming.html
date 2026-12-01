@@ -1,46 +1,120 @@
-<section data-layout="figure-text" data-split="60">
-  <h2>Agents “dream” between sessions to consolidate their notes</h2>
+<section data-layout="figure">
+  <h2>Let agents dream between sessions</h2>
   <figure>
-    <svg viewBox="0 0 900 640" role="img" aria-label="A day's session logs flow overnight into a reflection step, which corrects notes and writes new rules and wiki pages for the next morning.">
+    <svg viewBox="0 0 1600 660" role="img" aria-label="A day's sessions flow into an overnight dreaming phase drawn as a sleeping head replaying memories, producing fixed notes, new rules, wiki pages, and a digest for the next morning.">
       <defs>
-        <marker id="dream-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" class="fill-none stroke-muted" stroke-width="1.6"></path></marker>
+        <marker id="drm-arr-mu" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="drm-arr-te" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
       </defs>
-      <text x="130" y="70" text-anchor="middle" font-size="36" class="fill-accent">Day</text>
-      <g class="fill-panel stroke-rule" stroke-width="2">
-        <rect x="40" y="110" width="180" height="70" rx="6"></rect>
-        <rect x="40" y="200" width="180" height="70" rx="6"></rect>
-        <rect x="40" y="290" width="180" height="70" rx="6"></rect>
-        <rect x="40" y="380" width="180" height="70" rx="6"></rect>
-      </g>
-      <g font-size="30" text-anchor="middle" class="fill-ink">
-        <text x="130" y="155">session</text><text x="130" y="245">session</text><text x="130" y="335">session</text><text x="130" y="425">session</text>
-      </g>
-      <path d="M235 280 H345" class="fill-none stroke-muted pencil" stroke-width="3" marker-end="url(#dream-arr)"></path>
 
-      <circle cx="450" cy="280" r="105" class="fill-sky wash" opacity="0.7"></circle>
-      <circle cx="450" cy="280" r="100" class="fill-none stroke-cobalt" stroke-width="3.5"></circle>
-      <text x="450" y="70" text-anchor="middle" font-size="36" class="fill-cobalt">Night</text>
-      <text x="450" y="270" text-anchor="middle" font-size="36" class="fill-cobalt">reflect</text>
-      <text x="450" y="310" text-anchor="middle" font-size="30" class="fill-cobalt">on the logs</text>
+      <!-- DAY: left column, warm daylight wash + 4 sketched session slips -->
+      <ellipse cx="220" cy="316" rx="175" ry="225" class="fill-butter wash" opacity="0.34"></ellipse>
+      <text x="115" y="64" text-anchor="start" font-size="38" font-weight="600" class="fill-accent">Day</text>
 
-      <path d="M555 280 H660" class="fill-none stroke-muted pencil" stroke-width="3" marker-end="url(#dream-arr)"></path>
-      <text x="775" y="70" text-anchor="middle" font-size="36" class="fill-teal">Morning</text>
-      <g font-size="32" class="fill-teal">
-        <text x="675" y="200">fixed notes</text>
-        <text x="675" y="260">new rules</text>
-        <text x="675" y="320">wiki pages</text>
-        <text x="675" y="380">a digest</text>
+      <g>
+        <rect x="115" y="106" width="220" height="78" rx="14" class="fill-butter glaze" opacity="0.48"></rect>
+        <rect x="115" y="106" width="220" height="78" rx="14" class="fill-none stroke-ink pen" stroke-width="2.4"></rect>
+        <text x="225" y="156" text-anchor="middle" font-size="34" class="fill-ink">chats</text>
+
+        <rect x="122" y="206" width="220" height="78" rx="14" class="fill-butter glaze" opacity="0.48"></rect>
+        <rect x="122" y="206" width="220" height="78" rx="14" class="fill-none stroke-ink pen" stroke-width="2.4"></rect>
+        <text x="232" y="256" text-anchor="middle" font-size="34" class="fill-ink">runs</text>
+
+        <rect x="112" y="306" width="220" height="78" rx="14" class="fill-rose glaze" opacity="0.38"></rect>
+        <rect x="112" y="306" width="220" height="78" rx="14" class="fill-none stroke-accent pen" stroke-width="2.4"></rect>
+        <text x="222" y="356" text-anchor="middle" font-size="34" class="fill-accent">mistakes</text>
+
+        <rect x="120" y="406" width="220" height="78" rx="14" class="fill-butter glaze" opacity="0.48"></rect>
+        <rect x="120" y="406" width="220" height="78" rx="14" class="fill-none stroke-ink pen" stroke-width="2.4"></rect>
+        <text x="230" y="456" text-anchor="middle" font-size="34" class="fill-ink">board</text>
       </g>
-      <text x="450" y="560" text-anchor="middle" font-size="34" class="fill-ink">like replaying experience during sleep</text>
+
+      <!-- Flowing pencil threads Day → Night -->
+      <g class="fill-none stroke-muted pencil" stroke-width="2.6">
+        <path d="M342 145 C445 145 480 264 590 284"></path>
+        <path d="M348 245 C450 245 495 292 590 302"></path>
+        <path d="M338 345 C450 345 495 318 590 318"></path>
+        <path d="M346 445 C445 445 480 348 590 336"></path>
+      </g>
+
+      <!-- NIGHT: centerpiece — expressive sleeping head & dreaming brain in twilight washes -->
+      <text x="795" y="64" text-anchor="middle" font-size="38" font-weight="600" class="fill-cobalt">Night</text>
+
+      <!-- Layered watercolour dream aura -->
+      <ellipse cx="795" cy="296" rx="220" ry="188" class="fill-lilac wash" opacity="0.38"></ellipse>
+      <ellipse cx="810" cy="272" rx="168" ry="145" class="fill-sky wash" opacity="0.44"></ellipse>
+      <ellipse cx="770" cy="240" rx="110" ry="82" class="fill-rose wash" opacity="0.24"></ellipse>
+
+      <!-- Crescent moon & quiet stars above the dreaming mind -->
+      <path d="M926 122 A24 24 0 1 0 948 156 A19 19 0 1 1 926 122 Z" class="fill-cobalt pen" opacity="0.82"></path>
+      <circle cx="640" cy="144" r="3.5" class="fill-cobalt" opacity="0.7"></circle>
+      <circle cx="672" cy="122" r="2.5" class="fill-cobalt" opacity="0.55"></circle>
+      <circle cx="965" cy="186" r="3" class="fill-cobalt" opacity="0.6"></circle>
+
+      <!-- Sleeping profile silhouette in hand-drawn pen (facing left, resting peacefully) -->
+      <g class="fill-none pen" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Crown, forehead, nose, lips, chin, neck, back of head -->
+        <path d="M876 446 C878 416 894 394 904 358 C924 282 884 176 792 168 C714 162 666 210 662 274 C660 294 646 314 636 326 C632 331 638 338 652 340 C648 352 648 360 658 364 C652 372 658 380 668 382 C664 396 672 414 694 416 C716 418 730 414 740 426 L744 452" class="stroke-cobalt" stroke-width="3.6"></path>
+        <!-- Closed peaceful sleeping eye -->
+        <path d="M684 300 Q702 313 720 298" class="stroke-cobalt" stroke-width="3"></path>
+        <!-- Soft resting cheek/pillow contour -->
+        <path d="M635 452 Q780 468 935 450" class="stroke-muted pencil" stroke-width="2.2" opacity="0.7"></path>
+      </g>
+
+      <!-- Dreaming brain / memory-replay ribbon coils inside the cranium -->
+      <g class="fill-none" stroke-linecap="round">
+        <path d="M718 256 C714 218 758 194 798 202 C840 210 868 242 862 280 C856 314 824 334 786 330 C756 326 742 302 752 276 C762 252 794 244 816 258 C834 270 830 296 808 302" class="stroke-teal pen" stroke-width="3.2"></path>
+        <path d="M736 226 C754 242 778 222 802 228 C828 234 846 258 836 286" class="stroke-accent pencil" stroke-width="2.4" opacity="0.85"></path>
+        <path d="M740 288 C758 312 796 318 824 300" class="stroke-cobalt pencil" stroke-width="2.2" opacity="0.75"></path>
+        <!-- Rising dream wisps drifting out of the mind -->
+        <path d="M776 164 C768 134 794 118 814 134" class="stroke-cobalt pencil" stroke-width="2.2" opacity="0.65"></path>
+        <path d="M826 166 C836 136 864 128 876 146" class="stroke-teal pencil" stroke-width="2.2" opacity="0.65"></path>
+      </g>
+
+      <text x="795" y="502" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">reflect &amp; replay logs</text>
+
+      <!-- Branching pencil threads Night → Morning -->
+      <g class="fill-none stroke-teal pencil" stroke-width="2.6">
+        <path d="M982 264 C1070 246 1110 146 1196 146" marker-end="url(#drm-arr-te)"></path>
+        <path d="M990 286 C1080 278 1118 246 1196 246" marker-end="url(#drm-arr-te)"></path>
+        <path d="M990 310 C1080 318 1118 346 1196 346" marker-end="url(#drm-arr-te)"></path>
+        <path d="M982 332 C1070 352 1110 446 1196 446" marker-end="url(#drm-arr-te)"></path>
+      </g>
+
+      <!-- MORNING: right column, left-aligned header cleanly aligned with left-aligned cards below -->
+      <ellipse cx="1360" cy="316" rx="195" ry="225" class="fill-sage wash" opacity="0.28"></ellipse>
+      <text x="1210" y="64" text-anchor="start" font-size="38" font-weight="600" class="fill-teal">Morning</text>
+
+      <g>
+        <rect x="1210" y="106" width="286" height="78" rx="14" class="fill-sage glaze" opacity="0.48"></rect>
+        <rect x="1210" y="106" width="286" height="78" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="1238" y="156" text-anchor="start" font-size="34" font-weight="600" class="fill-teal">fixed notes</text>
+
+        <rect x="1210" y="206" width="286" height="78" rx="14" class="fill-sage glaze" opacity="0.48"></rect>
+        <rect x="1210" y="206" width="286" height="78" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="1238" y="256" text-anchor="start" font-size="34" font-weight="600" class="fill-teal">new rules</text>
+
+        <rect x="1210" y="306" width="286" height="78" rx="14" class="fill-sage glaze" opacity="0.48"></rect>
+        <rect x="1210" y="306" width="286" height="78" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="1238" y="356" text-anchor="start" font-size="34" font-weight="600" class="fill-teal">wiki pages</text>
+
+        <rect x="1210" y="406" width="286" height="78" rx="14" class="fill-sage glaze" opacity="0.48"></rect>
+        <rect x="1210" y="406" width="286" height="78" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="1238" y="456" text-anchor="start" font-size="34" font-weight="600" class="fill-teal">nightly digest</text>
+      </g>
+
+      <!-- Gentle nightly cycle return arc -->
+      <path d="M1352 496 C1352 592 230 592 230 496" class="fill-none stroke-muted pencil" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#drm-arr-mu)"></path>
+      <text x="795" y="618" text-anchor="middle" font-size="34" class="fill-muted">like replaying experience during sleep — ours runs nightly at 04:30</text>
     </svg>
+    <span class="source"><a href="https://anthropic.com/engineering/components-of-agent-memory">anthropic.com/engineering/components-of-agent-memory</a></span>
   </figure>
-  <div class="text">
-    <p>Offline, the agent reflects on its logs “to fix mistakes or produce new notes and representations.”</p>
-    <p class="fragment">Ours runs nightly: it reads the day's turns and the agents' board, and leaves a digest and new rules.</p>
-  </div>
   <aside class="notes">
     <ul class="skim">
-      <li><strong>Draft</strong> new slide from Cail's brain dump.</li>
       <li><strong>Anthropic's account</strong> "The components of agent memory", Lance Martin, Anthropic Engineering, 6 Nov 2026: while idle between sessions the agent reflects on its logs "to fix mistakes or produce new notes and representations. This process is often called dreaming." It checks notes against transcripts, builds linked wiki pages, promotes key notes to the always-loaded layer, finds repeated mistakes across sessions. Compared to the hippocampus replaying experience during sleep.</li>
       <li><strong>Their numbers</strong> on ~350k files the wiki alone went from 13% (2 dreamed sessions) to 48% (128); wiki plus search 61% vs 53% for search alone. Read from the page by a research agent today; Cail to confirm before quoting aloud.</li>
       <li><strong>Product</strong> dreaming is also a research-preview feature of Claude Managed Agents (May 2026), with the option to review changes before they land.</li>

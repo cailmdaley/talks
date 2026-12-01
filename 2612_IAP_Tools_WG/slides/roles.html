@@ -1,11 +1,69 @@
-<section data-layout="points">
+<section data-layout="figure-text" data-split="50">
   <h2>Persistent roles: a superfan for each responsibility</h2>
-  <ul>
-    <li>At Anthropic, a “superfan” is a Claude “obsessively focused on the health of a single component” that reads its telemetry and logs</li>
-    <li class="fragment">In science, a standing agent would carry continuous responsibility for one part of an analysis</li>
-    <li class="fragment">Each agent keeps one identity “not tied to a model” that persists through upgrades</li>
-    <li class="fragment">The real cost of a mistake is <strong>time to notice</strong>, not time to fix</li>
-  </ul>
+  <figure>
+    <svg viewBox="0 0 860 660" role="img" aria-label="A persistent role charter stays steady across model upgrades v1, v2, and v3 beneath it, continuously watching live logs and telemetry to cut time to notice.">
+      <defs>
+        <marker id="rol-arr-co" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="rol-arr-mu" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
+
+      <!-- TOP: Persistent role office watching telemetry -->
+      <ellipse cx="430" cy="148" rx="340" ry="118" class="fill-lilac wash" opacity="0.34"></ellipse>
+      <rect x="110" y="54" width="640" height="184" rx="22" class="fill-lilac glaze" opacity="0.32"></rect>
+      <rect x="110" y="54" width="640" height="184" rx="22" class="fill-none stroke-cobalt pen" stroke-width="3"></rect>
+
+      <text x="430" y="114" text-anchor="middle" font-size="38" font-weight="600" class="fill-cobalt">Standing role &amp; identity</text>
+      <text x="430" y="160" text-anchor="middle" font-size="34" class="fill-ink">charter · craft · continuous watch</text>
+      <text x="430" y="206" text-anchor="middle" font-size="34" class="fill-teal">“superfan” of one component</text>
+
+      <!-- Live telemetry strip watched by the role -->
+      <rect x="110" y="286" width="640" height="118" rx="16" class="fill-sage wash" opacity="0.34"></rect>
+      <rect x="110" y="286" width="640" height="118" rx="16" class="fill-none stroke-teal pencil" stroke-width="2.2"></rect>
+      <!-- Hand-drawn telemetry pulse with one anomaly spike -->
+      <path d="M142 356 L220 354 L268 358 L322 346 L362 356 L422 352 L456 306 L488 368 L536 354 L624 356 L718 352" class="fill-none stroke-teal pen" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <!-- Anomaly caught circle -->
+      <circle cx="456" cy="306" r="22" class="fill-none stroke-accent pen" stroke-width="2.8" stroke-dasharray="6 4"></circle>
+      <text x="588" y="330" text-anchor="middle" font-size="34" font-weight="600" class="fill-accent">noticed fast!</text>
+
+      <!-- Vertical sightline from role to telemetry -->
+      <path d="M456 240 V282" class="fill-none stroke-accent pencil" stroke-width="2.6" stroke-dasharray="5 4"></path>
+
+      <!-- BOTTOM: Model upgrades rolling past underneath the persistent identity -->
+      <text x="430" y="468" text-anchor="middle" font-size="34" class="fill-muted">models swap underneath</text>
+
+      <rect x="78" y="494" width="172" height="74" rx="14" class="fill-sky glaze" opacity="0.34"></rect>
+      <rect x="78" y="494" width="172" height="74" rx="14" class="fill-none stroke-muted pencil" stroke-width="2.2"></rect>
+      <text x="164" y="544" text-anchor="middle" font-size="34" class="fill-muted">model v1</text>
+
+      <path d="M258 531 H334" class="fill-none stroke-muted pencil" stroke-width="2.6" marker-end="url(#rol-arr-mu)"></path>
+
+      <rect x="344" y="494" width="172" height="74" rx="14" class="fill-sky glaze" opacity="0.5"></rect>
+      <rect x="344" y="494" width="172" height="74" rx="14" class="fill-none stroke-cobalt pen" stroke-width="2.4"></rect>
+      <text x="430" y="544" text-anchor="middle" font-size="34" class="fill-cobalt">model v2</text>
+
+      <path d="M524 531 H600" class="fill-none stroke-cobalt pencil" stroke-width="2.6" marker-end="url(#rol-arr-co)"></path>
+
+      <rect x="610" y="494" width="172" height="74" rx="14" class="fill-sky glaze" opacity="0.66"></rect>
+      <rect x="610" y="494" width="172" height="74" rx="14" class="fill-none stroke-cobalt pen" stroke-width="2.8"></rect>
+      <text x="696" y="544" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">model v3</text>
+
+      <!-- Persistence bar beneath -->
+      <path d="M164 602 H696" class="fill-none stroke-cobalt pencil" stroke-width="3" marker-end="url(#rol-arr-co)"></path>
+      <text x="430" y="642" text-anchor="middle" font-size="34" class="fill-ink">identity persists across upgrades</text>
+    </svg>
+  </figure>
+  <div class="text">
+    <ul>
+      <li>Anthropic <strong>“superfan”</strong>: one agent watching one component’s logs</li>
+      <li class="fragment">Science: standing ownership of one analysis piece</li>
+      <li class="fragment">Identity “not tied to a model” — survives upgrades</li>
+      <li class="fragment">Real cost: <strong>time to notice</strong>, not time to fix</li>
+    </ul>
+  </div>
   <aside class="notes">
     <ul class="skim">
       <li><strong>Draft</strong> new slide from Cail's brain dump.</li>

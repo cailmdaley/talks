@@ -1,63 +1,94 @@
 <section data-layout="figure-text" data-split="50">
   <h2>Agentic unit tests: where can agents be trusted?</h2>
   <figure>
-    <svg viewBox="0 0 900 660" role="img" aria-label="Schematic: a grid of analysis settings. Agents get the right answer in a region near the simple corner, shaded as the trusted region, and fail further out.">
-      <path d="M130 560 Q 120 200 150 190 Q 520 170 640 300 Q 700 420 640 520 Q 600 570 130 560 Z" class="fill-sky wash" opacity="0.6"></path>
-      <path d="M120 570 V60 M120 570 H880" class="fill-none stroke-muted" stroke-width="3"></path>
-        <circle cx="170" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="170" cy="420" r="13" class="fill-teal"></circle>
-        <circle cx="170" cy="340" r="13" class="fill-teal"></circle>
-        <circle cx="170" cy="260" r="13" class="fill-teal"></circle>
-        <circle cx="170" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="265" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="265" cy="420" r="13" class="fill-teal"></circle>
-        <circle cx="265" cy="340" r="13" class="fill-teal"></circle>
-        <circle cx="265" cy="260" r="13" class="fill-teal"></circle>
-        <circle cx="265" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="360" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="360" cy="420" r="13" class="fill-teal"></circle>
-        <circle cx="360" cy="340" r="13" class="fill-teal"></circle>
-        <circle cx="360" cy="260" r="13" class="fill-teal"></circle>
-        <circle cx="360" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="455" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="455" cy="420" r="13" class="fill-teal"></circle>
-        <circle cx="455" cy="340" r="13" class="fill-teal"></circle>
-        <circle cx="455" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="455" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="550" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="550" cy="420" r="13" class="fill-teal"></circle>
-        <circle cx="550" cy="340" r="13" class="fill-teal"></circle>
-        <circle cx="550" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="550" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="645" cy="500" r="13" class="fill-teal"></circle>
-        <circle cx="645" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="645" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="645" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="645" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="740" cy="500" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="740" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="740" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="740" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="740" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="835" cy="500" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="835" cy="420" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="835" cy="340" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="835" cy="260" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-        <circle cx="835" cy="180" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
-      <text x="500" y="625" text-anchor="middle" font-size="36" class="fill-ink">harder systematics →</text>
-      <text x="70" y="315" text-anchor="middle" font-size="36" class="fill-ink" transform="rotate(-90 70 315)">harder inference →</text>
-      <text x="160" y="110" font-size="36" class="fill-cobalt">trusted region</text>
-      <g font-size="36">
-        <circle cx="640" cy="98" r="11" class="fill-teal"></circle><text x="662" y="110" class="fill-teal">right</text>
-        <circle cx="760" cy="98" r="10" class="fill-none stroke-accent" stroke-width="3"></circle><text x="782" y="110" class="fill-accent">wrong</text>
+    <svg viewBox="0 0 860 650" role="img" aria-label="Schematic parameter-space map: agents pass in a shaded trusted region of simpler systematics and inference, bounded by a dashed frontier, and fail further out.">
+      <defs>
+        <marker id="aut-arr" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="8" markerHeight="7" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ink" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
+
+      <!-- Soft failure-zone rose wash in upper-right -->
+      <path d="M460 128 H825 V545 H615 Q635 385 570 295 Q490 215 460 128 Z" class="fill-rose wash" opacity="0.22"></path>
+
+      <!-- Trusted region: layered sage + sky watercolour island -->
+      <path d="M126 544 V200 Q340 190 450 232 Q568 278 606 396 Q622 475 595 544 Z" class="fill-sage wash" opacity="0.46"></path>
+      <path d="M126 544 V216 Q320 208 428 248 Q536 292 572 406 Q592 480 572 544 Z" class="fill-sky wash" opacity="0.34"></path>
+
+      <!-- Hand-drawn dashed trust frontier (cleanly separating green passes from red fails) -->
+      <path d="M126 196 Q360 192 426 244 Q520 318 594 374 Q626 420 614 544" class="fill-none stroke-cobalt pencil" stroke-width="3" stroke-dasharray="10 7"></path>
+
+      <!-- Hand-drawn axes (pencil preserves straight H/V strokes cleanly) -->
+      <path d="M118 552 V64" class="fill-none stroke-ink pencil" stroke-width="3" marker-end="url(#aut-arr)"></path>
+      <path d="M118 552 H834" class="fill-none stroke-ink pencil" stroke-width="3" marker-end="url(#aut-arr)"></path>
+
+      <!-- Grid of schematic test instances (7 x 5) -->
+      <g class="pen">
+        <!-- col 1 (x=176): 4 pass, 1 fail -->
+        <circle cx="176" cy="490" r="13" class="fill-teal"></circle>
+        <circle cx="176" cy="408" r="13" class="fill-teal"></circle>
+        <circle cx="176" cy="326" r="13" class="fill-teal"></circle>
+        <circle cx="176" cy="244" r="13" class="fill-teal"></circle>
+        <circle cx="176" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 2 (x=274): 4 pass, 1 fail -->
+        <circle cx="274" cy="490" r="13" class="fill-teal"></circle>
+        <circle cx="274" cy="408" r="13" class="fill-teal"></circle>
+        <circle cx="274" cy="326" r="13" class="fill-teal"></circle>
+        <circle cx="274" cy="244" r="13" class="fill-teal"></circle>
+        <circle cx="274" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 3 (x=372): 4 pass, 1 fail -->
+        <circle cx="372" cy="490" r="13" class="fill-teal"></circle>
+        <circle cx="372" cy="408" r="13" class="fill-teal"></circle>
+        <circle cx="372" cy="326" r="13" class="fill-teal"></circle>
+        <circle cx="372" cy="244" r="13" class="fill-teal"></circle>
+        <circle cx="372" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 4 (x=470): 3 pass, 2 fail -->
+        <circle cx="470" cy="490" r="13" class="fill-teal"></circle>
+        <circle cx="470" cy="408" r="13" class="fill-teal"></circle>
+        <circle cx="470" cy="326" r="13" class="fill-teal"></circle>
+        <circle cx="470" cy="244" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="470" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 5 (x=568): 2 pass, 3 fail -->
+        <circle cx="568" cy="490" r="13" class="fill-teal"></circle>
+        <circle cx="568" cy="408" r="13" class="fill-teal"></circle>
+        <circle cx="568" cy="326" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="568" cy="244" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="568" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 6 (x=666): 5 fail -->
+        <circle cx="666" cy="490" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="666" cy="408" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="666" cy="326" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="666" cy="244" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="666" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+
+        <!-- col 7 (x=764): 5 fail -->
+        <circle cx="764" cy="490" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="764" cy="408" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="764" cy="326" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="764" cy="244" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
+        <circle cx="764" cy="162" r="12" class="fill-none stroke-accent" stroke-width="3"></circle>
       </g>
+
+      <!-- Labels & legend (all >= 36 so rendered >= 32px at 50% split) -->
+      <text x="150" y="96" font-size="36" font-weight="600" class="fill-cobalt">trusted region</text>
+      <circle cx="556" cy="84" r="11" class="fill-teal"></circle>
+      <text x="578" y="96" font-size="36" class="fill-teal">right</text>
+      <circle cx="690" cy="84" r="10" class="fill-none stroke-accent pen" stroke-width="3"></circle>
+      <text x="712" y="96" font-size="36" class="fill-accent">wrong</text>
+
+      <text x="480" y="614" text-anchor="middle" font-size="36" class="fill-ink">harder systematics →</text>
+      <text x="64" y="310" text-anchor="middle" font-size="36" class="fill-ink" transform="rotate(-90 64 310)">harder inference →</text>
     </svg>
   </figure>
   <div class="text">
-    <p>Beyond simulations, split an analysis into blocks and generate instances with known truth.</p>
-    <p class="fragment">Vary the analysis knobs; cheap agents try each one.</p>
-    <p class="fragment">Score each run against the best possible inference, including honest error bars.</p>
-    <p class="fragment">The result is a map of where agents get it right.</p>
+    <p>Split an analysis into <strong>blocks</strong> with known truth.</p>
+    <p class="fragment">Sweep the knobs; cheap agents try each instance.</p>
+    <p class="fragment">Score against optimal inference &amp; honest errors — mapping where agents hold.</p>
   </div>
   <p class="source">With Calum Murray (Oct 2026).</p>
   <aside class="notes">
