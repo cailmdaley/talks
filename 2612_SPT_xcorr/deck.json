@@ -1,0 +1,23 @@
+{
+  "title": "Euclid × SPT-3G 6×2pt: forecast, response, and the shared repo",
+  "author": "Cail Daley",
+  "venue": "SPT secondaries & cross-correlations call",
+  "date": "2026-12-07",
+  "description": "Three things for the SPT x-corr call: the DR1 6×2pt forecast, the SPT-3G cross-response on the Euclid TR1 overlap, and a walk through the shared euclid-spt-6x2pt repo and docs.",
+  "footer": "Cail Daley  SPT secondaries & x-corr call  7 Dec 2026",
+  "theme": "aquarelle",
+  "draft": true,
+  "noindex": true,
+  "sections": [
+    {
+      "title": "Euclid × SPT-3G",
+      "outline": "The DR1 forecast, the SPT-3G cross-response on TR1, the shared repo and mocks, and what we need before the break.",
+      "slides": ["title", "dr1-forecast", "spt-response", "repo", "asks"]
+    },
+    {
+      "title": "Backup",
+      "outline": "The border-taper exponent measured on the paired sims.",
+      "slides": ["response-taper"]
+    }
+  ]
+}

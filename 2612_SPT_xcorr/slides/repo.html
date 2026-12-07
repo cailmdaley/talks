@@ -1,0 +1,20 @@
+<section data-layout="compare">
+  <h2>A shared repo: mocks and chains anyone can run</h2>
+  <figure>
+    <figcaption>20 GLASS mocks constrained on SPT-3G Main κ</figcaption>
+    <img src="images/spt2612_footprint_kappa.png" alt="Wiener-filtered SPT-3G kappa over the Main and Summer fields, with the Euclid DR1 South and TR1 footprints outlined">
+  </figure>
+  <figure>
+    <figcaption>Blinded TR1 — add the 6×2pt here</figcaption>
+    <img src="images/spt2612_tr1_blinded_contours.png" alt="Blinded S8 against Omega_m on Euclid TR1 with SPT-3G: kappa crosses alone, 3x2pt and 5x2pt">
+  </figure>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>Repo</strong> — <a href="https://github.com/cailmdaley/euclid-spt-6x2pt">github.com/cailmdaley/euclid-spt-6x2pt</a> (private; immediate collaborators invited). Push directly to main.</li>
+      <li><strong>Docs</strong> — <a href="https://cailmdaley.github.io/euclid-spt-6x2pt/docs/">cailmdaley.github.io/euclid-spt-6x2pt/docs</a>: install, run a chain, change models and scale cuts, the data-vector contract, the κκ-through-candl design.</li>
+      <li><strong>Left</strong> — the Wiener-filtered SPT-3G $\hat\kappa$ over Main and Summer, with Euclid DR1 South and TR1 outlined. The 20 GLASS mocks are constrained on the full-sky input κ of the SPT-3G main2yr sims (the same input Summer uses), on NERSC at /global/cfs/cdirs/m5099/euclid-spt-6x2pt/mocks/tr1_v2_glass_20seeds/, each with a chain-ready 5×2pt vector (chains/chain.py --check verifies it).</li>
+      <li><strong>Right</strong> — blinded $S_8$ against $\Omega_\mathrm{m}$ on Euclid TR1 with SPT-3G: κ crosses alone ($\kappa\delta + \kappa\gamma$, $\sigma(S_8) = 0.045$), 3×2pt (0.017) and 5×2pt (0.016). The 6×2pt needs the κκ bandpowers, through candl or our own.</li>
+      <li><strong>Container</strong> — ghcr.io/cailmdaley/euclid-spt-6x2pt:latest, the full stack with a blind-free dr1_cmbx vendored in; no Euclid GitLab or Leonardo access needed.</li>
+    </ul>
+  </aside>
+</section>

@@ -1,0 +1,19 @@
+<section data-layout="figure">
+  <h2>SPT-3G cross-response on TR1 is flat: $R = 0.9925 \pm 0.0019$</h2>
+  <figure>
+    <img src="images/spt2612_response_tr1.png" alt="Cross-correlation response R_b against multipole for the baseline profile-hardened GMV estimator on the TR1 overlap, flat near 0.9925, and the three SPT-3G estimators side by side">
+    <span class="source">250 paired SPT-3G main2yr sims on the Euclid TR1 v2 windows; signal tapers as $B^6$ at the border; full SPT field $R = 0.998$</span>
+  </figure>
+  <aside class="notes">
+    <ul class="skim">
+      <li><strong>What</strong> — $R_b = \sum_i C_b(\hat\kappa_i, X_i) / \sum_i C_b(\kappa_{\mathrm{in},i}, X_i)$ over the 250 paired input-κ / reconstruction sims Yuuki put in /global/cfs/cdirs/m5099/SPT3G/main2yr/, with $X$ the Euclid TR1 v2 GLASS tracers (6 lens bins δ, 6 source bins γ), 15 bands to $\ell \approx 3000$.</li>
+      <li><strong>Left</strong> — baseline $\kappa_{\rm GMVprof}$: δκ and γκ pooled, all 12 pairs pooled ($0.9925 \pm 0.0019$, constant fit PTE 0.65), the full SPT footprint (mean 0.998), and Yuuki's hole transfer $T_{\rm hole}(\ell)$ from 498 sims.</li>
+      <li><strong>Right</strong> — the three estimators: $\kappa_{\rm GMVprof}$ $0.9925 \pm 0.0019$, $\kappa_{\rm GMV}$ $0.9930 \pm 0.0019$, $\kappa_{PP}$ $0.9900 \pm 0.0027$.</li>
+      <li><strong>Mask power</strong> — a direct fit of the reconstructed signal against the border apodization $B$ gives $p = 6.02 \pm 0.02$ ($\kappa_{\rm GMVprof}$), so the cross needs $K = A B^6$; with $K = A$ the response reads 0.946. Backup slide B1.</li>
+      <li><strong>Constant is enough</strong> — a constant $R$ (cut at $\ell = 3500$) closes on all 12 pairs for all three estimators at the current sim precision. The residual 0.75 % moves the γκ amplitude by under 0.1σ.</li>
+    </ul>
+    <details><summary>Caveats from the independent review (4 Dec)</summary>
+    <p>$B^6$ is empirically preferred and physically motivated (each filtered CMB leg carries $B^3$), not a theorem; the open question for SPT is whether the reconstruction already carries this taper, so we do not apply it twice. The overlap/full noise ratio, $1.000 \pm 0.005$ for $\ell \approx 350$–2150, supports keeping the full-field Gaussian noise for SPT but is not a full covariance validation. The per-pair closure PTEs are correlated (shared κ skies), not twelve independent passes.</p>
+    </details>
+  </aside>
+</section>
