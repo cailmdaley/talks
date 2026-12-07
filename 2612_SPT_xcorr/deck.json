@@ -1,5 +1,5 @@
 {
-  "title": "Euclid × SPT-3G 6×2pt: forecast, response, and the shared repo",
+  "title": "Euclid × SPT-3G 6×2pt update",
   "author": "Cail Daley",
   "venue": "SPT secondaries & cross-correlations call",
   "date": "2026-12-07",
@@ -11,8 +11,8 @@
   "sections": [
     {
       "title": "Euclid × SPT-3G",
-      "outline": "The DR1 forecast, the SPT-3G cross-response on TR1, and the shared repo and mocks.",
-      "slides": ["title", "dr1-forecast", "spt-response", "repo"]
+      "outline": "The shared repo and mocks, the SPT-3G cross-response on TR1, and the DR1 forecast.",
+      "slides": ["title", "repo", "spt-response", "dr1-forecast"]
     },
     {
       "title": "Backup",
