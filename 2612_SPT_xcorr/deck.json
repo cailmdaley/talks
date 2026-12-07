@@ -11,8 +11,8 @@
   "sections": [
     {
       "title": "Euclid × SPT-3G",
-      "outline": "The DR1 forecast, the SPT-3G cross-response on TR1, the shared repo and mocks, and what we need before the break.",
-      "slides": ["title", "dr1-forecast", "spt-response", "repo", "asks"]
+      "outline": "The DR1 forecast, the SPT-3G cross-response on TR1, and the shared repo and mocks.",
+      "slides": ["title", "dr1-forecast", "spt-response", "repo"]
     },
     {
       "title": "Backup",
